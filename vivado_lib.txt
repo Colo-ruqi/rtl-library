@@ -1,0 +1,36 @@
+$bfm_path = "D:\project\fpga\rtl_code\BFM"
+$rtl_path = "D:\project\fpga\rtl_code\CBB\4x_samp_advance"
+$mmcm_rtl_path = "D:\project\fpga\rtl_code\CBB\mmcm_drv"
+$mmcmalig_rtl_path = "D:\project\fpga\rtl_code\CBB\4xsample"
+$cbb_rtl_path = "D:\project\fpga\rtl_code\CBB"
+
+$lib_path = "D:\install\vivado2020_1\Vivado\2020.1\data\verilog\src"
+$lib_path1 = "D:\install\vivado2020_1\Vivado\2020.1\data\verilog\src\retarget"
+$lib_path2 = "D:\install\vivado2020_1\Vivado\2020.1\data\verilog\src\unifast"
+$lib_path3 = "D:\install\vivado2020_1\Vivado\2020.1\data\verilog\src\unimacro"
+$lib_path4 = "D:\install\vivado2020_1\Vivado\2020.1\data\verilog\src\unisims"
+$lib_path5 = "D:\install\vivado2020_1\Vivado\2020.1\data\verilog\src\unisims_dr"
+$lib_path6 = "D:\install\vivado2020_1\Vivado\2020.1\data\verilog\src\xeclib"
+
+$ip_path = "D:\install\vivado2020_1\Vivado\2020.1\data\secureip\oserdese2"
+
+$xpm = "D:\install\vivado2020_1\Vivado\2020.1\data\ip\xpm"
+$xpm1 = "D:\install\vivado2020_1\Vivado\2020.1\data\ip\xpm\xpm_fifo\hdl"
+$xpm2 = "D:\install\vivado2020_1\Vivado\2020.1\data\ip\xpm\xpm_memory\hdl"
+$xpm3 = "D:\install\vivado2020_1\Vivado\2020.1\data\ip\xpm\xpm_cdc\hdl"
+
+-y $bfm_path -y $rtl_path -y $mmcm_rtl_path -y $mmcmalig_rtl_path -y $cbb_rtl_path -y $lib_path -y $lib_path1 -y $lib_path2 -y $lib_path3 -y $lib_path4 -y $lib_path5  -y $lib_path6
+-y $ip_path
+-y $xpm -y $xpm1 -y $xpm2 -y $xpm3
+
+
+$xpm_fifo = "D:\install\vivado2020_1\Vivado\2020.1\data\ip\xpm\xpm_fifo\hdl"
+$xpm_mem = "D:\install\vivado2020_1\Vivado\2020.1\data\ip\xpm\xpm_memory\hdl"
+$xpm_cdc = "D:\install\vivado2020_1\Vivado\2020.1\data\ip\xpm\xpm_cdc\hdl"
+$xpm_path = "D:\project\fpga\rtl_code\xpm_sim"
+
+-I $xpm_fifo -I $xpm_mem -I $xpm_cdc
+
+iverilog -g2012 -o xpm -y $lib_path -y $lib_path1 -y $lib_path2 -y $lib_path3 -y $lib_path4 -y $lib_path5  -y $lib_path6 -I $xpm_fifo -I $xpm_mem -I $xpm_cdc tb_top_xpm_async_fifo.sv
+iverilog -g2012 -o xpm -I $xpm_fifo -I $xpm_mem -I $xpm_cdc tb_top_xpm_async_fifo.sv
+iverilog -g2012 -o xpm -y $xpm_path tb_top_xpm_async_fifo.sv
