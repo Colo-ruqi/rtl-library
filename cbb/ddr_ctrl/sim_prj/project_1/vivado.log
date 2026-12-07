@@ -1,0 +1,1021 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sun Sep 27 12:55:03 2026
+# Process ID: 19600
+# Current directory: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent10964 D:\project\fpga\rtl_code\cbb\ddr_ctr_advance\sim_prj\project_1\project_1.xpr
+# Log file: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/vivado.log
+# Journal file: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/install/vivado2020_1/Vivado/2020.1/data/ip'.
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/install/vivado2020_1/Vivado/2020.1/data/xsim/xsim.ini' copied to run dir:'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_uart' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_uart_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_template_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/install/vivado2020_1/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xpm.xpm_fifo_rst_default
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_fifo_base(WRITE_DATA_WIDTH=8...
+Compiling module xpm.xpm_fifo_sync(WRITE_DATA_WIDTH=8...
+Compiling module xil_defaultlib.uart_rx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_tx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_top(CLK_PRD=100,BAUD_RATE=5...
+Compiling module xil_defaultlib.uart_template_top(CLK_PRD=100,BA...
+Compiling module xil_defaultlib.tb_top_uart
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_uart_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_uart_behav -key {Behavioral:sim_1:Functional:tb_top_uart} -tclbatch {tb_top_uart.tcl} -view {D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/tb_top_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+open_wave_config D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/tb_top_behav.wcfg
+WARNING: Simulation object /tb_top/ddr_sys_rst_n was not found in the design.
+WARNING: Simulation object /tb_top/ddr_sys_rst was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_dq_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_dqs_p_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_dqs_n_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_addr_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_ba_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_ras_n_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_cas_n_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_we_n_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_reset_n was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_cke_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_ck_p_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_ck_n_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_dm_fpga was not found in the design.
+WARNING: Simulation object /tb_top/ddr3_odt_fpga was not found in the design.
+WARNING: Simulation object /tb_top/init_calib_complete was not found in the design.
+WARNING: Simulation object /tb_top/ddr_sys_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/ddr_clk_ref_i was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_rst_i was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_cmd_en was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_busrt_length was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_busrt_num was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_start_addr was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_skip_addr was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_done was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_cmd_tready was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_dat_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_wr_en was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_wr_data was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_rd_empty was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_rd_rdy was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_rvld was not found in the design.
+WARNING: Simulation object /tb_top/w_c0_user_rdata was not found in the design.
+WARNING: Simulation object /tb_top/s_usr_clk was not found in the design.
+WARNING: Simulation object /tb_top/s_ddr_clk_sync_rst was not found in the design.
+WARNING: Simulation object /tb_top/rd_cmd_en1 was not found in the design.
+WARNING: Simulation object /tb_top/rd_cmd_en0 was not found in the design.
+WARNING: Simulation object /tb_top/wr_cmd_en1 was not found in the design.
+WARNING: Simulation object /tb_top/wr_cmd_en0 was not found in the design.
+WARNING: Simulation object /tb_top/wr_bl0 was not found in the design.
+WARNING: Simulation object /tb_top/wr_bl1 was not found in the design.
+WARNING: Simulation object /tb_top/rd_bl0 was not found in the design.
+WARNING: Simulation object /tb_top/rd_bl1 was not found in the design.
+WARNING: Simulation object /tb_top/wr_bn0 was not found in the design.
+WARNING: Simulation object /tb_top/wr_bn1 was not found in the design.
+WARNING: Simulation object /tb_top/rd_bn0 was not found in the design.
+WARNING: Simulation object /tb_top/rd_bn1 was not found in the design.
+WARNING: Simulation object /tb_top/wr_start_addr0 was not found in the design.
+WARNING: Simulation object /tb_top/wr_start_addr1 was not found in the design.
+WARNING: Simulation object /tb_top/rd_start_addr0 was not found in the design.
+WARNING: Simulation object /tb_top/rd_start_addr1 was not found in the design.
+WARNING: Simulation object /tb_top/wr_skip_addr0 was not found in the design.
+WARNING: Simulation object /tb_top/wr_skip_addr1 was not found in the design.
+WARNING: Simulation object /tb_top/rd_skip_addr0 was not found in the design.
+WARNING: Simulation object /tb_top/rd_skip_addr1 was not found in the design.
+WARNING: Simulation object /tb_top/usr_clk was not found in the design.
+WARNING: Simulation object /tb_top/wr_en0 was not found in the design.
+WARNING: Simulation object /tb_top/wr_dat0 was not found in the design.
+WARNING: Simulation object /tb_top/wr_en1 was not found in the design.
+WARNING: Simulation object /tb_top/wr_dat1 was not found in the design.
+WARNING: Simulation object /tb_top/rd_en0 was not found in the design.
+WARNING: Simulation object /tb_top/rd_en1 was not found in the design.
+WARNING: Simulation object /tb_top/rd_dat0_vld was not found in the design.
+WARNING: Simulation object /tb_top/rd_dat0 was not found in the design.
+WARNING: Simulation object /tb_top/rd_dat1_vld was not found in the design.
+WARNING: Simulation object /tb_top/rd_dat1 was not found in the design.
+WARNING: Simulation object /tb_top/WR_MODE was not found in the design.
+WARNING: Simulation object /tb_top/RD_MODE was not found in the design.
+WARNING: Simulation object /tb_top/WR_TIME_MODE was not found in the design.
+WARNING: Simulation object /tb_top/WR_WAIT_TIME was not found in the design.
+WARNING: Simulation object /tb_top/C0_WR_USER_NUM was not found in the design.
+WARNING: Simulation object /tb_top/C0_RD_USER_NUM was not found in the design.
+WARNING: Simulation object /tb_top/C0_USER_NUM was not found in the design.
+WARNING: Simulation object /tb_top/CMD_MODE was not found in the design.
+WARNING: Simulation object /tb_top/C0_WR_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/C0_RD_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/START_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/SKIP_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/BURST_LEN_W was not found in the design.
+WARNING: Simulation object /tb_top/BURST_NUM_W was not found in the design.
+WARNING: Simulation object /tb_top/CMD_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/CMD_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/WR_DATA_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/WR_DATA_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/RD_DATA_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/RD_DATA_FIFO_RDY_NUM was not found in the design.
+WARNING: Simulation object /tb_top/RD_DATA_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/USR_PRD was not found in the design.
+WARNING: Simulation object /tb_top/init_calib_complete was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/clk_ref_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/sys_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/sys_rst was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_dq was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_dqs_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_dqs_p was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_reset_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_we_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_ras_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_cas_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_cke was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_ck_p was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_ck_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_cs_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_odt was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_ba was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_dm was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ddr3_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ui_clk was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_ui_clk_sync_rst was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_init_calib_complete was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_device_temp was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_rst_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_cmd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_busrt_length was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_busrt_num was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_start_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_skip_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_cmd_tready was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_dat_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_wr_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_wr_data was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_rd_empty was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_rd_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_rvld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/c0_user_rdata was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_cmd was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_wdf_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_wdata_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_wdata_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_wdata was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_mask was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_rdata_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_rdata was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/w_ddr_rdata_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/WR_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/RD_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/WR_TIME_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/WR_WAIT_TIME was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/C0_WR_USER_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/C0_RD_USER_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/C0_USER_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/CMD_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/C0_WR_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/C0_RD_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/START_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/SKIP_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/BURST_LEN_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/BURST_NUM_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/CMD_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/CMD_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/WR_DATA_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/WR_DATA_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/RD_DATA_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/RD_DATA_FIFO_RDY_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/RD_DATA_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/LP_DDR_UNIT_DW was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/LP_DDR_BURST_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/LP_UI_PRD was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/LP_DDR_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/LP_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/LP_ADDR_STEP was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/LP_DATA_END_TYPE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/LP_WAIT_END_CYCLE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_rst_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_cmd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_burst_length was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_burst_num was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_start_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_skip_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_cmd_tready was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_data_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_data_rd_empty was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_rd_data_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_rd_data_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_rd_data was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_dat_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rst_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_cmd was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rdata_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rdata was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rdata_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_grant was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_cmd_busy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_cmd_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_cmd_empty was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_cmd_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_priority_raise was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_usr_cmd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_usr_cmd was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_rdy_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_usr_cmd_busy_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_rd_en_d1 was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_fsm_cur was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_fsm_nxt was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdat_rd_en_pass was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_dat_reserve_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_dat_reserve_vld_d1 was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_pause_lock was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_nxt_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_addr_reserve was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cur_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_burst_cnt was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_line_cnt was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_last_burst was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdata_done_detect was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdata_done_d1 was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_rd_dat_count was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_rdata_overflow was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_rdata_underflow was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_en_cdc was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_data_valid was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_dout was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_rd_data_count was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_usr_cmd_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_ddr_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_ddr_prog_full_cdc was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdata_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_start_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_skip_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_burst_num was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_burst_len was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_line_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdata_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /CMD_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ADDR_STEP was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DDR_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /BURST_LEN_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /BURST_NUM_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /START_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /SKIP_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DATA_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DATA_FIFO_RDY_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DATA_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /CMD_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /CMD_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_RD_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_WR_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_WR_PROG_FULL_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_RD_COUNT was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_WR_COUNT was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_ALL_LEN was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_FIFO_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_EXTRA_FIFO_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_EXTRA_FIFO_TYPE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_FIFO_COUNT was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_FIFO_PROG was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /IDLE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_FIFO_RD was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_APP_PAUSE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_RESERVE_RD was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_RESERVE_APP_EN was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_RESERVE_WAIT_RDY was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_FSM_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_FSM_DW was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_rst_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_cmd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_burst_length was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_burst_num was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_start_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_skip_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_cmd_tready was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_rd_data_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_data_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_data_rd_empty was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_rd_data_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_rd_data was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_dat_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rst_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_cmd was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rdata_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rdata was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rdata_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_grant was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_cmd_busy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_cmd_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_cmd_empty was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_cmd_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_priority_raise was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_usr_cmd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_usr_cmd was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_rdy_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_usr_cmd_busy_n was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_rd_en_d1 was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_fsm_cur was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_fsm_nxt was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdat_rd_en_pass was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_dat_reserve_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_dat_reserve_vld_d1 was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_pause_lock was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_nxt_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_addr_reserve was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cur_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_burst_cnt was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_line_cnt was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_last_burst was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdata_done_detect was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdata_done_d1 was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_rd_dat_count was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_rdata_overflow was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_rdata_underflow was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_en_cdc was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_data_valid was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_dout was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_rd_data_count was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_usr_cmd_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_ddr_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_ddr_prog_full_cdc was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdata_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_start_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_skip_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_burst_num was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_burst_len was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_line_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdata_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /CMD_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ADDR_STEP was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DDR_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /BURST_LEN_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /BURST_NUM_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /START_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /SKIP_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DATA_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DATA_FIFO_RDY_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DATA_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /CMD_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /CMD_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_RD_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_WR_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_WR_PROG_FULL_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_RD_COUNT was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_WR_COUNT was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_ALL_LEN was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_FIFO_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_EXTRA_FIFO_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_EXTRA_FIFO_TYPE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_FIFO_COUNT was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_FIFO_PROG was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /IDLE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_FIFO_RD was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_APP_PAUSE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_RESERVE_RD was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_RESERVE_APP_EN was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_RESERVE_WAIT_RDY was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_FSM_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_FSM_DW was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_rst_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_cmd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_burst_length was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_burst_num was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_start_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_skip_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_cmd_tready was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_dat_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_data_wr_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_wr_data was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_data_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_data_rd_empty was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_rd_data_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_rd_data_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/user_rd_data was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_clk_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_rst_i was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_cmd was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_wdf_rdy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_wdata_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_wdata_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_wdata was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_mask was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_rdata_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_rdata was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ddr_rdata_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/s_ddr_rd_count was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/s_ddr_rd_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_rdata_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_rdata_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_rdata was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_usr_cmd_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_usr_cmd_busy was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_usr_cmd_empty was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_usr_cmd_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_usr_data_empty was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_usr_data_prog_full was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_usr_priority_raise was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_ch_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_arbit_grant was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_rd_grant was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_arbit_done was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_cmd was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_addr was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_wdata_vld was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_wdata was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_wdata_end was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/w_ddr_mask was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/s_ddr_rd_en was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/s_ch_num was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/WR_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/RD_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/WR_TIME_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/WR_WAIT_TIME was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/WR_USER_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/RD_USER_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/USER_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/CMD_MODE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/WR_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/RD_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/START_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/SKIP_ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/BURST_LEN_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/BURST_NUM_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/CMD_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/CMD_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/WR_DATA_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/WR_DATA_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/RD_DATA_FIFO_DEPTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/RD_DATA_FIFO_RDY_NUM was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/RD_DATA_FIFO_PROG_FULL was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/UI_PRD was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/DDR_DATA_WIDTH was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ADDR_STEP was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/DATA_END_TYPE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/ADDR_W was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/WAIT_END_CYCLE was not found in the design.
+WARNING: Simulation object /tb_top/u_dut_top/u_c0_ddr_process/LP_USER_NUM_DW was not found in the design.
+source tb_top_uart.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100us
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_top_uart/u_dut_top/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial294_22  Scope: tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc  File: /wrk/2020.1/nightly/2020_05_27_2902540/packages/customer/vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 488
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_uart_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100us
+run all
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/install/vivado2020_1/Vivado/2020.1/data/xsim/xsim.ini' copied to run dir:'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_uart' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_uart_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/install/vivado2020_1/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_top_uart/u_dut_top/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial294_22  Scope: tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc  File: /wrk/2020.1/nightly/2020_05_27_2902540/packages/customer/vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 488
+relaunch_sim: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1244.230 ; gain = 0.000
+run all
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/install/vivado2020_1/Vivado/2020.1/data/xsim/xsim.ini' copied to run dir:'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_uart' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_uart_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_template_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/install/vivado2020_1/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xpm.xpm_fifo_rst_default
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_fifo_base(WRITE_DATA_WIDTH=8...
+Compiling module xpm.xpm_fifo_sync(WRITE_DATA_WIDTH=8...
+Compiling module xil_defaultlib.uart_rx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_tx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_top(CLK_PRD=100,BAUD_RATE=5...
+Compiling module xil_defaultlib.uart_template_top(CLK_PRD=100,BA...
+Compiling module xil_defaultlib.tb_top_uart
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_uart_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_top_uart/u_dut_top/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial294_22  Scope: tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc  File: /wrk/2020.1/nightly/2020_05_27_2902540/packages/customer/vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 488
+relaunch_sim: Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1244.230 ; gain = 0.000
+run all
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/install/vivado2020_1/Vivado/2020.1/data/xsim/xsim.ini' copied to run dir:'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_uart' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_uart_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_template_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/project/fpga/rtl_code/cbb/uart/tb_top_uart.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_uart
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/install/vivado2020_1/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xpm.xpm_fifo_rst_default
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_fifo_base(WRITE_DATA_WIDTH=8...
+Compiling module xpm.xpm_fifo_sync(WRITE_DATA_WIDTH=8...
+Compiling module xil_defaultlib.uart_rx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_tx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_top(CLK_PRD=100,BAUD_RATE=5...
+Compiling module xil_defaultlib.uart_template_top(CLK_PRD=100,BA...
+Compiling module xil_defaultlib.tb_top_uart
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_uart_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_top_uart/u_dut_top/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial294_22  Scope: tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc  File: /wrk/2020.1/nightly/2020_05_27_2902540/packages/customer/vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 488
+relaunch_sim: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1244.230 ; gain = 0.000
+run all
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/install/vivado2020_1/Vivado/2020.1/data/xsim/xsim.ini' copied to run dir:'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_uart' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_uart_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_template_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/install/vivado2020_1/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="even",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="odd",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xpm.xpm_fifo_rst_default
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_fifo_base(WRITE_DATA_WIDTH=8...
+Compiling module xpm.xpm_fifo_sync(WRITE_DATA_WIDTH=8...
+Compiling module xil_defaultlib.uart_rx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_tx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_top(CLK_PRD=100,BAUD_RATE=5...
+Compiling module xil_defaultlib.uart_template_top(CLK_PRD=100,BA...
+Compiling module xil_defaultlib.tb_top_uart
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_uart_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_top_uart/u_dut_top/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial294_22  Scope: tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc  File: /wrk/2020.1/nightly/2020_05_27_2902540/packages/customer/vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 488
+relaunch_sim: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1244.230 ; gain = 0.000
+run all
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/install/vivado2020_1/Vivado/2020.1/data/xsim/xsim.ini' copied to run dir:'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_uart' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_uart_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_template_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/project/fpga/rtl_code/cbb/uart/tb_top_uart.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_uart
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/install/vivado2020_1/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xpm.xpm_fifo_rst_default
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_fifo_base(WRITE_DATA_WIDTH=8...
+Compiling module xpm.xpm_fifo_sync(WRITE_DATA_WIDTH=8...
+Compiling module xil_defaultlib.uart_rx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_tx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_top(CLK_PRD=100,BAUD_RATE=5...
+Compiling module xil_defaultlib.uart_template_top(CLK_PRD=100,BA...
+Compiling module xil_defaultlib.tb_top_uart
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_uart_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_top_uart/u_dut_top/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial294_22  Scope: tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc  File: /wrk/2020.1/nightly/2020_05_27_2902540/packages/customer/vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 488
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 1244.230 ; gain = 0.000
+run all
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/install/vivado2020_1/Vivado/2020.1/data/xsim/xsim.ini' copied to run dir:'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_uart' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_uart_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_template_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/install/vivado2020_1/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xpm.xpm_fifo_rst_default
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_fifo_base(WRITE_DATA_WIDTH=8...
+Compiling module xpm.xpm_fifo_sync(WRITE_DATA_WIDTH=8...
+Compiling module xil_defaultlib.uart_rx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_tx(BAUD_NUM=200,MSB=1)
+Compiling module xil_defaultlib.uart_top(CLK_PRD=100,BAUD_RATE=5...
+Compiling module xil_defaultlib.uart_template_top(CLK_PRD=100,BA...
+Compiling module xil_defaultlib.tb_top_uart
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_uart_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_top_uart/u_dut_top/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial294_22  Scope: tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc  File: /wrk/2020.1/nightly/2020_05_27_2902540/packages/customer/vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 488
+relaunch_sim: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1244.230 ; gain = 0.000
+run all
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/install/vivado2020_1/Vivado/2020.1/data/xsim/xsim.ini' copied to run dir:'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_uart' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_uart_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_template_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/install/vivado2020_1/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xpm.xpm_fifo_rst_default
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_fifo_base(WRITE_DATA_WIDTH=8...
+Compiling module xpm.xpm_fifo_sync(WRITE_DATA_WIDTH=8...
+Compiling module xil_defaultlib.uart_rx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_tx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_top(CLK_PRD=100,BAUD_RATE=5...
+Compiling module xil_defaultlib.uart_template_top(CLK_PRD=100,BA...
+Compiling module xil_defaultlib.tb_top_uart
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_uart_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_top_uart/u_dut_top/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial294_22  Scope: tb_top_uart.u_dut_top.xpm_fifo_sync_inst.xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc  File: /wrk/2020.1/nightly/2020_05_27_2902540/packages/customer/vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 488
+relaunch_sim: Time (s): cpu = 00:00:03 ; elapsed = 00:00:08 . Memory (MB): peak = 1244.230 ; gain = 0.000
+run all
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Sun Sep 27 13:01:16 2026...

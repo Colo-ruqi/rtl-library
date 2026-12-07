@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../sim_sv/tb_top_wr_rd" \
+"../../../../../../../uart/uart_rx.v" \
+"../../../../../../../uart/uart_template_top.v" \
+"../../../../../../../uart/uart_top.v" \
+"../../../../../../../uart/uart_tx.v" \
+
+sv xil_defaultlib  --include "../../../../../sim_sv/tb_top_wr_rd" \
+"../../../../../../../uart/tb_top_uart.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

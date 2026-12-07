@@ -1,0 +1,715 @@
+module ddr_user_rd_if
+#(
+  parameter          CMD_MODE            = "SINGLE"           , //support "SINGLE","STORE"
+  parameter          ADDR_STEP           = 8                  , 
+  parameter          DATA_WIDTH          = 256                , 
+  parameter          DDR_DATA_WIDTH      = 256                , 
+  parameter          BURST_LEN_W         = 32                 , 
+  parameter          BURST_NUM_W         = 16                 , 
+  parameter          ADDR_W              = 32                 , 
+  parameter          START_ADDR_W        = 16                 , 
+  parameter          SKIP_ADDR_W         = 16                 , 
+  parameter          DATA_FIFO_DEPTH     = 2048               , //usr read port depth
+  parameter          DATA_FIFO_RDY_NUM   = DATA_FIFO_DEPTH/2  , //user_rd_data_rdy=1 when fifo save DATA_FIFO_RDY_NUM num
+  parameter          DATA_FIFO_PROG_FULL = DATA_FIFO_DEPTH*7/8,
+  parameter          CMD_FIFO_DEPTH      = 512                , 
+  parameter          CMD_FIFO_PROG_FULL  = 3                   
+)
+(
+  // user interface
+  input                                               user_clk_i               , 
+  input                                               user_rst_i               , 
+
+  input                                               user_cmd_en              , 
+  input                [BURST_LEN_W    -1:0]          user_burst_length        , 
+  input                [BURST_NUM_W    -1:0]          user_burst_num           , 
+  input                [START_ADDR_W   -1:0]          user_start_addr          , 
+  input                [SKIP_ADDR_W    -1:0]          user_skip_addr           , 
+  output                                              user_cmd_tready          , 
+  output                                              user_done                , 
+
+  input                                               user_data_rd_en          , 
+  output                                              user_data_rd_empty       , 
+  output reg                                          user_rd_data_rdy         , 
+  output                                              user_rd_data_vld         , 
+  output               [DATA_WIDTH     -1:0]          user_rd_data             , 
+  output                                              user_dat_prog_full       , 
+	
+  // arbiter interface
+  input                                               ddr_clk_i                , 
+  input                                               ddr_rst_i                , 
+  output                                              ddr_en                   , 
+  output               [2                :0]          ddr_cmd                  , 
+  output               [ADDR_W         -1:0]          ddr_addr                 , 
+  input                                               ddr_rdy                  , 
+
+  input                                               ddr_rdata_vld            , 
+  input                [DDR_DATA_WIDTH -1:0]          ddr_rdata                , 
+  input                                               ddr_rdata_end            , 
+
+  input                                               arbiter_done             , 
+  input                                               arbiter_grant            , 
+  output reg                                          arbiter_cmd_busy         , 
+  output reg                                          arbiter_cmd_done         , 
+  output                                              arbiter_cmd_empty        , 
+  output                                              arbiter_cmd_prog_full    , 
+  output                                              arbiter_priority_raise
+);
+
+//-----------------------------------------------------------------------------------//
+//Parameter definitions
+//-----------------------------------------------------------------------------------//
+localparam          LP_DAT_FIFO_RD_DATA_WIDTH = DATA_WIDTH                             ; 
+
+localparam          LP_DAT_FIFO_WR_DEPTH    = DATA_FIFO_DEPTH*DATA_WIDTH/DDR_DATA_WIDTH; 
+localparam          LP_DAT_FIFO_WR_PROG_FULL_NUM    = LP_DAT_FIFO_WR_DEPTH*DATA_FIFO_PROG_FULL/DATA_FIFO_DEPTH; 
+localparam          LP_DAT_FIFO_RD_COUNT      = $clog2(DATA_FIFO_DEPTH)+1              ; 
+localparam          LP_DAT_FIFO_WR_COUNT      = $clog2(LP_DAT_FIFO_WR_DEPTH)+1         ; 
+
+localparam          LP_CMD_ALL_LEN            = BURST_LEN_W + BURST_NUM_W + START_ADDR_W + SKIP_ADDR_W; 
+localparam          LP_CMD_FIFO_WIDTH         = (LP_CMD_ALL_LEN > 72) ? 72 : LP_CMD_ALL_LEN           ; 
+localparam          LP_CMD_EXTRA_FIFO_WIDTH   = (LP_CMD_ALL_LEN > 72) ? (LP_CMD_ALL_LEN-72) : 1       ; 
+localparam          LP_CMD_EXTRA_FIFO_TYPE    = (LP_CMD_ALL_LEN > 88) ? "block" : "distributed"       ; 
+localparam          LP_CMD_FIFO_COUNT         = $clog2(CMD_FIFO_DEPTH)+1                              ; 
+localparam          LP_CMD_FIFO_PROG          = CMD_FIFO_DEPTH/2                                      ; 
+
+localparam          IDLE                 = 0                 ; 
+localparam          FSM_FIFO_RD          = 1                 ; 
+localparam          FSM_APP_PAUSE        = 2                 ; 
+localparam          FSM_RESERVE_RD       = 3                 ; 
+localparam          FSM_RESERVE_APP_EN   = 4                 ; 
+localparam          FSM_RESERVE_WAIT_RDY = 5                 ; 
+localparam          LP_FSM_NUM           = 6                 ; 
+localparam          LP_FSM_DW            = $clog2(LP_FSM_NUM); 
+
+//-----------------------------------------------------------------------------------//
+//Reg declarations
+//-----------------------------------------------------------------------------------//
+reg                                          s_usr_cmd_en        = 'd0 ; 
+reg           [LP_CMD_ALL_LEN -1:0]          s_usr_cmd           = 'd0 ; 
+reg                                          s_cmd_rdy_n         = 'd1 ; 
+reg                                          s_usr_cmd_busy_n    = 'd1 ; 
+reg                                          s_cmd_rd_en_d1      = 'd0 ; 
+reg                                          s_cmd_prog_full     = 'd0 ; 
+reg           [LP_FSM_DW      -1:0]          s_fsm_cur           = 'd0 ; 
+reg           [LP_FSM_DW      -1:0]          s_fsm_nxt           = 'd0 ; 
+reg                                          s_wdat_rd_en_pass   = 'd0 ; 
+reg                                          s_dat_reserve_vld   = 'd0 ; 
+reg                                          s_dat_reserve_vld_d1= 'd0 ; 
+reg                                          s_pause_lock        = 'd0 ; 
+reg                                          s_cmd_rd_en         = 'd0 ; 
+reg           [ADDR_W         -1:0]          s_cmd_nxt_addr      = 'd0 ; 
+reg           [ADDR_W         -1:0]          s_addr_reserve      = 'd0 ; 
+reg           [ADDR_W         -1:0]          s_cur_addr          = 'd0 ; 
+reg           [BURST_LEN_W    -1:0]          s_burst_cnt         = 'd0 ; 
+reg           [BURST_NUM_W    -1:0]          s_line_cnt          = 'd0 ; 
+reg                                          s_last_burst        = 'd0 ; 
+reg                                          s_wdata_done_detect = 'd0 ; 
+reg                                          s_wdata_done_d1     = 'd0 ; 
+ 
+//-----------------------------------------------------------------------------------//
+//Wire declarations
+//-----------------------------------------------------------------------------------//
+wire          [LP_DAT_FIFO_RD_COUNT -1:0]          s_rd_dat_count       ; 
+wire                                               s_rdata_overflow     ; 
+wire                                               s_rdata_underflow    ; 
+
+
+wire                                               s_cmd_en_cdc         ; 
+wire                                               s_cmd_data_valid     ; 
+wire          [LP_CMD_ALL_LEN       -1:0]          s_cmd_dout           ; 
+wire          [LP_CMD_FIFO_COUNT    -1:0]          s_cmd_rd_data_count  ; 
+wire                                               s_usr_cmd_prog_full  ; 
+
+wire                                               s_ddr_prog_full      ; 
+wire                                               s_ddr_prog_full_cdc  ; 
+wire                                               s_wdata_rd_en        ; 
+wire          [START_ADDR_W         -1:0]          s_start_addr         ; 
+wire          [SKIP_ADDR_W          -1:0]          s_skip_addr          ; 
+wire          [BURST_NUM_W          -1:0]          s_burst_num          ; 
+wire          [BURST_LEN_W          -1:0]          s_burst_len          ; 
+wire                                               s_line_end           ; 
+wire                                               s_wdata_done         ; 
+
+//-----------------------------------------------------------------------------------//
+//Logic Function
+//-----------------------------------------------------------------------------------//
+//[1]
+always@(posedge user_clk_i)
+begin
+  s_usr_cmd_en <= (user_rst_i || (user_burst_length == 'd0) || (user_burst_num == 'd0)) ? 'd0 : user_cmd_en;
+end
+
+//[LP_CMD_ALL_LEN]
+always@(posedge user_clk_i)
+begin
+    s_usr_cmd <= {(user_burst_length-'d1), user_burst_num, user_skip_addr, user_start_addr};
+end
+
+generate
+  if(CMD_MODE == "SINGLE")
+  begin : u_cmd_none
+
+    xpm_cdc_pulse #(
+     .DEST_SYNC_FF   ( 6 ),// DECIMAL; range: 2-10
+     .INIT_SYNC_FF   ( 0 ),// DECIMAL; 0=disable simulation init values, 1=enable simulation init values
+     .REG_OUTPUT     ( 1 ),// DECIMAL; 0=disable registered output, 1=enable registered output
+     .RST_USED       ( 1 ),// DECIMAL; 0=no reset, 1=implement reset
+     .SIM_ASSERT_CHK ( 0 ) // DECIMAL; 0=disable simulation messages, 1=enable simulation messages
+    )
+    cmd_en_cdc(
+     .dest_pulse ( s_cmd_en_cdc ),
+     .dest_clk   ( ddr_clk_i    ),
+     .dest_rst   ( ddr_rst_i    ),
+     .src_clk    ( user_clk_i   ),
+     .src_pulse  ( s_usr_cmd_en ),
+     .src_rst    ( user_rst_i   ) 
+    );
+ 
+    //[1,0,0,0,1]
+    always@(posedge ddr_clk_i)
+    begin
+      if(ddr_rst_i)
+      begin
+        s_cmd_rdy_n <= 'd1;
+      end
+      else 
+      begin
+        s_cmd_rdy_n <= s_cmd_rd_en ? 'd1 : s_cmd_en_cdc ? 'd0 : s_cmd_rdy_n;
+      end
+    end
+
+    always@(posedge user_clk_i)
+    begin
+      if(user_rst_i)
+      begin
+        s_usr_cmd_busy_n <= 'd1;
+      end
+      else 
+      begin
+        s_usr_cmd_busy_n <= user_done ? 'd1 : s_usr_cmd_en ? 'd0 : s_usr_cmd_busy_n;
+      end
+    end
+
+    assign  user_cmd_tready = s_usr_cmd_busy_n;
+
+    //[1]
+    assign  arbiter_cmd_empty = s_cmd_rdy_n;
+
+    always@(posedge ddr_clk_i)
+    begin
+      s_cmd_rd_en_d1 <= s_cmd_rd_en;
+    end
+
+    assign  s_cmd_data_valid      = s_cmd_rd_en_d1;
+    assign  arbiter_cmd_prog_full = 'd0;
+
+    xpm_cdc_array_single #(
+     .DEST_SYNC_FF   ( 4              ),// DECIMAL; range: 2-10
+     .INIT_SYNC_FF   ( 0              ),// DECIMAL; 0=disable simulation init values, 1=enable simulation init values
+     .SIM_ASSERT_CHK ( 0              ),// DECIMAL; 0=disable simulation messages, 1=enable simulation messages
+     .SRC_INPUT_REG  ( 1              ),// DECIMAL; 0=do not register input, 1=register input
+     .WIDTH          ( LP_CMD_ALL_LEN ) // DECIMAL; range: 1-1024
+    )
+    u_xpm_cdc_array_single (
+     .dest_out ( s_cmd_dout ),
+     .dest_clk ( ddr_clk_i  ),
+     .src_clk  ( user_clk_i ),
+     .src_in   ( s_usr_cmd  ) 
+   );
+
+  end
+  else if(CMD_MODE == "STORE")
+  begin :u_cmd_use_fifo
+
+    xpm_fifo_async #(
+         .CDC_SYNC_STAGES     ( 2                  ),// DECIMAL
+         .DOUT_RESET_VALUE    ( "0"                ),// String
+         .ECC_MODE            ( "no_ecc"           ),// String
+         .FIFO_MEMORY_TYPE    ( "block"            ),// String
+         .FIFO_READ_LATENCY   ( 1                  ),// DECIMAL
+         .FIFO_WRITE_DEPTH    ( CMD_FIFO_DEPTH     ),// DECIMAL
+         .FULL_RESET_VALUE    ( 0                  ),// DECIMAL
+         .PROG_EMPTY_THRESH   ( 10                 ),// DECIMAL
+         .PROG_FULL_THRESH    ( LP_CMD_FIFO_PROG   ),// DECIMAL
+         .RD_DATA_COUNT_WIDTH ( LP_CMD_FIFO_COUNT  ),// DECIMAL
+         .READ_DATA_WIDTH     ( LP_CMD_FIFO_WIDTH  ),// DECIMAL
+         .READ_MODE           ( "std"              ),// String
+         .RELATED_CLOCKS      ( 0                  ),// DECIMAL
+         .SIM_ASSERT_CHK      ( 0                  ),// DECIMAL; 0=disable simulation messages, 1=enable simulation messages
+         .USE_ADV_FEATURES    ( "1503"             ),// String, all:"1f1f",now "1003" is enough
+         .WAKEUP_TIME         ( 0                  ),// DECIMAL
+         .WRITE_DATA_WIDTH    ( LP_CMD_FIFO_WIDTH  ),// DECIMAL
+         .WR_DATA_COUNT_WIDTH ( LP_CMD_FIFO_COUNT  ) // DECIMAL
+       )
+       ddr_wcmd_fifo 
+       (
+         .almost_empty  (                     ),// 1-bit output: Almost Empty : When asserted, this signal indicates that
+         .almost_full   (                     ),// 1-bit output: Almost Full: When asserted, this signal indicates that
+         .data_valid    ( s_cmd_data_valid    ),// 1-bit output: Read Data Valid: When asserted, this signal indicates
+         .dbiterr       (                     ),// 1-bit output: Double Bit Error: Indicates that the ECC decoder detected
+         .dout          ( s_cmd_dout[LP_CMD_FIFO_WIDTH-1:0] ),// READ_DATA_WIDTH-bit output: Read Data: The output data bus is driven
+         .empty         ( arbiter_cmd_empty         ),// 1-bit output: Empty Flag: When asserted, this signal indicates that the
+//         .full          ( s_cmd_full          ),// 1-bit output: Full Flag: When asserted, this signal indicates that the
+//         .overflow      ( s_cmd_overflow      ),// 1-bit output: Overflow: This signal indicates that a write request
+         .prog_empty    (                     ),// 1-bit output: Programmable Empty: This signal is asserted when the
+         .prog_full     ( s_usr_cmd_prog_full ),// 1-bit output: Programmable Full: This signal is asserted when the
+         .rd_data_count ( s_cmd_rd_data_count ),// RD_DATA_COUNT_WIDTH-bit output: Read Data Count: This bus indicates the
+         .rd_rst_busy   (                     ),// 1-bit output: Read Reset Busy: Active-High indicator that the FIFO read
+         .sbiterr       (                     ),// 1-bit output: Single Bit Error: Indicates that the ECC decoder detected
+         .underflow     (                     ),// 1-bit output: Underflow: Indicates that the read request (rd_en) during
+         .wr_ack        (                     ),// 1-bit output: Write Acknowledge: This signal indicates that a write
+//         .wr_data_count ( s_cmd_wr_data_count ),// WR_DATA_COUNT_WIDTH-bit output: Write Data Count: This bus indicates
+         .wr_rst_busy   (                     ),// 1-bit output: Write Reset Busy: Active-High indicator that the FIFO
+    
+         .din           ( s_usr_cmd [LP_CMD_FIFO_WIDTH-1:0] ),// WRITE_DATA_WIDTH-bit input: Write Data: The input data bus used when
+         .injectdbiterr ( 'd0                 ),// 1-bit input: Double Bit Error Injection: Injects a double bit error if
+         .injectsbiterr ( 'd0                 ),// 1-bit input: Single Bit Error Injection: Injects a single bit error if
+         .rd_clk        ( ddr_clk_i           ),// 1-bit input: Read clock: Used for read operation. rd_clk must be a free
+         .rd_en         ( s_cmd_rd_en         ),// 1-bit input: Read Enable: If the FIFO is not empty, asserting this
+         .rst           ( user_rst_i          ),// 1-bit input: Reset: Must be synchronous to wr_clk. The clock(s) can be
+         .sleep         ( 'd0                 ),// 1-bit input: Dynamic power saving: If sleep is High, the memory/fifo
+         .wr_clk        ( user_clk_i          ),// 1-bit input: Write clock: Used for write operation. wr_clk must be a
+         .wr_en         ( s_usr_cmd_en        ) // 1-bit input: Write Enable: If the FIFO is not full, asserting this
+       );
+
+    if(LP_CMD_ALL_LEN > 72)
+    begin : u_cmd_extra
+      xpm_fifo_async #(
+        .CDC_SYNC_STAGES     ( 2                       ),// DECIMAL
+        .DOUT_RESET_VALUE    ( "0"                     ),// String
+        .ECC_MODE            ( "no_ecc"                ),// String
+        .FIFO_MEMORY_TYPE    ( LP_CMD_EXTRA_FIFO_TYPE  ),// String
+        .FIFO_READ_LATENCY   ( 1                       ),// DECIMAL
+        .FIFO_WRITE_DEPTH    ( CMD_FIFO_DEPTH          ),// DECIMAL
+        .FULL_RESET_VALUE    ( 0                       ),// DECIMAL
+        .PROG_EMPTY_THRESH   ( 10                      ),// DECIMAL
+        .PROG_FULL_THRESH    ( LP_CMD_FIFO_PROG        ),// DECIMAL
+        .RD_DATA_COUNT_WIDTH ( LP_CMD_FIFO_COUNT       ),// DECIMAL
+        .READ_DATA_WIDTH     ( LP_CMD_EXTRA_FIFO_WIDTH ),// DECIMAL
+        .READ_MODE           ( "std"                   ),// String
+        .RELATED_CLOCKS      ( 0                       ),// DECIMAL
+        .SIM_ASSERT_CHK      ( 0                       ),// DECIMAL; 0=disable simulation messages, 1=enable simulation messages
+        .USE_ADV_FEATURES    ( "1503"                  ),// String, all:"1f1f",now "1003" is enough
+        .WAKEUP_TIME         ( 0                       ),// DECIMAL
+        .WRITE_DATA_WIDTH    ( LP_CMD_EXTRA_FIFO_WIDTH ),// DECIMAL
+        .WR_DATA_COUNT_WIDTH ( LP_CMD_FIFO_COUNT       ) // DECIMAL
+      )
+      ddr_wcmd_extra_fifo 
+      (
+        .dout          ( s_cmd_dout[LP_CMD_ALL_LEN-1:LP_CMD_FIFO_WIDTH] ),// READ_DATA_WIDTH-bit output: Read Data: The output data bus is driven
+        .din           ( s_usr_cmd [LP_CMD_ALL_LEN-1:LP_CMD_FIFO_WIDTH] ),// WRITE_DATA_WIDTH-bit input: Write Data: The input data bus used when
+        .injectdbiterr ( 'd0          ),// 1-bit input: Double Bit Error Injection: Injects a double bit error if
+        .injectsbiterr ( 'd0          ),// 1-bit input: Single Bit Error Injection: Injects a single bit error if
+        .rd_clk        ( ddr_clk_i    ),// 1-bit input: Read clock: Used for read operation. rd_clk must be a free
+        .rd_en         ( s_cmd_rd_en  ),// 1-bit input: Read Enable: If the FIFO is not empty, asserting this
+        .rst           ( user_rst_i   ),// 1-bit input: Reset: Must be synchronous to wr_clk. The clock(s) can be
+        .sleep         ( 'd0          ),// 1-bit input: Dynamic power saving: If sleep is High, the memory/fifo
+        .wr_clk        ( user_clk_i   ),// 1-bit input: Write clock: Used for write operation. wr_clk must be a
+        .wr_en         ( s_usr_cmd_en ) // 1-bit input: Write Enable: If the FIFO is not full, asserting this
+      );
+    end
+
+    always@(posedge ddr_clk_i)
+    begin
+      s_cmd_prog_full <= (s_cmd_rd_data_count >= CMD_FIFO_PROG_FULL);
+    end
+
+    assign  arbiter_cmd_prog_full = s_cmd_prog_full;
+    assign  user_cmd_tready = (~s_usr_cmd_prog_full);
+
+  end
+endgenerate
+
+xpm_fifo_async #(
+     .CDC_SYNC_STAGES     ( 2                            ),// DECIMAL
+     .DOUT_RESET_VALUE    ( "0"                          ),// String
+     .ECC_MODE            ( "no_ecc"                     ),// String
+     .FIFO_MEMORY_TYPE    ( "block"                      ),// String
+     .FIFO_READ_LATENCY   ( 1                            ),// DECIMAL
+     .FIFO_WRITE_DEPTH    ( LP_DAT_FIFO_WR_DEPTH         ),// DECIMAL
+     .FULL_RESET_VALUE    ( 0                            ),// DECIMAL
+     .PROG_EMPTY_THRESH   ( 10                           ),// DECIMAL
+     .PROG_FULL_THRESH    ( LP_DAT_FIFO_WR_PROG_FULL_NUM ),// DECIMAL
+     .RD_DATA_COUNT_WIDTH ( LP_DAT_FIFO_RD_COUNT         ),// DECIMAL
+     .READ_DATA_WIDTH     ( LP_DAT_FIFO_RD_DATA_WIDTH    ),// DECIMAL
+     .READ_MODE           ( "fwft"                       ),// String
+     .RELATED_CLOCKS      ( 0                            ),// DECIMAL
+     .SIM_ASSERT_CHK      ( 0                            ),// DECIMAL; 0=disable simulation messages, 1=enable simulation messages
+     .USE_ADV_FEATURES    ( "1503"                       ),// String, all:"1f1f",now "" is enough
+     .WAKEUP_TIME         ( 0                            ),// DECIMAL
+     .WRITE_DATA_WIDTH    ( DDR_DATA_WIDTH               ),// DECIMAL
+     .WR_DATA_COUNT_WIDTH ( LP_DAT_FIFO_WR_COUNT         ) // DECIMAL
+   )
+   ddr_rdata_fifo 
+   (
+     .almost_empty  (                    ),// 1-bit output: Almost Empty : When asserted, this signal indicates that
+     .almost_full   (                    ),// 1-bit output: Almost Full: When asserted, this signal indicates that
+     .data_valid    ( user_rd_data_vld   ),// 1-bit output: Read Data Valid: When asserted, this signal indicates
+     .dbiterr       (                    ),// 1-bit output: Double Bit Error: Indicates that the ECC decoder detected
+     .dout          ( user_rd_data       ),// READ_DATA_WIDTH-bit output: Read Data: The output data bus is driven
+     .empty         ( user_data_rd_empty ),// 1-bit output: Empty Flag: When asserted, this signal indicates that the
+     .full          (                    ),// 1-bit output: Full Flag: When asserted, this signal indicates that the
+     .overflow      ( s_rdata_overflow   ),// 1-bit output: Overflow: This signal indicates that a write request
+     .prog_empty    (                    ),// 1-bit output: Programmable Empty: This signal is asserted when the
+     .prog_full     ( s_ddr_prog_full    ),// 1-bit output: Programmable Full: This signal is asserted when the
+     .rd_data_count ( s_rd_dat_count     ),// RD_DATA_COUNT_WIDTH-bit output: Read Data Count: This bus indicates the
+     .rd_rst_busy   (                    ),// 1-bit output: Read Reset Busy: Active-High indicator that the FIFO read
+     .sbiterr       (                    ),// 1-bit output: Single Bit Error: Indicates that the ECC decoder detected
+     .underflow     ( s_rdata_underflow  ),// 1-bit output: Underflow: Indicates that the read request (rd_en) during
+     .wr_ack        (                    ),// 1-bit output: Write Acknowledge: This signal indicates that a write
+     .wr_data_count (                    ),// WR_DATA_COUNT_WIDTH-bit output: Write Data Count: This bus indicates
+     .wr_rst_busy   (                    ),// 1-bit output: Write Reset Busy: Active-High indicator that the FIFO
+     .din           ( ddr_rdata          ),// WRITE_DATA_WIDTH-bit input: Write Data: The input data bus used when
+     .injectdbiterr ( 'd0                ),// 1-bit input: Double Bit Error Injection: Injects a double bit error if
+     .injectsbiterr ( 'd0                ),// 1-bit input: Single Bit Error Injection: Injects a single bit error if
+     .rd_clk        ( user_clk_i         ),// 1-bit input: Read clock: Used for read operation. rd_clk must be a free
+     .rd_en         ( user_data_rd_en    ),// 1-bit input: Read Enable: If the FIFO is not empty, asserting this
+     .rst           ( ddr_rst_i          ),// 1-bit input: Reset: Must be synchronous to wr_clk. The clock(s) can be
+     .sleep         ( 'd0                ),// 1-bit input: Dynamic power saving: If sleep is High, the memory/fifo
+     .wr_clk        ( ddr_clk_i          ),// 1-bit input: Write clock: Used for write operation. wr_clk must be a
+     .wr_en         ( ddr_rdata_vld      ) // 1-bit input: Write Enable: If the FIFO is not full, asserting this
+   );
+
+always@(posedge user_clk_i)
+begin
+  user_rd_data_rdy <= (s_rd_dat_count >= DATA_FIFO_RDY_NUM);
+end
+
+xpm_cdc_single #(
+   .DEST_SYNC_FF(4),   // DECIMAL; range: 2-10
+   .INIT_SYNC_FF(0),   // DECIMAL; 0=disable simulation init values, 1=enable simulation init values
+   .SIM_ASSERT_CHK(1), // DECIMAL; 0=disable simulation messages, 1=enable simulation messages
+   .SRC_INPUT_REG(0)   // DECIMAL; 0=do not register input, 1=register input
+)
+u_ddr_prog_full_cdc(
+     .dest_out ( s_ddr_prog_full_cdc ),// 1-bit output: src_in synchronized to the destination clock domain. This output is
+     .dest_clk ( user_clk_i          ),// 1-bit input: Clock signal for the destination clock domain.
+     .src_clk  ( ddr_clk_i           ),// 1-bit input: optional; required when SRC_INPUT_REG = 1
+     .src_in   ( s_ddr_prog_full     ) // 1-bit input: Input signal to be synchronized to dest_clk domain.
+);
+
+//-----------------------------------------------------------------------------------//
+//Logic code
+//-----------------------------------------------------------------------------------//
+//[LP_FSM_DW]
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    s_fsm_cur <= IDLE;
+  end
+  else
+  begin
+    s_fsm_cur <= s_fsm_nxt;
+  end
+end
+
+always @(*) 
+begin
+  case(s_fsm_cur)
+
+    IDLE:
+    begin
+      if(s_cmd_data_valid)
+      begin
+        s_fsm_nxt = FSM_FIFO_RD;
+      end
+      else begin
+        s_fsm_nxt = IDLE;
+      end      
+    end
+
+    FSM_FIFO_RD:
+    begin
+      if((!ddr_rdy) && (!s_pause_lock))
+      begin
+        s_fsm_nxt = FSM_APP_PAUSE;
+      end
+      else if(!arbiter_cmd_busy)
+      begin
+        s_fsm_nxt = IDLE;
+      end
+      else begin
+        s_fsm_nxt = FSM_FIFO_RD;
+      end
+    end
+
+    FSM_APP_PAUSE:
+    begin
+      if(ddr_rdy && arbiter_grant)
+      begin
+        s_fsm_nxt = FSM_RESERVE_RD;
+      end
+      else begin
+        s_fsm_nxt = FSM_APP_PAUSE;
+      end      
+    end
+    
+    FSM_RESERVE_RD:
+    begin
+      s_fsm_nxt = FSM_RESERVE_APP_EN;
+    end
+
+    FSM_RESERVE_APP_EN:
+    begin
+      if(!ddr_rdy)
+      begin
+        s_fsm_nxt = FSM_APP_PAUSE;
+      end
+      else
+      begin
+        s_fsm_nxt = FSM_RESERVE_WAIT_RDY;
+      end
+    end
+
+    FSM_RESERVE_WAIT_RDY:
+    begin
+      if(!arbiter_cmd_busy)
+      begin
+        s_fsm_nxt = IDLE;
+      end
+      else begin
+        s_fsm_nxt = FSM_FIFO_RD;
+      end      
+    end
+
+    default :
+    begin
+      s_fsm_nxt = IDLE;
+    end
+  endcase
+end
+
+//[1]
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    s_wdat_rd_en_pass <= 'd0;
+  end
+  else 
+  begin
+    s_wdat_rd_en_pass <= ((s_fsm_cur == FSM_FIFO_RD) && (((!ddr_rdy) && (!s_pause_lock)) || (!arbiter_cmd_busy))) ? 'd0 :
+                         (((s_fsm_cur == IDLE) && s_cmd_data_valid) || ((s_fsm_cur == FSM_RESERVE_WAIT_RDY) && arbiter_cmd_busy)) ? 'd1 : s_wdat_rd_en_pass;
+  end
+end
+
+always@(posedge ddr_clk_i)
+begin
+  s_dat_reserve_vld    <= ((s_fsm_cur == FSM_APP_PAUSE) && ddr_rdy && arbiter_grant);
+  s_dat_reserve_vld_d1 <= s_dat_reserve_vld;
+end
+
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    s_pause_lock <= 'd0;
+  end
+  else 
+  begin
+    s_pause_lock <= ((s_fsm_cur == FSM_FIFO_RD) && s_wdata_rd_en) ? 'd0 : (((s_fsm_cur == IDLE) && s_cmd_data_valid) || (s_fsm_cur == FSM_RESERVE_WAIT_RDY)) ? 'd1 : s_pause_lock;
+  end
+end
+
+//[3]
+assign  ddr_cmd = 'd1;
+
+//[1]
+always@(posedge ddr_clk_i)
+begin
+  s_cmd_rd_en <= (~arbiter_cmd_empty) & arbiter_done & arbiter_grant & (~arbiter_cmd_busy);
+end
+
+assign  s_wdata_rd_en = arbiter_grant & arbiter_cmd_busy & ddr_rdy & s_wdat_rd_en_pass;
+assign  ddr_en        = s_wdata_rd_en | s_dat_reserve_vld;
+
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    arbiter_cmd_busy <= 'd0;
+  end
+  else 
+  begin
+    arbiter_cmd_busy <= s_wdata_done ? 'd0 : s_cmd_data_valid ? 'd1 : arbiter_cmd_busy;
+  end
+end
+
+//[START_ADDR_W]
+assign  s_start_addr = s_cmd_dout[0      +: START_ADDR_W];
+//[SKIP_ADDR_W]
+assign  s_skip_addr  = s_cmd_dout[START_ADDR_W +: SKIP_ADDR_W];
+//[BURST_NUM_W]
+assign  s_burst_num  = s_cmd_dout[(START_ADDR_W+SKIP_ADDR_W) +: BURST_NUM_W];
+//[BURST_LEN_W]
+assign  s_burst_len  = s_cmd_dout[(START_ADDR_W+SKIP_ADDR_W+BURST_NUM_W) +: BURST_LEN_W];
+
+//[ADDR_W]
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    s_cmd_nxt_addr <= 'd0;
+  end
+  else if(s_cmd_data_valid)
+  begin
+    s_cmd_nxt_addr <= s_start_addr + s_skip_addr;
+  end
+  else if(s_line_end)
+  begin
+    s_cmd_nxt_addr <= s_cmd_nxt_addr + s_skip_addr;
+  end
+  else
+  begin
+    s_cmd_nxt_addr <= s_cmd_nxt_addr;
+  end
+end
+
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    s_addr_reserve <= 'd0;
+  end
+  else if(s_wdata_rd_en)
+  begin
+    s_addr_reserve <= s_cur_addr;
+  end
+  else
+  begin
+    s_addr_reserve <= s_addr_reserve;
+  end
+end
+
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    s_cur_addr <= 'd0;
+  end
+  else if(s_cmd_data_valid)
+  begin
+    s_cur_addr <= s_start_addr;
+  end
+  else if(s_line_end)
+  begin
+    s_cur_addr <= s_cmd_nxt_addr;
+  end
+  else if(s_wdata_rd_en)
+  begin
+    s_cur_addr <= s_cur_addr + ADDR_STEP;
+  end
+  else
+  begin
+    s_cur_addr <= s_cur_addr;
+  end
+end
+
+assign ddr_addr = s_dat_reserve_vld ? s_addr_reserve : s_cur_addr;
+
+//[BURST_LEN_W]
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    s_burst_cnt <= 'd0;
+  end
+  else if(s_line_end || s_cmd_rd_en)
+  begin
+    s_burst_cnt <= 'd0;
+  end
+  else if(s_wdata_rd_en)
+  begin
+    s_burst_cnt <= s_burst_cnt + 'd1;
+  end
+  else
+  begin
+    s_burst_cnt <= s_burst_cnt;
+  end
+end
+
+//[BURST_NUM_W]
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    s_line_cnt <= 'd0;
+  end
+  else if(s_cmd_rd_en)
+  begin
+    s_line_cnt <= 'd0;
+  end
+  else if(s_line_end)
+  begin
+    s_line_cnt <= s_line_cnt + 'd1;
+  end
+  else
+  begin
+    s_line_cnt <= s_line_cnt;
+  end
+end
+
+//[1]
+assign  s_line_end = s_wdata_rd_en && (s_burst_cnt == s_burst_len);
+
+always@(posedge ddr_clk_i)
+begin
+  if(ddr_rst_i)
+  begin
+    s_last_burst <= 'd0;
+  end
+  else if(s_cmd_rd_en)
+  begin
+    s_last_burst <= 'd0;
+  end
+  else if((s_cmd_data_valid && (s_burst_num == 'd1)) || (s_line_end && (s_line_cnt == (s_burst_num - 'd2))))
+  begin
+    s_last_burst <= 'd1;
+  end
+  else
+  begin
+    s_last_burst <= s_last_burst;
+  end
+end
+
+assign  s_wdata_done = s_last_burst & s_line_end;
+
+always@(posedge ddr_clk_i)
+begin
+  s_wdata_done_detect <= ddr_rst_i ? 'd0 : arbiter_cmd_done ? 'd0 : s_wdata_done ? 'd1 : s_wdata_done_detect;
+end
+
+always@(posedge ddr_clk_i)
+begin
+  s_wdata_done_d1 <= s_wdata_done;
+end
+
+//防止最后1个数据是reserve data误报cmd_done
+always@(posedge ddr_clk_i)
+begin
+  arbiter_cmd_done <= (s_wdata_done_d1 & ddr_rdy) | (s_wdata_done_detect & s_dat_reserve_vld_d1 & ddr_rdy);
+end
+
+xpm_cdc_pulse #(
+ .DEST_SYNC_FF   ( 2 ),// DECIMAL; range: 2-10
+ .INIT_SYNC_FF   ( 0 ),// DECIMAL; 0=disable simulation init values, 1=enable simulation init values
+ .REG_OUTPUT     ( 1 ),// DECIMAL; 0=disable registered output, 1=enable registered output
+ .RST_USED       ( 0 ),// DECIMAL; 0=no reset, 1=implement reset
+ .SIM_ASSERT_CHK ( 0 ) // DECIMAL; 0=disable simulation messages, 1=enable simulation messages
+)
+wr_done_cdc_pulse(
+     .dest_pulse ( user_done       ),
+     .dest_clk   ( user_clk_i      ),
+     .dest_rst   ( 'd0             ),
+     .src_clk    ( ddr_clk_i       ),
+     .src_pulse  ( s_wdata_done_d1 ),
+     .src_rst    ( 'd0             ) 
+);
+
+//assign  user_tready = (~s_usr_cmd_prog_full) & (~s_ddr_prog_full_cdc);
+assign  user_dat_prog_full = s_ddr_prog_full_cdc;
+assign  arbiter_priority_raise = 0;
+
+endmodule 

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7k325tffg900-2" LaunchTime="1786240720">
+  <File Type="PA-TCL" Name="ddr3_ctrl.tcl"/>
+  <File Type="REPORTS-TCL" Name="ddr3_ctrl_reports.tcl"/>
+  <File Type="BITSTR-MSK" Name="ddr3_ctrl.msk"/>
+  <File Type="RDI-RDI" Name="ddr3_ctrl.vdi"/>
+  <File Type="BG-BIT" Name="ddr3_ctrl.bit"/>
+  <File Type="BG-DRC" Name="ddr3_ctrl.drc"/>
+  <File Type="BG-BGN" Name="ddr3_ctrl.bgn"/>
+  <File Type="BG-BIN" Name="ddr3_ctrl.bin"/>
+  <File Type="BITSTR-RBT" Name="ddr3_ctrl.rbt"/>
+  <File Type="BITSTR-NKY" Name="ddr3_ctrl.nky"/>
+  <File Type="BITSTR-BMM" Name="ddr3_ctrl_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="ddr3_ctrl.mmi"/>
+  <File Type="BITSTR-SYSDEF" Name="ddr3_ctrl.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="ddr3_ctrl.ltx"/>
+  <File Type="RCFI_FILE" Name="ddr3_ctrl.rcfi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="OPT-DRC" Name="ddr3_ctrl_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="ddr3_ctrl.hwdef"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="ddr3_ctrl_incremental_reuse_pre_placed.rpt"/>
+  <File Type="ROUTE-DCP" Name="ddr3_ctrl_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="ddr3_ctrl_routed_error.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="ddr3_ctrl_routed_bb.dcp"/>
+  <File Type="ROUTE-TIMING-PB" Name="ddr3_ctrl_timing_summary_routed.pb"/>
+  <File Type="OPT-DCP" Name="ddr3_ctrl_opt.dcp"/>
+  <File Type="PLACE-DCP" Name="ddr3_ctrl_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="ddr3_ctrl_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="ddr3_ctrl_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="ddr3_ctrl_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="ddr3_ctrl_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="ddr3_ctrl_postroute_physopt_bb.dcp"/>
+  <File Type="PDI-FILE" Name="ddr3_ctrl.pdi"/>
+  <File Type="CFI_FILE" Name="ddr3_ctrl.cfi"/>
+  <File Type="RNPI_FILE" Name="ddr3_ctrl.rnpi"/>
+  <File Type="NPI_FILE" Name="ddr3_ctrl.npi"/>
+  <File Type="RBD_FILE" Name="ddr3_ctrl.rbd"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../../ddr_arbiter.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../ddr_process.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../ddr_user_rd_if.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../ddr_user_wr_if.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../ddr3_ctrl.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/ip/mig_7series_0/mig_a.prj">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="ScopedToCell" Val="mig_7series_0"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/ip/mig_7series_0/mig_b.prj">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="ScopedToCell" Val="mig_7series_0"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="ddr3_ctrl"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2019"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="mig_7series_0"/>
+</GenRun>

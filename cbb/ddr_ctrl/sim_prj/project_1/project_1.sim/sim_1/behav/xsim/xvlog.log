@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_template_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx

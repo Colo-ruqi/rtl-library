@@ -1,0 +1,1891 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="\$unit_ddr3_bfm_sv " />
+            <top_module name="glbl" />
+            <top_module name="tb_top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="155060118645fs"></ZoomEndTime>
+      <Cursor1Time time="21419031840fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="216"></NameColumnWidth>
+      <ValueColumnWidth column_width="64"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="7" />
+   <wvobject fp_name="group92" type="group">
+      <obj_property name="label">tb_top</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top/ddr_sys_rst_n" type="logic">
+         <obj_property name="ElementShortName">ddr_sys_rst_n</obj_property>
+         <obj_property name="ObjectShortName">ddr_sys_rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr_sys_rst" type="logic">
+         <obj_property name="ElementShortName">ddr_sys_rst</obj_property>
+         <obj_property name="ObjectShortName">ddr_sys_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_dq_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_dq_fpga[15:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_dq_fpga[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_dqs_p_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_dqs_p_fpga[1:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_dqs_p_fpga[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_dqs_n_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_dqs_n_fpga[1:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_dqs_n_fpga[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_addr_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_addr_fpga[14:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_addr_fpga[14:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_ba_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_ba_fpga[2:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_ba_fpga[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_ras_n_fpga" type="logic">
+         <obj_property name="ElementShortName">ddr3_ras_n_fpga</obj_property>
+         <obj_property name="ObjectShortName">ddr3_ras_n_fpga</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_cas_n_fpga" type="logic">
+         <obj_property name="ElementShortName">ddr3_cas_n_fpga</obj_property>
+         <obj_property name="ObjectShortName">ddr3_cas_n_fpga</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_we_n_fpga" type="logic">
+         <obj_property name="ElementShortName">ddr3_we_n_fpga</obj_property>
+         <obj_property name="ObjectShortName">ddr3_we_n_fpga</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_reset_n" type="logic">
+         <obj_property name="ElementShortName">ddr3_reset_n</obj_property>
+         <obj_property name="ObjectShortName">ddr3_reset_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_cke_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_cke_fpga[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_cke_fpga[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_ck_p_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_ck_p_fpga[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_ck_p_fpga[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_ck_n_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_ck_n_fpga[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_ck_n_fpga[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_dm_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_dm_fpga[1:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_dm_fpga[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr3_odt_fpga" type="array">
+         <obj_property name="ElementShortName">ddr3_odt_fpga[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr3_odt_fpga[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/init_calib_complete" type="logic">
+         <obj_property name="ElementShortName">init_calib_complete</obj_property>
+         <obj_property name="ObjectShortName">init_calib_complete</obj_property>
+         <obj_property name="CustomSignalColor">#FAAFBE</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr_sys_clk_i" type="logic">
+         <obj_property name="ElementShortName">ddr_sys_clk_i</obj_property>
+         <obj_property name="ObjectShortName">ddr_sys_clk_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/ddr_clk_ref_i" type="logic">
+         <obj_property name="ElementShortName">ddr_clk_ref_i</obj_property>
+         <obj_property name="ObjectShortName">ddr_clk_ref_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_clk_i" type="array">
+         <obj_property name="ElementShortName">w_c0_user_clk_i[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_clk_i[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_rst_i" type="array">
+         <obj_property name="ElementShortName">w_c0_user_rst_i[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_rst_i[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_cmd_en" type="array">
+         <obj_property name="ElementShortName">w_c0_user_cmd_en[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_cmd_en[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_busrt_length" type="array">
+         <obj_property name="ElementShortName">w_c0_user_busrt_length[63:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_busrt_length[63:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_busrt_num" type="array">
+         <obj_property name="ElementShortName">w_c0_user_busrt_num[63:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_busrt_num[63:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_start_addr" type="array">
+         <obj_property name="ElementShortName">w_c0_user_start_addr[67:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_start_addr[67:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_skip_addr" type="array">
+         <obj_property name="ElementShortName">w_c0_user_skip_addr[63:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_skip_addr[63:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_done" type="array">
+         <obj_property name="ElementShortName">w_c0_user_done[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_done[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_cmd_tready" type="array">
+         <obj_property name="ElementShortName">w_c0_user_cmd_tready[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_cmd_tready[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_dat_prog_full" type="array">
+         <obj_property name="ElementShortName">w_c0_user_dat_prog_full[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_dat_prog_full[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_wr_en" type="array">
+         <obj_property name="ElementShortName">w_c0_user_wr_en[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_wr_en[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_wr_data" type="array">
+         <obj_property name="ElementShortName">w_c0_user_wr_data[255:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_wr_data[255:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_rd_en" type="array">
+         <obj_property name="ElementShortName">w_c0_user_rd_en[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_rd_en[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_rd_empty" type="array">
+         <obj_property name="ElementShortName">w_c0_user_rd_empty[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_rd_empty[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_rd_rdy" type="array">
+         <obj_property name="ElementShortName">w_c0_user_rd_rdy[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_rd_rdy[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_rvld" type="array">
+         <obj_property name="ElementShortName">w_c0_user_rvld[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_rvld[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/w_c0_user_rdata" type="array">
+         <obj_property name="ElementShortName">w_c0_user_rdata[255:0]</obj_property>
+         <obj_property name="ObjectShortName">w_c0_user_rdata[255:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/s_usr_clk" type="logic">
+         <obj_property name="ElementShortName">s_usr_clk</obj_property>
+         <obj_property name="ObjectShortName">s_usr_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/s_ddr_clk_sync_rst" type="logic">
+         <obj_property name="ElementShortName">s_ddr_clk_sync_rst</obj_property>
+         <obj_property name="ObjectShortName">s_ddr_clk_sync_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_cmd_en1" type="logic">
+         <obj_property name="ElementShortName">rd_cmd_en1</obj_property>
+         <obj_property name="ObjectShortName">rd_cmd_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_cmd_en0" type="logic">
+         <obj_property name="ElementShortName">rd_cmd_en0</obj_property>
+         <obj_property name="ObjectShortName">rd_cmd_en0</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_cmd_en1" type="logic">
+         <obj_property name="ElementShortName">wr_cmd_en1</obj_property>
+         <obj_property name="ObjectShortName">wr_cmd_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_cmd_en0" type="logic">
+         <obj_property name="ElementShortName">wr_cmd_en0</obj_property>
+         <obj_property name="ObjectShortName">wr_cmd_en0</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_bl0" type="array">
+         <obj_property name="ElementShortName">wr_bl0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_bl0[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_bl1" type="array">
+         <obj_property name="ElementShortName">wr_bl1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_bl1[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_bl0" type="array">
+         <obj_property name="ElementShortName">rd_bl0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_bl0[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_bl1" type="array">
+         <obj_property name="ElementShortName">rd_bl1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_bl1[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_bn0" type="array">
+         <obj_property name="ElementShortName">wr_bn0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_bn0[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_bn1" type="array">
+         <obj_property name="ElementShortName">wr_bn1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_bn1[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_bn0" type="array">
+         <obj_property name="ElementShortName">rd_bn0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_bn0[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_bn1" type="array">
+         <obj_property name="ElementShortName">rd_bn1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_bn1[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_start_addr0" type="array">
+         <obj_property name="ElementShortName">wr_start_addr0[16:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_start_addr0[16:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_start_addr1" type="array">
+         <obj_property name="ElementShortName">wr_start_addr1[16:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_start_addr1[16:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_start_addr0" type="array">
+         <obj_property name="ElementShortName">rd_start_addr0[16:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_start_addr0[16:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_start_addr1" type="array">
+         <obj_property name="ElementShortName">rd_start_addr1[16:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_start_addr1[16:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_skip_addr0" type="array">
+         <obj_property name="ElementShortName">wr_skip_addr0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_skip_addr0[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_skip_addr1" type="array">
+         <obj_property name="ElementShortName">wr_skip_addr1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_skip_addr1[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_skip_addr0" type="array">
+         <obj_property name="ElementShortName">rd_skip_addr0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_skip_addr0[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_skip_addr1" type="array">
+         <obj_property name="ElementShortName">rd_skip_addr1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_skip_addr1[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/usr_clk" type="logic">
+         <obj_property name="ElementShortName">usr_clk</obj_property>
+         <obj_property name="ObjectShortName">usr_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_en0" type="logic">
+         <obj_property name="ElementShortName">wr_en0</obj_property>
+         <obj_property name="ObjectShortName">wr_en0</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_dat0" type="array">
+         <obj_property name="ElementShortName">wr_dat0[127:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_dat0[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_en1" type="logic">
+         <obj_property name="ElementShortName">wr_en1</obj_property>
+         <obj_property name="ObjectShortName">wr_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/wr_dat1" type="array">
+         <obj_property name="ElementShortName">wr_dat1[127:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_dat1[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_en0" type="logic">
+         <obj_property name="ElementShortName">rd_en0</obj_property>
+         <obj_property name="ObjectShortName">rd_en0</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_en1" type="logic">
+         <obj_property name="ElementShortName">rd_en1</obj_property>
+         <obj_property name="ObjectShortName">rd_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_dat0_vld" type="logic">
+         <obj_property name="ElementShortName">rd_dat0_vld</obj_property>
+         <obj_property name="ObjectShortName">rd_dat0_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_dat0" type="array">
+         <obj_property name="ElementShortName">rd_dat0[127:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_dat0[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_dat1_vld" type="logic">
+         <obj_property name="ElementShortName">rd_dat1_vld</obj_property>
+         <obj_property name="ObjectShortName">rd_dat1_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/rd_dat1" type="array">
+         <obj_property name="ElementShortName">rd_dat1[127:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_dat1[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/WR_MODE" type="array">
+         <obj_property name="ElementShortName">WR_MODE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_MODE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/RD_MODE" type="array">
+         <obj_property name="ElementShortName">RD_MODE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_MODE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/WR_TIME_MODE" type="array">
+         <obj_property name="ElementShortName">WR_TIME_MODE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_TIME_MODE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/WR_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">WR_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/C0_WR_USER_NUM" type="array">
+         <obj_property name="ElementShortName">C0_WR_USER_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_WR_USER_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/C0_RD_USER_NUM" type="array">
+         <obj_property name="ElementShortName">C0_RD_USER_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_RD_USER_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/C0_USER_NUM" type="array">
+         <obj_property name="ElementShortName">C0_USER_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_USER_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/CMD_MODE" type="array">
+         <obj_property name="ElementShortName">CMD_MODE[47:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_MODE[47:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/C0_WR_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C0_WR_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_WR_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/C0_RD_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C0_RD_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_RD_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/START_ADDR_W" type="array">
+         <obj_property name="ElementShortName">START_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">START_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/SKIP_ADDR_W" type="array">
+         <obj_property name="ElementShortName">SKIP_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SKIP_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/BURST_LEN_W" type="array">
+         <obj_property name="ElementShortName">BURST_LEN_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_LEN_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/BURST_NUM_W" type="array">
+         <obj_property name="ElementShortName">BURST_NUM_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_NUM_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/CMD_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/CMD_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/WR_DATA_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">WR_DATA_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/WR_DATA_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">WR_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/RD_DATA_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">RD_DATA_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/RD_DATA_FIFO_RDY_NUM" type="array">
+         <obj_property name="ElementShortName">RD_DATA_FIFO_RDY_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_FIFO_RDY_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/RD_DATA_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">RD_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/USR_PRD" type="array">
+         <obj_property name="ElementShortName">USR_PRD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">USR_PRD[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/tb_top/init_calib_complete" type="logic">
+      <obj_property name="ElementShortName">init_calib_complete</obj_property>
+      <obj_property name="ObjectShortName">init_calib_complete</obj_property>
+      <obj_property name="CustomSignalColor">#FAAFBE</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="group93" type="group">
+      <obj_property name="label">dut_top</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top/u_dut_top/clk_ref_i" type="logic">
+         <obj_property name="ElementShortName">clk_ref_i</obj_property>
+         <obj_property name="ObjectShortName">clk_ref_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/sys_clk_i" type="logic">
+         <obj_property name="ElementShortName">sys_clk_i</obj_property>
+         <obj_property name="ObjectShortName">sys_clk_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/sys_rst" type="logic">
+         <obj_property name="ElementShortName">sys_rst</obj_property>
+         <obj_property name="ObjectShortName">sys_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_dq" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_dq[15:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_dq[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_dqs_n" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_dqs_n[1:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_dqs_n[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_dqs_p" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_dqs_p[1:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_dqs_p[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_reset_n" type="logic">
+         <obj_property name="ElementShortName">c0_ddr3_reset_n</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_reset_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_we_n" type="logic">
+         <obj_property name="ElementShortName">c0_ddr3_we_n</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_we_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_ras_n" type="logic">
+         <obj_property name="ElementShortName">c0_ddr3_ras_n</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_ras_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_cas_n" type="logic">
+         <obj_property name="ElementShortName">c0_ddr3_cas_n</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_cas_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_cke" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_cke[0:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_cke[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_ck_p" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_ck_p[0:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_ck_p[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_ck_n" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_ck_n[0:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_ck_n[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_cs_n" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_cs_n[0:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_cs_n[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_odt" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_odt[0:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_odt[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_ba" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_ba[2:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_ba[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_dm" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_dm[1:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_dm[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ddr3_addr" type="array">
+         <obj_property name="ElementShortName">c0_ddr3_addr[14:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_ddr3_addr[14:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ui_clk" type="logic">
+         <obj_property name="ElementShortName">c0_ui_clk</obj_property>
+         <obj_property name="ObjectShortName">c0_ui_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_ui_clk_sync_rst" type="logic">
+         <obj_property name="ElementShortName">c0_ui_clk_sync_rst</obj_property>
+         <obj_property name="ObjectShortName">c0_ui_clk_sync_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_init_calib_complete" type="logic">
+         <obj_property name="ElementShortName">c0_init_calib_complete</obj_property>
+         <obj_property name="ObjectShortName">c0_init_calib_complete</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_device_temp" type="array">
+         <obj_property name="ElementShortName">c0_device_temp[11:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_device_temp[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_clk_i" type="array">
+         <obj_property name="ElementShortName">c0_user_clk_i[3:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_clk_i[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_rst_i" type="array">
+         <obj_property name="ElementShortName">c0_user_rst_i[3:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_rst_i[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_cmd_en" type="array">
+         <obj_property name="ElementShortName">c0_user_cmd_en[3:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_cmd_en[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_busrt_length" type="array">
+         <obj_property name="ElementShortName">c0_user_busrt_length[63:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_busrt_length[63:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_busrt_num" type="array">
+         <obj_property name="ElementShortName">c0_user_busrt_num[63:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_busrt_num[63:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_start_addr" type="array">
+         <obj_property name="ElementShortName">c0_user_start_addr[67:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_start_addr[67:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_skip_addr" type="array">
+         <obj_property name="ElementShortName">c0_user_skip_addr[63:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_skip_addr[63:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_done" type="array">
+         <obj_property name="ElementShortName">c0_user_done[3:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_done[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_cmd_tready" type="array">
+         <obj_property name="ElementShortName">c0_user_cmd_tready[3:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_cmd_tready[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_dat_prog_full" type="array">
+         <obj_property name="ElementShortName">c0_user_dat_prog_full[3:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_dat_prog_full[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_wr_en" type="array">
+         <obj_property name="ElementShortName">c0_user_wr_en[1:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_wr_en[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_wr_data" type="array">
+         <obj_property name="ElementShortName">c0_user_wr_data[255:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_wr_data[255:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_rd_en" type="array">
+         <obj_property name="ElementShortName">c0_user_rd_en[1:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_rd_en[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_rd_empty" type="array">
+         <obj_property name="ElementShortName">c0_user_rd_empty[1:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_rd_empty[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_rd_rdy" type="array">
+         <obj_property name="ElementShortName">c0_user_rd_rdy[1:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_rd_rdy[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_rvld" type="array">
+         <obj_property name="ElementShortName">c0_user_rvld[1:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_rvld[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/c0_user_rdata" type="array">
+         <obj_property name="ElementShortName">c0_user_rdata[255:0]</obj_property>
+         <obj_property name="ObjectShortName">c0_user_rdata[255:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_en" type="logic">
+         <obj_property name="ElementShortName">w_ddr_en</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_cmd" type="array">
+         <obj_property name="ElementShortName">w_ddr_cmd[2:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_cmd[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_addr" type="array">
+         <obj_property name="ElementShortName">w_ddr_addr[28:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_addr[28:0]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_rdy" type="logic">
+         <obj_property name="ElementShortName">w_ddr_rdy</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_wdf_rdy" type="logic">
+         <obj_property name="ElementShortName">w_ddr_wdf_rdy</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_wdf_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_wdata_vld" type="logic">
+         <obj_property name="ElementShortName">w_ddr_wdata_vld</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_wdata_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_wdata_end" type="logic">
+         <obj_property name="ElementShortName">w_ddr_wdata_end</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_wdata_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_wdata" type="array">
+         <obj_property name="ElementShortName">w_ddr_wdata[127:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_wdata[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_mask" type="array">
+         <obj_property name="ElementShortName">w_ddr_mask[15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_mask[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_rdata_vld" type="logic">
+         <obj_property name="ElementShortName">w_ddr_rdata_vld</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_rdata_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_rdata" type="array">
+         <obj_property name="ElementShortName">w_ddr_rdata[127:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_rdata[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/w_ddr_rdata_end" type="logic">
+         <obj_property name="ElementShortName">w_ddr_rdata_end</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_rdata_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/WR_MODE" type="array">
+         <obj_property name="ElementShortName">WR_MODE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_MODE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/RD_MODE" type="array">
+         <obj_property name="ElementShortName">RD_MODE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_MODE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/WR_TIME_MODE" type="array">
+         <obj_property name="ElementShortName">WR_TIME_MODE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_TIME_MODE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/WR_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">WR_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/C0_WR_USER_NUM" type="array">
+         <obj_property name="ElementShortName">C0_WR_USER_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_WR_USER_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/C0_RD_USER_NUM" type="array">
+         <obj_property name="ElementShortName">C0_RD_USER_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_RD_USER_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/C0_USER_NUM" type="array">
+         <obj_property name="ElementShortName">C0_USER_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_USER_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/CMD_MODE" type="array">
+         <obj_property name="ElementShortName">CMD_MODE[47:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_MODE[47:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/C0_WR_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C0_WR_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_WR_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/C0_RD_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C0_RD_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C0_RD_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/START_ADDR_W" type="array">
+         <obj_property name="ElementShortName">START_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">START_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/SKIP_ADDR_W" type="array">
+         <obj_property name="ElementShortName">SKIP_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SKIP_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/BURST_LEN_W" type="array">
+         <obj_property name="ElementShortName">BURST_LEN_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_LEN_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/BURST_NUM_W" type="array">
+         <obj_property name="ElementShortName">BURST_NUM_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_NUM_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/CMD_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/CMD_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/WR_DATA_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">WR_DATA_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/WR_DATA_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">WR_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/RD_DATA_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">RD_DATA_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/RD_DATA_FIFO_RDY_NUM" type="array">
+         <obj_property name="ElementShortName">RD_DATA_FIFO_RDY_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_FIFO_RDY_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/RD_DATA_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">RD_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/LP_DDR_UNIT_DW" type="array">
+         <obj_property name="ElementShortName">LP_DDR_UNIT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DDR_UNIT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/LP_DDR_BURST_NUM" type="array">
+         <obj_property name="ElementShortName">LP_DDR_BURST_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DDR_BURST_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/LP_UI_PRD" type="array">
+         <obj_property name="ElementShortName">LP_UI_PRD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_UI_PRD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/LP_DDR_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">LP_DDR_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DDR_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/LP_ADDR_W" type="array">
+         <obj_property name="ElementShortName">LP_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/LP_ADDR_STEP" type="array">
+         <obj_property name="ElementShortName">LP_ADDR_STEP[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ADDR_STEP[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/LP_DATA_END_TYPE" type="array">
+         <obj_property name="ElementShortName">LP_DATA_END_TYPE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DATA_END_TYPE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/LP_WAIT_END_CYCLE" type="array">
+         <obj_property name="ElementShortName">LP_WAIT_END_CYCLE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WAIT_END_CYCLE[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group176" type="group">
+      <obj_property name="label">ddr_rd0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_clk_i" type="logic">
+         <obj_property name="ElementShortName">user_clk_i</obj_property>
+         <obj_property name="ObjectShortName">user_clk_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_rst_i" type="logic">
+         <obj_property name="ElementShortName">user_rst_i</obj_property>
+         <obj_property name="ObjectShortName">user_rst_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_cmd_en" type="logic">
+         <obj_property name="ElementShortName">user_cmd_en</obj_property>
+         <obj_property name="ObjectShortName">user_cmd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_burst_length" type="array">
+         <obj_property name="ElementShortName">user_burst_length[15:0]</obj_property>
+         <obj_property name="ObjectShortName">user_burst_length[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_burst_num" type="array">
+         <obj_property name="ElementShortName">user_burst_num[15:0]</obj_property>
+         <obj_property name="ObjectShortName">user_burst_num[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_start_addr" type="array">
+         <obj_property name="ElementShortName">user_start_addr[16:0]</obj_property>
+         <obj_property name="ObjectShortName">user_start_addr[16:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_skip_addr" type="array">
+         <obj_property name="ElementShortName">user_skip_addr[15:0]</obj_property>
+         <obj_property name="ObjectShortName">user_skip_addr[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_cmd_tready" type="logic">
+         <obj_property name="ElementShortName">user_cmd_tready</obj_property>
+         <obj_property name="ObjectShortName">user_cmd_tready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_done" type="logic">
+         <obj_property name="ElementShortName">user_done</obj_property>
+         <obj_property name="ObjectShortName">user_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_data_rd_en" type="logic">
+         <obj_property name="ElementShortName">user_data_rd_en</obj_property>
+         <obj_property name="ObjectShortName">user_data_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_data_rd_empty" type="logic">
+         <obj_property name="ElementShortName">user_data_rd_empty</obj_property>
+         <obj_property name="ObjectShortName">user_data_rd_empty</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_rd_data_rdy" type="logic">
+         <obj_property name="ElementShortName">user_rd_data_rdy</obj_property>
+         <obj_property name="ObjectShortName">user_rd_data_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_rd_data_vld" type="logic">
+         <obj_property name="ElementShortName">user_rd_data_vld</obj_property>
+         <obj_property name="ObjectShortName">user_rd_data_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_rd_data" type="array">
+         <obj_property name="ElementShortName">user_rd_data[127:0]</obj_property>
+         <obj_property name="ObjectShortName">user_rd_data[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /user_dat_prog_full" type="logic">
+         <obj_property name="ElementShortName">user_dat_prog_full</obj_property>
+         <obj_property name="ObjectShortName">user_dat_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_clk_i" type="logic">
+         <obj_property name="ElementShortName">ddr_clk_i</obj_property>
+         <obj_property name="ObjectShortName">ddr_clk_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rst_i" type="logic">
+         <obj_property name="ElementShortName">ddr_rst_i</obj_property>
+         <obj_property name="ObjectShortName">ddr_rst_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_en" type="logic">
+         <obj_property name="ElementShortName">ddr_en</obj_property>
+         <obj_property name="ObjectShortName">ddr_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_cmd" type="array">
+         <obj_property name="ElementShortName">ddr_cmd[2:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_cmd[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_addr" type="array">
+         <obj_property name="ElementShortName">ddr_addr[28:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_addr[28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rdy" type="logic">
+         <obj_property name="ElementShortName">ddr_rdy</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rdata_vld" type="logic">
+         <obj_property name="ElementShortName">ddr_rdata_vld</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdata_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rdata" type="array">
+         <obj_property name="ElementShortName">ddr_rdata[127:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdata[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ddr_rdata_end" type="logic">
+         <obj_property name="ElementShortName">ddr_rdata_end</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdata_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_done" type="logic">
+         <obj_property name="ElementShortName">arbiter_done</obj_property>
+         <obj_property name="ObjectShortName">arbiter_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_grant" type="logic">
+         <obj_property name="ElementShortName">arbiter_grant</obj_property>
+         <obj_property name="ObjectShortName">arbiter_grant</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_cmd_busy" type="logic">
+         <obj_property name="ElementShortName">arbiter_cmd_busy</obj_property>
+         <obj_property name="ObjectShortName">arbiter_cmd_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_cmd_done" type="logic">
+         <obj_property name="ElementShortName">arbiter_cmd_done</obj_property>
+         <obj_property name="ObjectShortName">arbiter_cmd_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_cmd_empty" type="logic">
+         <obj_property name="ElementShortName">arbiter_cmd_empty</obj_property>
+         <obj_property name="ObjectShortName">arbiter_cmd_empty</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_cmd_prog_full" type="logic">
+         <obj_property name="ElementShortName">arbiter_cmd_prog_full</obj_property>
+         <obj_property name="ObjectShortName">arbiter_cmd_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /arbiter_priority_raise" type="logic">
+         <obj_property name="ElementShortName">arbiter_priority_raise</obj_property>
+         <obj_property name="ObjectShortName">arbiter_priority_raise</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_usr_cmd_en" type="logic">
+         <obj_property name="ElementShortName">s_usr_cmd_en</obj_property>
+         <obj_property name="ObjectShortName">s_usr_cmd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_usr_cmd" type="array">
+         <obj_property name="ElementShortName">s_usr_cmd[64:0]</obj_property>
+         <obj_property name="ObjectShortName">s_usr_cmd[64:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_rdy_n" type="logic">
+         <obj_property name="ElementShortName">s_cmd_rdy_n</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_rdy_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_usr_cmd_busy_n" type="logic">
+         <obj_property name="ElementShortName">s_usr_cmd_busy_n</obj_property>
+         <obj_property name="ObjectShortName">s_usr_cmd_busy_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_rd_en_d1" type="logic">
+         <obj_property name="ElementShortName">s_cmd_rd_en_d1</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_rd_en_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_prog_full" type="logic">
+         <obj_property name="ElementShortName">s_cmd_prog_full</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_fsm_cur" type="array">
+         <obj_property name="ElementShortName">s_fsm_cur[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_cur[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_fsm_nxt" type="array">
+         <obj_property name="ElementShortName">s_fsm_nxt[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_nxt[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdat_rd_en_pass" type="logic">
+         <obj_property name="ElementShortName">s_wdat_rd_en_pass</obj_property>
+         <obj_property name="ObjectShortName">s_wdat_rd_en_pass</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_dat_reserve_vld" type="logic">
+         <obj_property name="ElementShortName">s_dat_reserve_vld</obj_property>
+         <obj_property name="ObjectShortName">s_dat_reserve_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_dat_reserve_vld_d1" type="logic">
+         <obj_property name="ElementShortName">s_dat_reserve_vld_d1</obj_property>
+         <obj_property name="ObjectShortName">s_dat_reserve_vld_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_pause_lock" type="logic">
+         <obj_property name="ElementShortName">s_pause_lock</obj_property>
+         <obj_property name="ObjectShortName">s_pause_lock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_rd_en" type="logic">
+         <obj_property name="ElementShortName">s_cmd_rd_en</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_nxt_addr" type="array">
+         <obj_property name="ElementShortName">s_cmd_nxt_addr[28:0]</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_nxt_addr[28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_addr_reserve" type="array">
+         <obj_property name="ElementShortName">s_addr_reserve[28:0]</obj_property>
+         <obj_property name="ObjectShortName">s_addr_reserve[28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cur_addr" type="array">
+         <obj_property name="ElementShortName">s_cur_addr[28:0]</obj_property>
+         <obj_property name="ObjectShortName">s_cur_addr[28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_burst_cnt" type="array">
+         <obj_property name="ElementShortName">s_burst_cnt[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_burst_cnt[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_line_cnt" type="array">
+         <obj_property name="ElementShortName">s_line_cnt[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_line_cnt[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_last_burst" type="logic">
+         <obj_property name="ElementShortName">s_last_burst</obj_property>
+         <obj_property name="ObjectShortName">s_last_burst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdata_done_detect" type="logic">
+         <obj_property name="ElementShortName">s_wdata_done_detect</obj_property>
+         <obj_property name="ObjectShortName">s_wdata_done_detect</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdata_done_d1" type="logic">
+         <obj_property name="ElementShortName">s_wdata_done_d1</obj_property>
+         <obj_property name="ObjectShortName">s_wdata_done_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_rd_dat_count" type="array">
+         <obj_property name="ElementShortName">s_rd_dat_count[11:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rd_dat_count[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_rdata_overflow" type="logic">
+         <obj_property name="ElementShortName">s_rdata_overflow</obj_property>
+         <obj_property name="ObjectShortName">s_rdata_overflow</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_rdata_underflow" type="logic">
+         <obj_property name="ElementShortName">s_rdata_underflow</obj_property>
+         <obj_property name="ObjectShortName">s_rdata_underflow</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_en_cdc" type="logic">
+         <obj_property name="ElementShortName">s_cmd_en_cdc</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_en_cdc</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_data_valid" type="logic">
+         <obj_property name="ElementShortName">s_cmd_data_valid</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_data_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_dout" type="array">
+         <obj_property name="ElementShortName">s_cmd_dout[64:0]</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_dout[64:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_cmd_rd_data_count" type="array">
+         <obj_property name="ElementShortName">s_cmd_rd_data_count[9:0]</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_rd_data_count[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_usr_cmd_prog_full" type="logic">
+         <obj_property name="ElementShortName">s_usr_cmd_prog_full</obj_property>
+         <obj_property name="ObjectShortName">s_usr_cmd_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_ddr_prog_full" type="logic">
+         <obj_property name="ElementShortName">s_ddr_prog_full</obj_property>
+         <obj_property name="ObjectShortName">s_ddr_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_ddr_prog_full_cdc" type="logic">
+         <obj_property name="ElementShortName">s_ddr_prog_full_cdc</obj_property>
+         <obj_property name="ObjectShortName">s_ddr_prog_full_cdc</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdata_rd_en" type="logic">
+         <obj_property name="ElementShortName">s_wdata_rd_en</obj_property>
+         <obj_property name="ObjectShortName">s_wdata_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_start_addr" type="array">
+         <obj_property name="ElementShortName">s_start_addr[16:0]</obj_property>
+         <obj_property name="ObjectShortName">s_start_addr[16:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_skip_addr" type="array">
+         <obj_property name="ElementShortName">s_skip_addr[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_skip_addr[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_burst_num" type="array">
+         <obj_property name="ElementShortName">s_burst_num[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_burst_num[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_burst_len" type="array">
+         <obj_property name="ElementShortName">s_burst_len[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_burst_len[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_line_end" type="logic">
+         <obj_property name="ElementShortName">s_line_end</obj_property>
+         <obj_property name="ObjectShortName">s_line_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /s_wdata_done" type="logic">
+         <obj_property name="ElementShortName">s_wdata_done</obj_property>
+         <obj_property name="ObjectShortName">s_wdata_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /CMD_MODE" type="array">
+         <obj_property name="ElementShortName">CMD_MODE[47:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_MODE[47:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ADDR_STEP" type="array">
+         <obj_property name="ElementShortName">ADDR_STEP[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_STEP[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DDR_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">DDR_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DDR_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /BURST_LEN_W" type="array">
+         <obj_property name="ElementShortName">BURST_LEN_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_LEN_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /BURST_NUM_W" type="array">
+         <obj_property name="ElementShortName">BURST_NUM_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_NUM_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /ADDR_W" type="array">
+         <obj_property name="ElementShortName">ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /START_ADDR_W" type="array">
+         <obj_property name="ElementShortName">START_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">START_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /SKIP_ADDR_W" type="array">
+         <obj_property name="ElementShortName">SKIP_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SKIP_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DATA_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">DATA_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DATA_FIFO_RDY_NUM" type="array">
+         <obj_property name="ElementShortName">DATA_FIFO_RDY_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_FIFO_RDY_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /DATA_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">DATA_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /CMD_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /CMD_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_RD_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_RD_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_RD_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_WR_DEPTH" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_WR_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_WR_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_WR_PROG_FULL_NUM" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_WR_PROG_FULL_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_WR_PROG_FULL_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_RD_COUNT" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_RD_COUNT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_RD_COUNT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_DAT_FIFO_WR_COUNT" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_WR_COUNT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_WR_COUNT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_ALL_LEN" type="array">
+         <obj_property name="ElementShortName">LP_CMD_ALL_LEN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_ALL_LEN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_FIFO_WIDTH" type="array">
+         <obj_property name="ElementShortName">LP_CMD_FIFO_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_FIFO_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_EXTRA_FIFO_WIDTH" type="array">
+         <obj_property name="ElementShortName">LP_CMD_EXTRA_FIFO_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_EXTRA_FIFO_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_EXTRA_FIFO_TYPE" type="array">
+         <obj_property name="ElementShortName">LP_CMD_EXTRA_FIFO_TYPE[87:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_EXTRA_FIFO_TYPE[87:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_FIFO_COUNT" type="array">
+         <obj_property name="ElementShortName">LP_CMD_FIFO_COUNT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_FIFO_COUNT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_CMD_FIFO_PROG" type="array">
+         <obj_property name="ElementShortName">LP_CMD_FIFO_PROG[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_FIFO_PROG[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /IDLE" type="array">
+         <obj_property name="ElementShortName">IDLE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">IDLE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_FIFO_RD" type="array">
+         <obj_property name="ElementShortName">FSM_FIFO_RD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_FIFO_RD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_APP_PAUSE" type="array">
+         <obj_property name="ElementShortName">FSM_APP_PAUSE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_APP_PAUSE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_RESERVE_RD" type="array">
+         <obj_property name="ElementShortName">FSM_RESERVE_RD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_RESERVE_RD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_RESERVE_APP_EN" type="array">
+         <obj_property name="ElementShortName">FSM_RESERVE_APP_EN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_RESERVE_APP_EN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /FSM_RESERVE_WAIT_RDY" type="array">
+         <obj_property name="ElementShortName">FSM_RESERVE_WAIT_RDY[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_RESERVE_WAIT_RDY[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_FSM_NUM" type="array">
+         <obj_property name="ElementShortName">LP_FSM_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[2].u_ddr_user_rd_if /LP_FSM_DW" type="array">
+         <obj_property name="ElementShortName">LP_FSM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group177" type="group">
+      <obj_property name="label">ddr_rd1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_clk_i" type="logic">
+         <obj_property name="ElementShortName">user_clk_i</obj_property>
+         <obj_property name="ObjectShortName">user_clk_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_rst_i" type="logic">
+         <obj_property name="ElementShortName">user_rst_i</obj_property>
+         <obj_property name="ObjectShortName">user_rst_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_cmd_en" type="logic">
+         <obj_property name="ElementShortName">user_cmd_en</obj_property>
+         <obj_property name="ObjectShortName">user_cmd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_burst_length" type="array">
+         <obj_property name="ElementShortName">user_burst_length[15:0]</obj_property>
+         <obj_property name="ObjectShortName">user_burst_length[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_burst_num" type="array">
+         <obj_property name="ElementShortName">user_burst_num[15:0]</obj_property>
+         <obj_property name="ObjectShortName">user_burst_num[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_start_addr" type="array">
+         <obj_property name="ElementShortName">user_start_addr[16:0]</obj_property>
+         <obj_property name="ObjectShortName">user_start_addr[16:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_skip_addr" type="array">
+         <obj_property name="ElementShortName">user_skip_addr[15:0]</obj_property>
+         <obj_property name="ObjectShortName">user_skip_addr[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_cmd_tready" type="logic">
+         <obj_property name="ElementShortName">user_cmd_tready</obj_property>
+         <obj_property name="ObjectShortName">user_cmd_tready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_done" type="logic">
+         <obj_property name="ElementShortName">user_done</obj_property>
+         <obj_property name="ObjectShortName">user_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_rd_data_rdy" type="logic">
+         <obj_property name="ElementShortName">user_rd_data_rdy</obj_property>
+         <obj_property name="ObjectShortName">user_rd_data_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_data_rd_en" type="logic">
+         <obj_property name="ElementShortName">user_data_rd_en</obj_property>
+         <obj_property name="ObjectShortName">user_data_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_data_rd_empty" type="logic">
+         <obj_property name="ElementShortName">user_data_rd_empty</obj_property>
+         <obj_property name="ObjectShortName">user_data_rd_empty</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_rd_data_vld" type="logic">
+         <obj_property name="ElementShortName">user_rd_data_vld</obj_property>
+         <obj_property name="ObjectShortName">user_rd_data_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_rd_data" type="array">
+         <obj_property name="ElementShortName">user_rd_data[127:0]</obj_property>
+         <obj_property name="ObjectShortName">user_rd_data[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /user_dat_prog_full" type="logic">
+         <obj_property name="ElementShortName">user_dat_prog_full</obj_property>
+         <obj_property name="ObjectShortName">user_dat_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_clk_i" type="logic">
+         <obj_property name="ElementShortName">ddr_clk_i</obj_property>
+         <obj_property name="ObjectShortName">ddr_clk_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rst_i" type="logic">
+         <obj_property name="ElementShortName">ddr_rst_i</obj_property>
+         <obj_property name="ObjectShortName">ddr_rst_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_en" type="logic">
+         <obj_property name="ElementShortName">ddr_en</obj_property>
+         <obj_property name="ObjectShortName">ddr_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_cmd" type="array">
+         <obj_property name="ElementShortName">ddr_cmd[2:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_cmd[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_addr" type="array">
+         <obj_property name="ElementShortName">ddr_addr[28:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_addr[28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rdy" type="logic">
+         <obj_property name="ElementShortName">ddr_rdy</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rdata_vld" type="logic">
+         <obj_property name="ElementShortName">ddr_rdata_vld</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdata_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rdata" type="array">
+         <obj_property name="ElementShortName">ddr_rdata[127:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdata[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ddr_rdata_end" type="logic">
+         <obj_property name="ElementShortName">ddr_rdata_end</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdata_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_done" type="logic">
+         <obj_property name="ElementShortName">arbiter_done</obj_property>
+         <obj_property name="ObjectShortName">arbiter_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_grant" type="logic">
+         <obj_property name="ElementShortName">arbiter_grant</obj_property>
+         <obj_property name="ObjectShortName">arbiter_grant</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_cmd_busy" type="logic">
+         <obj_property name="ElementShortName">arbiter_cmd_busy</obj_property>
+         <obj_property name="ObjectShortName">arbiter_cmd_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_cmd_done" type="logic">
+         <obj_property name="ElementShortName">arbiter_cmd_done</obj_property>
+         <obj_property name="ObjectShortName">arbiter_cmd_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_cmd_empty" type="logic">
+         <obj_property name="ElementShortName">arbiter_cmd_empty</obj_property>
+         <obj_property name="ObjectShortName">arbiter_cmd_empty</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_cmd_prog_full" type="logic">
+         <obj_property name="ElementShortName">arbiter_cmd_prog_full</obj_property>
+         <obj_property name="ObjectShortName">arbiter_cmd_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /arbiter_priority_raise" type="logic">
+         <obj_property name="ElementShortName">arbiter_priority_raise</obj_property>
+         <obj_property name="ObjectShortName">arbiter_priority_raise</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_usr_cmd_en" type="logic">
+         <obj_property name="ElementShortName">s_usr_cmd_en</obj_property>
+         <obj_property name="ObjectShortName">s_usr_cmd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_usr_cmd" type="array">
+         <obj_property name="ElementShortName">s_usr_cmd[64:0]</obj_property>
+         <obj_property name="ObjectShortName">s_usr_cmd[64:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_rdy_n" type="logic">
+         <obj_property name="ElementShortName">s_cmd_rdy_n</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_rdy_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_usr_cmd_busy_n" type="logic">
+         <obj_property name="ElementShortName">s_usr_cmd_busy_n</obj_property>
+         <obj_property name="ObjectShortName">s_usr_cmd_busy_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_rd_en_d1" type="logic">
+         <obj_property name="ElementShortName">s_cmd_rd_en_d1</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_rd_en_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_prog_full" type="logic">
+         <obj_property name="ElementShortName">s_cmd_prog_full</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_fsm_cur" type="array">
+         <obj_property name="ElementShortName">s_fsm_cur[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_cur[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_fsm_nxt" type="array">
+         <obj_property name="ElementShortName">s_fsm_nxt[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_nxt[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdat_rd_en_pass" type="logic">
+         <obj_property name="ElementShortName">s_wdat_rd_en_pass</obj_property>
+         <obj_property name="ObjectShortName">s_wdat_rd_en_pass</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_dat_reserve_vld" type="logic">
+         <obj_property name="ElementShortName">s_dat_reserve_vld</obj_property>
+         <obj_property name="ObjectShortName">s_dat_reserve_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_dat_reserve_vld_d1" type="logic">
+         <obj_property name="ElementShortName">s_dat_reserve_vld_d1</obj_property>
+         <obj_property name="ObjectShortName">s_dat_reserve_vld_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_pause_lock" type="logic">
+         <obj_property name="ElementShortName">s_pause_lock</obj_property>
+         <obj_property name="ObjectShortName">s_pause_lock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_rd_en" type="logic">
+         <obj_property name="ElementShortName">s_cmd_rd_en</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_nxt_addr" type="array">
+         <obj_property name="ElementShortName">s_cmd_nxt_addr[28:0]</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_nxt_addr[28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_addr_reserve" type="array">
+         <obj_property name="ElementShortName">s_addr_reserve[28:0]</obj_property>
+         <obj_property name="ObjectShortName">s_addr_reserve[28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cur_addr" type="array">
+         <obj_property name="ElementShortName">s_cur_addr[28:0]</obj_property>
+         <obj_property name="ObjectShortName">s_cur_addr[28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_burst_cnt" type="array">
+         <obj_property name="ElementShortName">s_burst_cnt[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_burst_cnt[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_line_cnt" type="array">
+         <obj_property name="ElementShortName">s_line_cnt[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_line_cnt[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_last_burst" type="logic">
+         <obj_property name="ElementShortName">s_last_burst</obj_property>
+         <obj_property name="ObjectShortName">s_last_burst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdata_done_detect" type="logic">
+         <obj_property name="ElementShortName">s_wdata_done_detect</obj_property>
+         <obj_property name="ObjectShortName">s_wdata_done_detect</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdata_done_d1" type="logic">
+         <obj_property name="ElementShortName">s_wdata_done_d1</obj_property>
+         <obj_property name="ObjectShortName">s_wdata_done_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_rd_dat_count" type="array">
+         <obj_property name="ElementShortName">s_rd_dat_count[11:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rd_dat_count[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_rdata_overflow" type="logic">
+         <obj_property name="ElementShortName">s_rdata_overflow</obj_property>
+         <obj_property name="ObjectShortName">s_rdata_overflow</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_rdata_underflow" type="logic">
+         <obj_property name="ElementShortName">s_rdata_underflow</obj_property>
+         <obj_property name="ObjectShortName">s_rdata_underflow</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_en_cdc" type="logic">
+         <obj_property name="ElementShortName">s_cmd_en_cdc</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_en_cdc</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_data_valid" type="logic">
+         <obj_property name="ElementShortName">s_cmd_data_valid</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_data_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_dout" type="array">
+         <obj_property name="ElementShortName">s_cmd_dout[64:0]</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_dout[64:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_cmd_rd_data_count" type="array">
+         <obj_property name="ElementShortName">s_cmd_rd_data_count[9:0]</obj_property>
+         <obj_property name="ObjectShortName">s_cmd_rd_data_count[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_usr_cmd_prog_full" type="logic">
+         <obj_property name="ElementShortName">s_usr_cmd_prog_full</obj_property>
+         <obj_property name="ObjectShortName">s_usr_cmd_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_ddr_prog_full" type="logic">
+         <obj_property name="ElementShortName">s_ddr_prog_full</obj_property>
+         <obj_property name="ObjectShortName">s_ddr_prog_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_ddr_prog_full_cdc" type="logic">
+         <obj_property name="ElementShortName">s_ddr_prog_full_cdc</obj_property>
+         <obj_property name="ObjectShortName">s_ddr_prog_full_cdc</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdata_rd_en" type="logic">
+         <obj_property name="ElementShortName">s_wdata_rd_en</obj_property>
+         <obj_property name="ObjectShortName">s_wdata_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_start_addr" type="array">
+         <obj_property name="ElementShortName">s_start_addr[16:0]</obj_property>
+         <obj_property name="ObjectShortName">s_start_addr[16:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_skip_addr" type="array">
+         <obj_property name="ElementShortName">s_skip_addr[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_skip_addr[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_burst_num" type="array">
+         <obj_property name="ElementShortName">s_burst_num[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_burst_num[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_burst_len" type="array">
+         <obj_property name="ElementShortName">s_burst_len[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_burst_len[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_line_end" type="logic">
+         <obj_property name="ElementShortName">s_line_end</obj_property>
+         <obj_property name="ObjectShortName">s_line_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /s_wdata_done" type="logic">
+         <obj_property name="ElementShortName">s_wdata_done</obj_property>
+         <obj_property name="ObjectShortName">s_wdata_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /CMD_MODE" type="array">
+         <obj_property name="ElementShortName">CMD_MODE[47:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_MODE[47:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ADDR_STEP" type="array">
+         <obj_property name="ElementShortName">ADDR_STEP[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_STEP[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DDR_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">DDR_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DDR_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /BURST_LEN_W" type="array">
+         <obj_property name="ElementShortName">BURST_LEN_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_LEN_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /BURST_NUM_W" type="array">
+         <obj_property name="ElementShortName">BURST_NUM_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_NUM_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /ADDR_W" type="array">
+         <obj_property name="ElementShortName">ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /START_ADDR_W" type="array">
+         <obj_property name="ElementShortName">START_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">START_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /SKIP_ADDR_W" type="array">
+         <obj_property name="ElementShortName">SKIP_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SKIP_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DATA_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">DATA_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DATA_FIFO_RDY_NUM" type="array">
+         <obj_property name="ElementShortName">DATA_FIFO_RDY_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_FIFO_RDY_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /DATA_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">DATA_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /CMD_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /CMD_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_RD_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_RD_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_RD_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_WR_DEPTH" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_WR_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_WR_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_WR_PROG_FULL_NUM" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_WR_PROG_FULL_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_WR_PROG_FULL_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_RD_COUNT" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_RD_COUNT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_RD_COUNT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_DAT_FIFO_WR_COUNT" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_WR_COUNT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_WR_COUNT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_ALL_LEN" type="array">
+         <obj_property name="ElementShortName">LP_CMD_ALL_LEN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_ALL_LEN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_FIFO_WIDTH" type="array">
+         <obj_property name="ElementShortName">LP_CMD_FIFO_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_FIFO_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_EXTRA_FIFO_WIDTH" type="array">
+         <obj_property name="ElementShortName">LP_CMD_EXTRA_FIFO_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_EXTRA_FIFO_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_EXTRA_FIFO_TYPE" type="array">
+         <obj_property name="ElementShortName">LP_CMD_EXTRA_FIFO_TYPE[87:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_EXTRA_FIFO_TYPE[87:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_FIFO_COUNT" type="array">
+         <obj_property name="ElementShortName">LP_CMD_FIFO_COUNT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_FIFO_COUNT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_CMD_FIFO_PROG" type="array">
+         <obj_property name="ElementShortName">LP_CMD_FIFO_PROG[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CMD_FIFO_PROG[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /IDLE" type="array">
+         <obj_property name="ElementShortName">IDLE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">IDLE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_FIFO_RD" type="array">
+         <obj_property name="ElementShortName">FSM_FIFO_RD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_FIFO_RD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_APP_PAUSE" type="array">
+         <obj_property name="ElementShortName">FSM_APP_PAUSE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_APP_PAUSE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_RESERVE_RD" type="array">
+         <obj_property name="ElementShortName">FSM_RESERVE_RD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_RESERVE_RD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_RESERVE_APP_EN" type="array">
+         <obj_property name="ElementShortName">FSM_RESERVE_APP_EN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_RESERVE_APP_EN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /FSM_RESERVE_WAIT_RDY" type="array">
+         <obj_property name="ElementShortName">FSM_RESERVE_WAIT_RDY[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_RESERVE_WAIT_RDY[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_FSM_NUM" type="array">
+         <obj_property name="ElementShortName">LP_FSM_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/\rd_loop[3].u_ddr_user_rd_if /LP_FSM_DW" type="array">
+         <obj_property name="ElementShortName">LP_FSM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group178" type="group">
+      <obj_property name="label">ddr_pro</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_clk_i" type="array">
+         <obj_property name="ElementShortName">user_clk_i[3:0]</obj_property>
+         <obj_property name="ObjectShortName">user_clk_i[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_rst_i" type="array">
+         <obj_property name="ElementShortName">user_rst_i[3:0]</obj_property>
+         <obj_property name="ObjectShortName">user_rst_i[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_cmd_en" type="array">
+         <obj_property name="ElementShortName">user_cmd_en[3:0]</obj_property>
+         <obj_property name="ObjectShortName">user_cmd_en[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_burst_length" type="array">
+         <obj_property name="ElementShortName">user_burst_length[63:0]</obj_property>
+         <obj_property name="ObjectShortName">user_burst_length[63:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_burst_num" type="array">
+         <obj_property name="ElementShortName">user_burst_num[63:0]</obj_property>
+         <obj_property name="ObjectShortName">user_burst_num[63:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_start_addr" type="array">
+         <obj_property name="ElementShortName">user_start_addr[67:0]</obj_property>
+         <obj_property name="ObjectShortName">user_start_addr[67:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_skip_addr" type="array">
+         <obj_property name="ElementShortName">user_skip_addr[63:0]</obj_property>
+         <obj_property name="ObjectShortName">user_skip_addr[63:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_cmd_tready" type="array">
+         <obj_property name="ElementShortName">user_cmd_tready[3:0]</obj_property>
+         <obj_property name="ObjectShortName">user_cmd_tready[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_done" type="array">
+         <obj_property name="ElementShortName">user_done[3:0]</obj_property>
+         <obj_property name="ObjectShortName">user_done[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_dat_prog_full" type="array">
+         <obj_property name="ElementShortName">user_dat_prog_full[3:0]</obj_property>
+         <obj_property name="ObjectShortName">user_dat_prog_full[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_data_wr_en" type="array">
+         <obj_property name="ElementShortName">user_data_wr_en[1:0]</obj_property>
+         <obj_property name="ObjectShortName">user_data_wr_en[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_wr_data" type="array">
+         <obj_property name="ElementShortName">user_wr_data[255:0]</obj_property>
+         <obj_property name="ObjectShortName">user_wr_data[255:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_data_rd_en" type="array">
+         <obj_property name="ElementShortName">user_data_rd_en[1:0]</obj_property>
+         <obj_property name="ObjectShortName">user_data_rd_en[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_data_rd_empty" type="array">
+         <obj_property name="ElementShortName">user_data_rd_empty[1:0]</obj_property>
+         <obj_property name="ObjectShortName">user_data_rd_empty[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_rd_data_rdy" type="array">
+         <obj_property name="ElementShortName">user_rd_data_rdy[1:0]</obj_property>
+         <obj_property name="ObjectShortName">user_rd_data_rdy[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_rd_data_vld" type="array">
+         <obj_property name="ElementShortName">user_rd_data_vld[1:0]</obj_property>
+         <obj_property name="ObjectShortName">user_rd_data_vld[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/user_rd_data" type="array">
+         <obj_property name="ElementShortName">user_rd_data[255:0]</obj_property>
+         <obj_property name="ObjectShortName">user_rd_data[255:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_clk_i" type="logic">
+         <obj_property name="ElementShortName">ddr_clk_i</obj_property>
+         <obj_property name="ObjectShortName">ddr_clk_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_rst_i" type="logic">
+         <obj_property name="ElementShortName">ddr_rst_i</obj_property>
+         <obj_property name="ObjectShortName">ddr_rst_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_en" type="logic">
+         <obj_property name="ElementShortName">ddr_en</obj_property>
+         <obj_property name="ObjectShortName">ddr_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_cmd" type="array">
+         <obj_property name="ElementShortName">ddr_cmd[2:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_cmd[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_addr" type="array">
+         <obj_property name="ElementShortName">ddr_addr[28:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_addr[28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_rdy" type="logic">
+         <obj_property name="ElementShortName">ddr_rdy</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_wdf_rdy" type="logic">
+         <obj_property name="ElementShortName">ddr_wdf_rdy</obj_property>
+         <obj_property name="ObjectShortName">ddr_wdf_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_wdata_vld" type="logic">
+         <obj_property name="ElementShortName">ddr_wdata_vld</obj_property>
+         <obj_property name="ObjectShortName">ddr_wdata_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_wdata_end" type="logic">
+         <obj_property name="ElementShortName">ddr_wdata_end</obj_property>
+         <obj_property name="ObjectShortName">ddr_wdata_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_wdata" type="array">
+         <obj_property name="ElementShortName">ddr_wdata[127:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_wdata[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_mask" type="array">
+         <obj_property name="ElementShortName">ddr_mask[15:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_mask[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_rdata_vld" type="logic">
+         <obj_property name="ElementShortName">ddr_rdata_vld</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdata_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_rdata" type="array">
+         <obj_property name="ElementShortName">ddr_rdata[127:0]</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdata[127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ddr_rdata_end" type="logic">
+         <obj_property name="ElementShortName">ddr_rdata_end</obj_property>
+         <obj_property name="ObjectShortName">ddr_rdata_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/s_ddr_rd_count" type="array">
+         <obj_property name="ElementShortName">s_ddr_rd_count[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_ddr_rd_count[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/s_ddr_rd_done" type="logic">
+         <obj_property name="ElementShortName">s_ddr_rd_done</obj_property>
+         <obj_property name="ObjectShortName">s_ddr_rd_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_rdata_vld" type="array">
+         <obj_property name="ElementShortName">w_ddr_rdata_vld[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_rdata_vld[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_rdata_end" type="array">
+         <obj_property name="ElementShortName">w_ddr_rdata_end[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_rdata_end[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_rdata" type="array">
+         <obj_property name="ElementShortName">w_ddr_rdata[0:1][127:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_rdata[0:1][127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_usr_cmd_done" type="array">
+         <obj_property name="ElementShortName">w_usr_cmd_done[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_cmd_done[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_usr_cmd_busy" type="array">
+         <obj_property name="ElementShortName">w_usr_cmd_busy[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_cmd_busy[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_usr_cmd_empty" type="array">
+         <obj_property name="ElementShortName">w_usr_cmd_empty[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_cmd_empty[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_usr_cmd_prog_full" type="array">
+         <obj_property name="ElementShortName">w_usr_cmd_prog_full[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_cmd_prog_full[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_usr_data_empty" type="array">
+         <obj_property name="ElementShortName">w_usr_data_empty[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_data_empty[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_usr_data_prog_full" type="array">
+         <obj_property name="ElementShortName">w_usr_data_prog_full[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_data_prog_full[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_usr_priority_raise" type="array">
+         <obj_property name="ElementShortName">w_usr_priority_raise[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_priority_raise[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_ch_en" type="array">
+         <obj_property name="ElementShortName">w_ddr_ch_en[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_ch_en[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_arbit_grant" type="array">
+         <obj_property name="ElementShortName">w_arbit_grant[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_arbit_grant[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_rd_grant" type="logic">
+         <obj_property name="ElementShortName">w_rd_grant</obj_property>
+         <obj_property name="ObjectShortName">w_rd_grant</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_arbit_done" type="logic">
+         <obj_property name="ElementShortName">w_arbit_done</obj_property>
+         <obj_property name="ObjectShortName">w_arbit_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_en" type="array">
+         <obj_property name="ElementShortName">w_ddr_en[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_en[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_cmd" type="array">
+         <obj_property name="ElementShortName">w_ddr_cmd[0:3][2:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_cmd[0:3][2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_addr" type="array">
+         <obj_property name="ElementShortName">w_ddr_addr[0:3][28:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_addr[0:3][28:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_wdata_vld" type="array">
+         <obj_property name="ElementShortName">w_ddr_wdata_vld[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_wdata_vld[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_wdata" type="array">
+         <obj_property name="ElementShortName">w_ddr_wdata[0:1][127:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_wdata[0:1][127:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_wdata_end" type="array">
+         <obj_property name="ElementShortName">w_ddr_wdata_end[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_wdata_end[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/w_ddr_mask" type="array">
+         <obj_property name="ElementShortName">w_ddr_mask[0:1][15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_ddr_mask[0:1][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/s_ddr_rd_en" type="logic">
+         <obj_property name="ElementShortName">s_ddr_rd_en</obj_property>
+         <obj_property name="ObjectShortName">s_ddr_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/s_ch_num" type="array">
+         <obj_property name="ElementShortName">s_ch_num[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_ch_num[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/WR_MODE" type="array">
+         <obj_property name="ElementShortName">WR_MODE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_MODE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/RD_MODE" type="array">
+         <obj_property name="ElementShortName">RD_MODE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_MODE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/WR_TIME_MODE" type="array">
+         <obj_property name="ElementShortName">WR_TIME_MODE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_TIME_MODE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/WR_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">WR_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/WR_USER_NUM" type="array">
+         <obj_property name="ElementShortName">WR_USER_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_USER_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/RD_USER_NUM" type="array">
+         <obj_property name="ElementShortName">RD_USER_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_USER_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/USER_NUM" type="array">
+         <obj_property name="ElementShortName">USER_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">USER_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/CMD_MODE" type="array">
+         <obj_property name="ElementShortName">CMD_MODE[47:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_MODE[47:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/WR_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">WR_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/RD_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">RD_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/START_ADDR_W" type="array">
+         <obj_property name="ElementShortName">START_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">START_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/SKIP_ADDR_W" type="array">
+         <obj_property name="ElementShortName">SKIP_ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SKIP_ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/BURST_LEN_W" type="array">
+         <obj_property name="ElementShortName">BURST_LEN_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_LEN_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/BURST_NUM_W" type="array">
+         <obj_property name="ElementShortName">BURST_NUM_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">BURST_NUM_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/CMD_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/CMD_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CMD_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/WR_DATA_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">WR_DATA_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/WR_DATA_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">WR_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/RD_DATA_FIFO_DEPTH" type="array">
+         <obj_property name="ElementShortName">RD_DATA_FIFO_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_FIFO_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/RD_DATA_FIFO_RDY_NUM" type="array">
+         <obj_property name="ElementShortName">RD_DATA_FIFO_RDY_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_FIFO_RDY_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/RD_DATA_FIFO_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">RD_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_FIFO_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/UI_PRD" type="array">
+         <obj_property name="ElementShortName">UI_PRD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">UI_PRD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/DDR_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">DDR_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DDR_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ADDR_STEP" type="array">
+         <obj_property name="ElementShortName">ADDR_STEP[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_STEP[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/DATA_END_TYPE" type="array">
+         <obj_property name="ElementShortName">DATA_END_TYPE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_END_TYPE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/ADDR_W" type="array">
+         <obj_property name="ElementShortName">ADDR_W[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_W[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/WAIT_END_CYCLE" type="array">
+         <obj_property name="ElementShortName">WAIT_END_CYCLE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WAIT_END_CYCLE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top/u_dut_top/u_c0_ddr_process/LP_USER_NUM_DW" type="array">
+         <obj_property name="ElementShortName">LP_USER_NUM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_USER_NUM_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider933">
+   </wvobject>
+</wave_config>

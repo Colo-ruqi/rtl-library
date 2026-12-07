@@ -1,0 +1,32 @@
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/install/vivado2020_1/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto c0c4049c53024ef698816ac9d16d423f --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_uart_behav xil_defaultlib.tb_top_uart xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_template_top.v" Line 15. Module uart_template_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_top.v" Line 15. Module uart_top(CLK_PRD=100,BAUD_RATE=50000,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_rx.v" Line 1. Module uart_rx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/project/fpga/rtl_code/cbb/uart/uart_tx.v" Line 1. Module uart_tx(BAUD_NUM=200,UART_PARITY_TYPE="1",MSB=1) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xpm.xpm_fifo_rst_default
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=1...
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_fifo_base(WRITE_DATA_WIDTH=8...
+Compiling module xpm.xpm_fifo_sync(WRITE_DATA_WIDTH=8...
+Compiling module xil_defaultlib.uart_rx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_tx(BAUD_NUM=200,UART_PARITY...
+Compiling module xil_defaultlib.uart_top(CLK_PRD=100,BAUD_RATE=5...
+Compiling module xil_defaultlib.uart_template_top(CLK_PRD=100,BA...
+Compiling module xil_defaultlib.tb_top_uart
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_uart_behav

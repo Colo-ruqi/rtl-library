@@ -1,0 +1,19 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Tue Sep 22 23:10:47 2026
+# Process ID: 26096
+# Current directory: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent11164 D:\project\fpga\rtl_code\cbb\ddr_ctr_advance\sim_prj\project_1\project_1.xpr
+# Log file: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/vivado.log
+# Journal file: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/tb_top_behav.wcfg
+source tb_top.tcl
+run all
+close_sim

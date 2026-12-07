@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sat Aug  8 10:06:48 2026
+# Process ID: 44204
+# Current directory: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.srcs/sources_1/ip/mig_7series_0
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent26136 D:\project\fpga\rtl_code\cbb\ddr_ctr_advance\sim_prj\project_1\project_1.srcs\sources_1\ip\mig_7series_0\mig_7series_0.dcp
+# Log file: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.srcs/sources_1/ip/mig_7series_0/vivado.log
+# Journal file: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.srcs/sources_1/ip/mig_7series_0\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_checkpoint D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.srcs/sources_1/ip/mig_7series_0/mig_7series_0.dcp

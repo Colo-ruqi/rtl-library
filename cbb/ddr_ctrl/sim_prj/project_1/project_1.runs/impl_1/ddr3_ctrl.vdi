@@ -1,0 +1,423 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sun Aug  9 09:59:18 2026
+# Process ID: 3536
+# Current directory: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.runs/impl_1
+# Command line: vivado.exe -log ddr3_ctrl.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source ddr3_ctrl.tcl -notrace
+# Log file: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.runs/impl_1/ddr3_ctrl.vdi
+# Journal file: D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source ddr3_ctrl.tcl -notrace
+Command: link_design -top ddr3_ctrl -part xc7k325tffg900-2
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7k325tffg900-2
+INFO: [Project 1-454] Reading design checkpoint 'd:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.srcs/sources_1/ip/mig_7series_0/mig_7series_0.dcp' for cell 'u_mig_7series_0'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.224 . Memory (MB): peak = 1054.750 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 538 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [d:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.srcs/sources_1/ip/mig_7series_0/mig_7series_0/user_design/constraints/mig_7series_0.xdc] for cell 'u_mig_7series_0'
+Finished Parsing XDC File [d:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.srcs/sources_1/ip/mig_7series_0/mig_7series_0/user_design/constraints/mig_7series_0.xdc] for cell 'u_mig_7series_0'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_array_single.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/u_cmd_none.u_xpm_cdc_array_single'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_array_single.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/u_cmd_none.u_xpm_cdc_array_single'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_array_single.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/u_cmd_none.u_xpm_cdc_array_single'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_array_single.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/u_cmd_none.u_xpm_cdc_array_single'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_array_single.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/u_cmd_none.u_xpm_cdc_array_single'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_array_single.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/u_cmd_none.u_xpm_cdc_array_single'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_array_single.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/u_cmd_none.u_xpm_cdc_array_single'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_array_single.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/u_cmd_none.u_xpm_cdc_array_single'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_dc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_dc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_dc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_dc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_dc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_dc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_dc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_dc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_dc_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/u_cmd_none.cmd_en_cdc/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/u_cmd_none.cmd_en_cdc/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/u_cmd_none.cmd_en_cdc/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/u_cmd_none.cmd_en_cdc/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/u_cmd_none.cmd_en_cdc/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/u_cmd_none.cmd_en_cdc/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/u_cmd_none.cmd_en_cdc/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/u_cmd_none.cmd_en_cdc/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/wr_done_cdc_pulse/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/wr_done_cdc_pulse/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/wr_done_cdc_pulse/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/wr_done_cdc_pulse/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/wr_done_cdc_pulse/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/wr_done_cdc_pulse/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/wr_done_cdc_pulse/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/wr_done_cdc_pulse/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/u_ddr_prog_full_cdc'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/u_ddr_prog_full_cdc'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/xpm_cdc_single_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/xpm_cdc_single_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/u_ddr_prog_full_cdc'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/u_ddr_prog_full_cdc'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_sync_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[3].u_ddr_user_rd_if/ddr_rdata_fifo'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl] for cell 'u_c0_ddr_process/rd_loop[2].u_ddr_user_rd_if/ddr_rdata_fifo'
+Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo'
+Finished Sourcing Tcl File [D:/install/vivado2020_1/Vivado/2020.1/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl] for cell 'u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo'
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1627.668 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 146 instances were transformed.
+  IOBUFDS_DIFF_OUT_DCIEN => IOBUFDS_DIFF_OUT_DCIEN (IBUFDS_IBUFDISABLE_INT(x2), INV, OBUFTDS_DCIEN(x2)): 2 instances
+  IOBUF_DCIEN => IOBUF_DCIEN (IBUF_IBUFDISABLE, OBUFT_DCIEN): 16 instances
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 1 instance 
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 127 instances
+
+8 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1627.668 ; gain = 572.918
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7k325t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7k325t'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.744 . Memory (MB): peak = 1627.668 ; gain = 0.000
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 1a470e51e
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.216 . Memory (MB): peak = 1627.668 ; gain = 0.000
+
+Starting Logic Optimization Task
+
+Phase 1 Retarget
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 1 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 1 Retarget | Checksum: 13d9511b0
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.493 . Memory (MB): peak = 1792.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Retarget created 26 cells and removed 95 cells
+INFO: [Opt 31-1021] In phase Retarget, 19 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 2 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 2 Constant propagation | Checksum: 18fa3d477
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.582 . Memory (MB): peak = 1792.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Constant propagation created 44 cells and removed 241 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 38 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 3 Sweep
+Phase 3 Sweep | Checksum: 1843ef7ba
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1792.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Sweep created 5 cells and removed 1038 cells
+INFO: [Opt 31-1021] In phase Sweep, 1 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 BUFG optimization
+INFO: [Opt 31-194] Inserted BUFG clk_ref_i_IBUF_BUFG_inst to drive 62 load(s) on clock net clk_ref_i_IBUF_BUFG
+INFO: [Opt 31-193] Inserted 2 BUFG(s) on clock nets
+Phase 4 BUFG optimization | Checksum: 16a248abe
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1792.641 ; gain = 0.000
+INFO: [Opt 31-662] Phase BUFG optimization created 1 cells of which 1 are BUFGs and removed 0 cells.
+
+Phase 5 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 5 Shift Register Optimization | Checksum: 16a248abe
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1792.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 6 Post Processing Netlist
+Phase 6 Post Processing Netlist | Checksum: ca1088ac
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1792.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 1 cells
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |              26  |              95  |                                             19  |
+|  Constant propagation         |              44  |             241  |                                             38  |
+|  Sweep                        |               5  |            1038  |                                              1  |
+|  BUFG optimization            |               1  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               1  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1792.641 ; gain = 0.000
+Ending Logic Optimization Task | Checksum: 1cac587d7
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1792.641 ; gain = 0.000
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+WARNING: [Power 33-232] No user defined clocks were found in the design! Power estimation will be inaccurate until this is corrected.
+Resolution: Please specify clocks using create_clock/create_generated_clock for sequential elements. For pure combinatorial circuits, please specify a virtual clock, otherwise the vectorless estimation might be inaccurate
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+WARNING: [Designutils 20-274] XADC DRP clock frequency 6250.0 MHz is outside the valid range of 0.0 to 250.0 MHz for power estimation.
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 4 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 6 newly gated: 0 Total Ports: 8
+Ending PowerOpt Patch Enables Task | Checksum: 1f1690f27
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.043 . Memory (MB): peak = 1994.488 ; gain = 0.000
+Ending Power Optimization Task | Checksum: 1f1690f27
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 1994.488 ; gain = 201.848
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 1f1690f27
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1994.488 ; gain = 0.000
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.041 . Memory (MB): peak = 1994.488 ; gain = 0.000
+Ending Netlist Obfuscation Task | Checksum: 172b9f42b
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.041 . Memory (MB): peak = 1994.488 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+35 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 1994.488 ; gain = 366.820
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.037 . Memory (MB): peak = 1994.488 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.runs/impl_1/ddr3_ctrl_opt.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_drc -file ddr3_ctrl_drc_opted.rpt -pb ddr3_ctrl_drc_opted.pb -rpx ddr3_ctrl_drc_opted.rpx
+Command: report_drc -file ddr3_ctrl_drc_opted.rpt -pb ddr3_ctrl_drc_opted.pb -rpx ddr3_ctrl_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Coretcl 2-168] The results of DRC are in file D:/project/fpga/rtl_code/cbb/ddr_ctr_advance/sim_prj/project_1/project_1.runs/impl_1/ddr3_ctrl_drc_opted.rpt.
+report_drc completed successfully
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7k325t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7k325t'
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0 has an input control pin u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0/ENARDEN (net: u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/u_ddr_arbiter/genblk2[0].o_arbit_grant_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0 has an input control pin u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0/ENARDEN (net: u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/arbiter_cmd_busy_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0 has an input control pin u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0/ENARDEN (net: u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/s_wdat_rd_en_pass_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1 has an input control pin u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1/ENARDEN (net: u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/u_ddr_arbiter/genblk2[0].o_arbit_grant_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1 has an input control pin u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1/ENARDEN (net: u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/arbiter_cmd_busy_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1 has an input control pin u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1/ENARDEN (net: u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/wr_loop[0].u_ddr_user_wr_if/s_wdat_rd_en_pass_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0 has an input control pin u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0/ENARDEN (net: u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/u_ddr_arbiter/genblk2[1].o_arbit_grant_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0 has an input control pin u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0/ENARDEN (net: u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/arbiter_cmd_busy_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0 has an input control pin u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_0/ENARDEN (net: u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/s_wdat_rd_en_pass_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1 has an input control pin u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1/ENARDEN (net: u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/u_ddr_arbiter/genblk2[1].o_arbit_grant_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1 has an input control pin u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1/ENARDEN (net: u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/arbiter_cmd_busy_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1 has an input control pin u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_1/ENARDEN (net: u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/ddr_wdata_fifo/gnuram_async_fifo.xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_c0_ddr_process/wr_loop[1].u_ddr_user_wr_if/s_wdat_rd_en_pass_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors, 12 Warnings
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+Starting Placer Task
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1994.488 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 1091415b4
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1994.488 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1994.488 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+ERROR: [Place 30-415] IO Placement failed due to overutilization. This design contains 821 I/O ports
+ while the target  device: 7k325t package: ffg900, contains only 452 available user I/O. The target device has 500 usable I/O pins of which 48 are already occupied by user-locked I/Os.
+ To rectify this issue:
+ 1. Ensure you are targeting the correct device and package.  Select a larger device or different package if necessary.
+ 2. Check the top-level ports of the design to ensure the correct number of ports are specified.
+ 3. Consider design changes to reduce the number of I/Os necessary.
+ERROR: [Place 30-68] Instance c0_ddr3_cs_n_OBUF[0]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[0]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[10]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[11]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[1]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[2]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[3]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[4]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[5]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[6]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[7]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[8]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_device_temp_OBUF[9]_inst (OBUFT) is not placed
+ERROR: [Place 30-68] Instance c0_init_calib_complete_OBUF_inst (OBUF) is not placed
+ERROR: [Place 30-68] Instance c0_ui_clk_OBUF_inst (OBUF) is not placed
+ERROR: [Place 30-68] Instance c0_ui_clk_sync_rst_OBUF_inst (OBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[0]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[10]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[11]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[12]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[13]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[14]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[15]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[16]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[17]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[18]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[19]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[1]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[20]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[21]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[22]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[23]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[24]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[25]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[26]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[27]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[28]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[29]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[2]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[30]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[31]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[32]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[33]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[34]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[35]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[36]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[37]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[38]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[39]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[3]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[40]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[41]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[42]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[43]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[44]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[45]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[46]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[47]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[48]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[49]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[4]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[50]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[51]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[52]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[53]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[54]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[55]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[56]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[57]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[58]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[59]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[5]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[60]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[61]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[62]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[63]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[6]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[7]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[8]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_length_IBUF[9]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[0]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[10]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[11]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[12]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[13]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[14]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[15]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[16]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[17]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[18]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[19]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[1]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[20]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[21]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[22]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[23]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[24]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[25]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[26]_inst (IBUF) is not placed
+ERROR: [Place 30-68] Instance c0_user_busrt_num_IBUF[27]_inst (IBUF) is not placed
+INFO: [Common 17-14] Message 'Place 30-68' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 7902679b
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 1994.488 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 7902679b
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 1994.488 ; gain = 0.000
+ERROR: [Place 30-99] Placer failed with error: 'IO Clock Placer failed'
+Please review all ERROR, CRITICAL WARNING, and WARNING messages during placement to understand the cause for failure.
+Ending Placer Task | Checksum: 403dba91
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 1994.488 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+52 Infos, 14 Warnings, 0 Critical Warnings and 103 Errors encountered.
+place_design failed
+ERROR: [Common 17-69] Command failed: Placer could not place all instances
+INFO: [Common 17-206] Exiting Vivado at Sun Aug  9 09:59:48 2026...
