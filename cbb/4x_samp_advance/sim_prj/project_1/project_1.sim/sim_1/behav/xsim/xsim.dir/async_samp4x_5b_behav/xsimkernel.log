@@ -1,0 +1,7 @@
+Running: xsim.dir/async_samp4x_5b_behav/xsimk.exe -simmode gui -wdb async_samp4x_5b_behav.wdb -simrunnum 0 -socket 53638
+Design successfully loaded
+Design Loading Memory Usage: 10380 KB (Peak: 10380 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 21600 KB (Peak: 21600 KB)
+Simulation CPU Usage: 4843 ms

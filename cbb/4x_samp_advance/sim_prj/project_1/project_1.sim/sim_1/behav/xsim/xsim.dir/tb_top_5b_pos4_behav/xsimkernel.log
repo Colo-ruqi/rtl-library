@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_top_5b_pos4_behav/xsimk.exe -simmode gui -wdb tb_top_5b_pos4_behav.wdb -simrunnum 0 -socket 20590
+Design successfully loaded
+Design Loading Memory Usage: 14908 KB (Peak: 14908 KB)
+Design Loading CPU Usage: 61 ms

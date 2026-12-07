@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../../oversamp4x_dru_align.v" \
+
+sv xil_defaultlib  \
+"../../../../../sim_sv/bit_reader.sv" \
+"../../../../../sim_sv/tb_top_16b_pos0_test.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

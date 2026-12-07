@@ -1,0 +1,24 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../../async_oversamp4x_top.v" \
+"../../../../../../../4x_sample/mmcmalign.v" \
+"../../../../../../../4x_sample/mmcmalign_intf.v" \
+"../../../../../../../4x_sample/mmcmalign_proc.v" \
+"../../../../../../../mmcm/mmcme2_drp_drv.v" \
+"../../../../../../../mmcm/mmcme2_drp_top.v" \
+"../../../../../../../mmcm/mmcme2_lookup.v" \
+"../../../../../../oversamp4x_dru_5bit.v" \
+"../../../../../../oversamp4x_dru_align.v" \
+"../../../../../../oversamp4x_interface.v" \
+"../../../../../../oversamp4x_template_top.v" \
+"../../../../../../../reset_gen.v" \
+
+sv xil_defaultlib  \
+"../../../../../../../../../bfm/lvds_bfm.sv" \
+"../../../../../sim_sv/async_samp4x_3b.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

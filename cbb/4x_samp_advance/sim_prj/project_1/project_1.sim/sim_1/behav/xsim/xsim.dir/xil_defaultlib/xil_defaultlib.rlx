@@ -1,0 +1,17 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+D:/project/fpga/rtl_code/BFM/lvds_bfm.sv,1786713501,systemVerilog,,D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/sim_sv/async_samp4x_5b.sv,,lvds_bfm,,,,,,,,
+D:/project/fpga/rtl_code/cbb/4x_samp_advance/async_oversamp4x_top.v,1789829368,verilog,,D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_drp_drv.v,,async_oversamp4x_top,,,,,,,,
+D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_5bit.v,1789793529,verilog,,D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_align.v,,oversamp4x_dru_5bit,,,,,,,,
+D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_align.v,1786704354,verilog,,D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_interface.v,,oversamp4x_dru_align,,,,,,,,
+D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_interface.v,1782575458,verilog,,D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_template_top.v,,oversamp4x_interface,,,,,,,,
+D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_template_top.v,1789789138,verilog,,D:/project/fpga/rtl_code/cbb/reset_gen.v,,oversamp4x_template_top,,,,,,,,
+D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1782575458,verilog,,,,glbl,,,,,,,,
+D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/sim_sv/async_samp4x_5b.sv,1789793641,systemVerilog,,,,async_samp4x_5b,,,,,,,,
+D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/sim_sv/async_samp4x_tb.sv,1789790864,systemVerilog,,,,async_samp4x_tb,,,,,,,,
+D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_drp_drv.v,1782576992,verilog,,D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_drp_top.v,,mmcme2_drp_drv,,,,,,,,
+D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_drp_top.v,1789794067,verilog,,D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_lookup.v,,mmcme2_drp_top,,,,,,,,
+D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_lookup.v,1782576992,verilog,,D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_5bit.v,,mmcme2_lookup,,,,,,,,
+D:/project/fpga/rtl_code/cbb/reset_gen.v,1789793999,verilog,,,,reset_gen,,,,,,,,

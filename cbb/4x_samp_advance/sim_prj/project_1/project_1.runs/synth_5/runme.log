@@ -1,0 +1,555 @@
+
+*** Running vivado
+    with args -log oversamp4x_template_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source oversamp4x_template_top.tcl
+
+
+
+****** Vivado v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source oversamp4x_template_top.tcl -notrace
+Command: synth_design -top oversamp4x_template_top -part xc7k325tffg900-3 -bufg 0
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7k325t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7k325t'
+INFO: [Device 21-403] Loading part xc7k325tffg900-3
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 47184
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1052.797 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'oversamp4x_template_top' [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_template_top.v:15]
+	Parameter P_CLKIN_PRD bound to: 8.000000 - type: double 
+	Parameter P_SYNC_DW bound to: 32 - type: integer 
+	Parameter P_RXWIDTH bound to: 2 - type: integer 
+	Parameter P_DATA_RATE bound to: 800 - type: integer 
+	Parameter P_CLK_PATTERN bound to: 4'b1010 
+	Parameter P_DATAWIDTH bound to: 10 - type: integer 
+	Parameter LP_MMCM_CLKOUT_BUFG bound to: 7'b0001111 
+	Parameter LP_MMCM_CLKOUT_FINE bound to: 7'b0000000 
+	Parameter LP_MMCM_DIV_NUM bound to: 1 - type: integer 
+	Parameter LP_MMCM_MULT_NUM bound to: 10.000000 - type: double 
+	Parameter LP_MMCM_CLK0_DIV bound to: 4.125000 - type: double 
+	Parameter LP_MMCM_CLK1_DIV bound to: 2 - type: integer 
+	Parameter LP_MMCM_CLK2_DIV bound to: 2 - type: integer 
+	Parameter LP_MMCM_CLK3_DIV bound to: 4 - type: integer 
+	Parameter LP_MMCM_CLK4_DIV bound to: 2 - type: integer 
+	Parameter LP_MMCM_CLK5_DIV bound to: 4 - type: integer 
+	Parameter LP_MMCM_CLK6_DIV bound to: 4 - type: integer 
+	Parameter LP_MMCM_CLK0_PHASE bound to: 0 - type: integer 
+	Parameter LP_MMCM_CLK1_PHASE bound to: 0 - type: integer 
+	Parameter LP_MMCM_CLK2_PHASE bound to: 90.000000 - type: double 
+	Parameter LP_MMCM_CLK3_PHASE bound to: 0 - type: integer 
+	Parameter LP_MMCM_CLK4_PHASE bound to: 0 - type: integer 
+	Parameter LP_MMCM_CLK5_PHASE bound to: 0 - type: integer 
+	Parameter LP_MMCM_CLK6_PHASE bound to: 0 - type: integer 
+	Parameter LP_REF_FREQ bound to: 303.030303 - type: double 
+	Parameter LP_CH_SYNC_EN bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'IBUFDS' [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:32992]
+	Parameter CAPACITANCE bound to: DONT_CARE - type: string 
+	Parameter DIFF_TERM bound to: FALSE - type: string 
+	Parameter DQS_BIAS bound to: FALSE - type: string 
+	Parameter IBUF_DELAY_VALUE bound to: 0 - type: string 
+	Parameter IBUF_LOW_PWR bound to: TRUE - type: string 
+	Parameter IFD_DELAY_VALUE bound to: AUTO - type: string 
+	Parameter IOSTANDARD bound to: DEFAULT - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS' (1#1) [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:32992]
+INFO: [Synth 8-6157] synthesizing module 'async_oversamp4x_top' [D:/project/fpga/rtl_code/cbb/4x_samp_advance/async_oversamp4x_top.v:15]
+	Parameter P_REF_FREQ bound to: 303.030303 - type: double 
+	Parameter P_CH_SYNC_EN bound to: 1 - type: integer 
+	Parameter P_SYNC_DW bound to: 32 - type: integer 
+	Parameter P_RXWIDTH bound to: 2 - type: integer 
+	Parameter P_DATA_RATE bound to: 800 - type: integer 
+	Parameter P_DATAWIDTH bound to: 10 - type: integer 
+	Parameter LP_DATA_RATE_RE bound to: 800.000000 - type: double 
+	Parameter LP_DAT_SHIFT_TIME bound to: 200.000000 - type: double 
+	Parameter LP_REF_FREQ_RE bound to: 303.030303 - type: double 
+	Parameter LP_IDLY_PRECI bound to: 51.562500 - type: double 
+	Parameter LP_IDLY_TAP_M bound to: 0 - type: integer 
+	Parameter LP_IDLY_TAP_S bound to: 4 - type: integer 
+	Parameter LP_FIFO_DEPTH bound to: 32 - type: integer 
+	Parameter LP_FIFO_COUNT bound to: 6 - type: integer 
+	Parameter LP_REG_DEPTH bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'oversamp4x_interface' [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_interface.v:15]
+	Parameter P_INST_ILDCTRL_N bound to: 0 - type: integer 
+	Parameter P_REF_FREQ bound to: 303.030303 - type: double 
+	Parameter P_IDLY_TAP_M bound to: 0 - type: integer 
+	Parameter P_IDLY_TAP_S bound to: 4 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'IDELAYCTRL' [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:35056]
+	Parameter SIM_DEVICE bound to: 7SERIES - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'IDELAYCTRL' (2#1) [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:35056]
+INFO: [Synth 8-6157] synthesizing module 'IBUFDS_DIFF_OUT' [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:33046]
+	Parameter DIFF_TERM bound to: FALSE - type: string 
+	Parameter DQS_BIAS bound to: FALSE - type: string 
+	Parameter IBUF_LOW_PWR bound to: TRUE - type: string 
+	Parameter IOSTANDARD bound to: DEFAULT - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS_DIFF_OUT' (3#1) [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:33046]
+INFO: [Synth 8-6157] synthesizing module 'IDELAYE2' [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:35069]
+	Parameter CINVCTRL_SEL bound to: FALSE - type: string 
+	Parameter DELAY_SRC bound to: IDATAIN - type: string 
+	Parameter HIGH_PERFORMANCE_MODE bound to: TRUE - type: string 
+	Parameter IDELAY_TYPE bound to: FIXED - type: string 
+	Parameter IDELAY_VALUE bound to: 0 - type: integer 
+	Parameter IS_C_INVERTED bound to: 1'b0 
+	Parameter IS_DATAIN_INVERTED bound to: 1'b0 
+	Parameter IS_IDATAIN_INVERTED bound to: 1'b0 
+	Parameter PIPE_SEL bound to: FALSE - type: string 
+	Parameter REFCLK_FREQUENCY bound to: 303.030303 - type: double 
+	Parameter SIGNAL_PATTERN bound to: DATA - type: string 
+	Parameter SIM_DELAY_D bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'IDELAYE2' (4#1) [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:35069]
+INFO: [Synth 8-6157] synthesizing module 'IDELAYE2__parameterized0' [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:35069]
+	Parameter CINVCTRL_SEL bound to: FALSE - type: string 
+	Parameter DELAY_SRC bound to: IDATAIN - type: string 
+	Parameter HIGH_PERFORMANCE_MODE bound to: TRUE - type: string 
+	Parameter IDELAY_TYPE bound to: FIXED - type: string 
+	Parameter IDELAY_VALUE bound to: 4 - type: integer 
+	Parameter IS_C_INVERTED bound to: 1'b0 
+	Parameter IS_DATAIN_INVERTED bound to: 1'b0 
+	Parameter IS_IDATAIN_INVERTED bound to: 1'b0 
+	Parameter PIPE_SEL bound to: FALSE - type: string 
+	Parameter REFCLK_FREQUENCY bound to: 303.030303 - type: double 
+	Parameter SIGNAL_PATTERN bound to: DATA - type: string 
+	Parameter SIM_DELAY_D bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'IDELAYE2__parameterized0' (4#1) [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:35069]
+INFO: [Synth 8-6157] synthesizing module 'ISERDESE2' [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:38616]
+	Parameter DATA_RATE bound to: DDR - type: string 
+	Parameter DATA_WIDTH bound to: 4 - type: integer 
+	Parameter DYN_CLKDIV_INV_EN bound to: FALSE - type: string 
+	Parameter DYN_CLK_INV_EN bound to: FALSE - type: string 
+	Parameter INIT_Q1 bound to: 1'b0 
+	Parameter INIT_Q2 bound to: 1'b0 
+	Parameter INIT_Q3 bound to: 1'b0 
+	Parameter INIT_Q4 bound to: 1'b0 
+	Parameter INTERFACE_TYPE bound to: OVERSAMPLE - type: string 
+	Parameter IOBDELAY bound to: IFD - type: string 
+	Parameter IS_CLKB_INVERTED bound to: 1'b0 
+	Parameter IS_CLKDIVP_INVERTED bound to: 1'b0 
+	Parameter IS_CLKDIV_INVERTED bound to: 1'b0 
+	Parameter IS_CLK_INVERTED bound to: 1'b0 
+	Parameter IS_D_INVERTED bound to: 1'b0 
+	Parameter IS_OCLKB_INVERTED bound to: 1'b0 
+	Parameter IS_OCLK_INVERTED bound to: 1'b0 
+	Parameter NUM_CE bound to: 1 - type: integer 
+	Parameter OFB_USED bound to: FALSE - type: string 
+	Parameter SERDES_MODE bound to: MASTER - type: string 
+	Parameter SRVAL_Q1 bound to: 1'b0 
+	Parameter SRVAL_Q2 bound to: 1'b0 
+	Parameter SRVAL_Q3 bound to: 1'b0 
+	Parameter SRVAL_Q4 bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'ISERDESE2' (5#1) [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:38616]
+INFO: [Synth 8-6155] done synthesizing module 'oversamp4x_interface' (6#1) [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_interface.v:15]
+INFO: [Synth 8-6157] synthesizing module 'oversamp4x_dru_5bit' [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_5bit.v:19]
+	Parameter P_SYNC_DW bound to: 32 - type: integer 
+	Parameter P_DATAWIDTH bound to: 10 - type: integer 
+	Parameter S0 bound to: 0 - type: integer 
+	Parameter S1 bound to: 1 - type: integer 
+	Parameter S2 bound to: 2 - type: integer 
+	Parameter S3 bound to: 3 - type: integer 
+	Parameter LP_FSM_NUM bound to: 4 - type: integer 
+	Parameter LP_FSM_DW bound to: 2 - type: integer 
+	Parameter RESI4 bound to: 4 - type: integer 
+	Parameter RESI3 bound to: 3 - type: integer 
+	Parameter RESI2 bound to: 2 - type: integer 
+	Parameter RESI1 bound to: 1 - type: integer 
+	Parameter RESI0 bound to: 0 - type: integer 
+INFO: [Synth 8-226] default block is never used [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_5bit.v:189]
+INFO: [Synth 8-226] default block is never used [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_5bit.v:262]
+INFO: [Synth 8-6157] synthesizing module 'oversamp4x_dru_align' [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_align.v:15]
+	Parameter P_SYNC_DW bound to: 32 - type: integer 
+	Parameter P_DATAWIDTH bound to: 10 - type: integer 
+	Parameter LP_SYNC_EXPAND_NUM bound to: 36.000000 - type: double 
+	Parameter LP_SYNC_SLICE_NUM_RE bound to: 8.000000 - type: double 
+	Parameter LP_SYNC_SLICE_NUM bound to: 8 - type: integer 
+	Parameter LP_SYNC_REG_DW bound to: 40 - type: integer 
+	Parameter LP_RX_EXPAND_NUM bound to: 14.000000 - type: double 
+	Parameter LP_RX_SLICE_NUM_RE bound to: 3.000000 - type: double 
+	Parameter LP_RX_SLICE_NUM bound to: 3 - type: integer 
+	Parameter LP_RX_REG_DW bound to: 15 - type: integer 
+	Parameter LP_RX_REG_NUM_DW bound to: 4 - type: integer 
+	Parameter LP_RX_DLY_NUM bound to: 9 - type: integer 
+	Parameter LP_POS1_NUM bound to: 5 - type: integer 
+	Parameter LP_POS2_NUM bound to: 4 - type: integer 
+	Parameter LP_POS3_NUM bound to: 3 - type: integer 
+	Parameter LP_POS4_NUM bound to: 2 - type: integer 
+	Parameter LP_POS5_NUM bound to: 1 - type: integer 
+	Parameter LP_AVAI_NUM bound to: 10 - type: integer 
+	Parameter LP_DATAWID_RE bound to: 10.000000 - type: double 
+	Parameter LP_DATAWID_SLICE_RE bound to: 2.000000 - type: double 
+	Parameter LP_DATAWID_SLICE_NUM bound to: 2 - type: integer 
+	Parameter LP_DATAWID_MOD5 bound to: 0 - type: integer 
+	Parameter LP_POS0_NXT bound to: 0 - type: integer 
+	Parameter LP_POS1_NXT bound to: 1 - type: integer 
+	Parameter LP_POS2_NXT bound to: 2 - type: integer 
+	Parameter LP_POS3_NXT bound to: 3 - type: integer 
+	Parameter LP_POS4_NXT bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'oversamp4x_dru_align' (7#1) [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_align.v:15]
+INFO: [Synth 8-6155] done synthesizing module 'oversamp4x_dru_5bit' (8#1) [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_5bit.v:19]
+INFO: [Synth 8-6157] synthesizing module 'oversamp4x_interface__parameterized0' [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_interface.v:15]
+	Parameter P_INST_ILDCTRL_N bound to: 1 - type: integer 
+	Parameter P_REF_FREQ bound to: 303.030303 - type: double 
+	Parameter P_IDLY_TAP_M bound to: 0 - type: integer 
+	Parameter P_IDLY_TAP_S bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'oversamp4x_interface__parameterized0' (8#1) [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_interface.v:15]
+INFO: [Synth 8-6155] done synthesizing module 'async_oversamp4x_top' (9#1) [D:/project/fpga/rtl_code/cbb/4x_samp_advance/async_oversamp4x_top.v:15]
+INFO: [Synth 8-6157] synthesizing module 'mmcme2_drp_top' [D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_drp_top.v:15]
+	Parameter P_BUF_IN bound to: NONE - type: string 
+	Parameter P_DRP_EN bound to: 0 - type: integer 
+	Parameter P_USE_BUFG bound to: 7'b0001111 
+	Parameter P_USE_ODDR bound to: 0 - type: integer 
+	Parameter P_FALLB_BUFG bound to: BUFG - type: string 
+	Parameter P_DIV_NUM bound to: 1 - type: integer 
+	Parameter P_MULT_NUM bound to: 10.000000 - type: double 
+	Parameter P_CLKIN_PERIOD bound to: 8.000000 - type: double 
+	Parameter P_CLK0_DIV_F bound to: 4.125000 - type: double 
+	Parameter P_CLK1_DIV bound to: 2 - type: integer 
+	Parameter P_CLK2_DIV bound to: 2 - type: integer 
+	Parameter P_CLK3_DIV bound to: 4 - type: integer 
+	Parameter P_CLK4_DIV bound to: 2 - type: integer 
+	Parameter P_CLK5_DIV bound to: 4 - type: integer 
+	Parameter P_CLK6_DIV bound to: 4 - type: integer 
+	Parameter P_FINE_PS bound to: 7'b0000000 
+	Parameter P_CLK0_PHASE bound to: 0 - type: integer 
+	Parameter P_CLK1_PHASE bound to: 0 - type: integer 
+	Parameter P_CLK2_PHASE bound to: 90.000000 - type: double 
+	Parameter P_CLK3_PHASE bound to: 0 - type: integer 
+	Parameter P_CLK4_PHASE bound to: 0 - type: integer 
+	Parameter P_CLK5_PHASE bound to: 0 - type: integer 
+	Parameter P_CLK6_PHASE bound to: 0 - type: integer 
+	Parameter P_CFG_DW bound to: 9 - type: integer 
+	Parameter LP_DRP_ADDR_DW bound to: 7 - type: integer 
+	Parameter LP_DRP_DAT_DW bound to: 16 - type: integer 
+	Parameter LP_BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter LP_COMPENSATION bound to: ZHOLD - type: string 
+	Parameter LP_CLK0_USE_FINE bound to: FALSE - type: string 
+	Parameter LP_CLK1_USE_FINE bound to: FALSE - type: string 
+	Parameter LP_CLK2_USE_FINE bound to: FALSE - type: string 
+	Parameter LP_CLK3_USE_FINE bound to: FALSE - type: string 
+	Parameter LP_CLK4_USE_FINE bound to: FALSE - type: string 
+	Parameter LP_CLK5_USE_FINE bound to: FALSE - type: string 
+	Parameter LP_CLK6_USE_FINE bound to: FALSE - type: string 
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:1083]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (10#1) [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:1083]
+INFO: [Synth 8-6157] synthesizing module 'reset_gen' [D:/project/fpga/rtl_code/cbb/reset_gen.v:1]
+	Parameter P_SRC_ACTIVE bound to: LOW - type: string 
+	Parameter P_DST_ACTIVE bound to: HIGH - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'reset_gen' (11#1) [D:/project/fpga/rtl_code/cbb/reset_gen.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_ADV' [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:39994]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 10.000000 - type: double 
+	Parameter CLKFBOUT_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKFBOUT_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKIN1_PERIOD bound to: 8.000000 - type: double 
+	Parameter CLKIN2_PERIOD bound to: 10.000000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 4.125000 - type: double 
+	Parameter CLKOUT0_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT0_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT0_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT1_DIVIDE bound to: 2 - type: integer 
+	Parameter CLKOUT1_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT1_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT1_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT2_DIVIDE bound to: 2 - type: integer 
+	Parameter CLKOUT2_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT2_PHASE bound to: 90.000000 - type: double 
+	Parameter CLKOUT2_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT3_DIVIDE bound to: 4 - type: integer 
+	Parameter CLKOUT3_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT3_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT3_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT4_CASCADE bound to: FALSE - type: string 
+	Parameter CLKOUT4_DIVIDE bound to: 2 - type: integer 
+	Parameter CLKOUT4_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT4_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT4_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT5_DIVIDE bound to: 4 - type: integer 
+	Parameter CLKOUT5_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT5_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT5_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter CLKOUT6_DIVIDE bound to: 4 - type: integer 
+	Parameter CLKOUT6_DUTY_CYCLE bound to: 0.500000 - type: double 
+	Parameter CLKOUT6_PHASE bound to: 0.000000 - type: double 
+	Parameter CLKOUT6_USE_FINE_PS bound to: FALSE - type: string 
+	Parameter COMPENSATION bound to: ZHOLD - type: string 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter IS_CLKINSEL_INVERTED bound to: 1'b0 
+	Parameter IS_PSEN_INVERTED bound to: 1'b0 
+	Parameter IS_PSINCDEC_INVERTED bound to: 1'b0 
+	Parameter IS_PWRDWN_INVERTED bound to: 1'b0 
+	Parameter IS_RST_INVERTED bound to: 1'b0 
+	Parameter REF_JITTER1 bound to: 0.010000 - type: double 
+	Parameter REF_JITTER2 bound to: 0.010000 - type: double 
+	Parameter SS_EN bound to: FALSE - type: string 
+	Parameter SS_MODE bound to: CENTER_HIGH - type: string 
+	Parameter SS_MOD_PERIOD bound to: 10000 - type: integer 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_ADV' (12#1) [D:/install/vivado2020_1/Vivado/2020.1/scripts/rt/data/unisim_comp.v:39994]
+INFO: [Synth 8-6155] done synthesizing module 'mmcme2_drp_top' (13#1) [D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_drp_top.v:15]
+INFO: [Synth 8-6155] done synthesizing module 'oversamp4x_template_top' (14#1) [D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_template_top.v:15]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1104.793 ; gain = 51.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1104.793 ; gain = 51.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1104.793 ; gain = 51.996
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1104.793 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/constrain/amd_demo.xdc]
+INFO: [Timing 38-2] Deriving generated clocks [D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/constrain/amd_demo.xdc:79]
+WARNING: [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/constrain/amd_demo.xdc:80]
+Finished Parsing XDC File [D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/constrain/amd_demo.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/constrain/amd_demo.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/oversamp4x_template_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/oversamp4x_template_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1224.199 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  IBUFDS_DIFF_OUT => IBUFDS_DIFF_OUT (IBUFDS(x2)): 2 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1224.199 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1224.199 ; gain = 171.402
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7k325tffg900-3
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1224.199 ; gain = 171.402
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1224.199 ; gain = 171.402
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 's_divfsm_cur_reg' in module 'oversamp4x_dru_5bit'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   RESI0 |                              000 |                              000
+                   RESI4 |                              001 |                              100
+                   RESI3 |                              010 |                              011
+                   RESI2 |                              011 |                              010
+                   RESI1 |                              100 |                              001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 's_divfsm_cur_reg' using encoding 'sequential' in module 'oversamp4x_dru_5bit'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1224.199 ; gain = 171.402
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
++---XORs : 
+	   2 Input      8 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 16    
++---Registers : 
+	               45 Bit    Registers := 2     
+	               40 Bit    Registers := 2     
+	               20 Bit    Registers := 2     
+	               15 Bit    Registers := 2     
+	               10 Bit    Registers := 4     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 4     
+	                5 Bit    Registers := 8     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 12    
+	                2 Bit    Registers := 12    
+	                1 Bit    Registers := 39    
++---Muxes : 
+	   2 Input   10 Bit        Muxes := 2     
+	   4 Input    9 Bit        Muxes := 2     
+	   4 Input    5 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 2     
+	   5 Input    5 Bit        Muxes := 2     
+	   8 Input    4 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 4     
+	   7 Input    4 Bit        Muxes := 2     
+	   6 Input    4 Bit        Muxes := 2     
+	  11 Input    3 Bit        Muxes := 2     
+	   4 Input    3 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 22    
+	   5 Input    3 Bit        Muxes := 4     
+	   2 Input    2 Bit        Muxes := 8     
+	   3 Input    2 Bit        Muxes := 4     
+	   6 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 9     
+	   5 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 840 (col length:140)
+BRAMs: 890 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1224.199 ; gain = 171.402
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1224.199 ; gain = 171.402
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1224.199 ; gain = 171.402
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1231.711 ; gain = 178.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4560] design has 5 instantiated BUFGs while the limit set by the -bufg synthesis option is 0
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1237.504 ; gain = 184.707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1237.504 ; gain = 184.707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1237.504 ; gain = 184.707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1237.504 ; gain = 184.707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1237.504 ; gain = 184.707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1237.504 ; gain = 184.707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------------------+-------------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name             | RTL Name                                                                                        | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------------------+-------------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|oversamp4x_template_top | u_async_oversamp4x_top/rxd_proc[0].u_oversamp4x_dru/u_oversamp4x_dru_align/s_rx_dat_reg_reg[44] | 9      | 10    | NO           | NO                 | NO                | 10     | 0       | 
++------------------------+-------------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |BUFG            |     6|
+|2     |CARRY4          |    30|
+|3     |IDELAYCTRL      |     1|
+|4     |IDELAYE2        |     4|
+|6     |ISERDESE2       |     4|
+|7     |LUT1            |    12|
+|8     |LUT2            |    18|
+|9     |LUT3            |    58|
+|10    |LUT4            |    31|
+|11    |LUT5            |    24|
+|12    |LUT6            |   211|
+|13    |MMCME2_ADV      |     1|
+|14    |SRL16E          |    10|
+|15    |FDPE            |     4|
+|16    |FDRE            |   389|
+|17    |IBUF            |    34|
+|18    |IBUFDS          |     1|
+|19    |IBUFDS_DIFF_OUT |     2|
+|20    |OBUF            |    24|
++------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1237.504 ; gain = 184.707
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 1237.504 ; gain = 65.301
+Synthesis Optimization Complete : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1237.504 ; gain = 184.707
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1237.504 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 42 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 2 inverter(s) to 8 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1248.562 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  IBUFDS_DIFF_OUT => IBUFDS_DIFF_OUT (IBUFDS(x2)): 2 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+55 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1248.562 ; gain = 195.766
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/project_1/project_1.runs/synth_5/oversamp4x_template_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file oversamp4x_template_top_utilization_synth.rpt -pb oversamp4x_template_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Sep 23 21:02:26 2026...

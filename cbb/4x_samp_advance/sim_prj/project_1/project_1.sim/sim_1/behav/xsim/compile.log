@@ -1,0 +1,18 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/4x_samp_advance/async_oversamp4x_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module async_oversamp4x_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_drp_drv.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mmcme2_drp_drv
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_drp_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mmcme2_drp_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/mmcm_drv/mmcme2_lookup.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mmcme2_lookup
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_5bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module oversamp4x_dru_5bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_dru_align.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module oversamp4x_dru_align
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_interface.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module oversamp4x_interface
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/4x_samp_advance/oversamp4x_template_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module oversamp4x_template_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/project/fpga/rtl_code/cbb/reset_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reset_gen

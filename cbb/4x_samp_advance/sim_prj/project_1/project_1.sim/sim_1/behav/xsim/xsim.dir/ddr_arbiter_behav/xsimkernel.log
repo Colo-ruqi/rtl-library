@@ -1,0 +1,7 @@
+Running: xsim.dir/ddr_arbiter_behav/xsimk.exe -simmode gui -wdb ddr_arbiter_behav.wdb -simrunnum 0 -socket 5219
+Design successfully loaded
+Design Loading Memory Usage: 14992 KB (Peak: 14992 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 16856 KB (Peak: 16856 KB)
+Simulation CPU Usage: 78 ms

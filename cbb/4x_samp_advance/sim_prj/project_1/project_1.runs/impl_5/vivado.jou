@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Wed Sep 23 21:02:32 2026
+# Process ID: 47948
+# Current directory: D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/project_1/project_1.runs/impl_5
+# Command line: vivado.exe -log oversamp4x_template_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source oversamp4x_template_top.tcl -notrace
+# Log file: D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/project_1/project_1.runs/impl_5/oversamp4x_template_top.vdi
+# Journal file: D:/project/fpga/rtl_code/cbb/4x_samp_advance/sim_prj/project_1/project_1.runs/impl_5\vivado.jou
+#-----------------------------------------------------------
+source oversamp4x_template_top.tcl -notrace

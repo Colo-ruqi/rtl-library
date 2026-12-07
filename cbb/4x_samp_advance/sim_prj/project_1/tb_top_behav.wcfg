@@ -1,0 +1,1393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="async_samp4x_5b_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="async_samp4x_5b" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="50000000fs"></ZoomEndTime>
+      <Cursor1Time time="860100fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="216"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wave_markers>
+      <marker time="1944700000" label="" />
+      <marker time="1923600000" label="" />
+   </wave_markers>
+   <wvobject fp_name="group72" type="group">
+      <obj_property name="label">tb_top</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/async_samp4x_5b/clk_p" type="logic">
+         <obj_property name="ElementShortName">clk_p</obj_property>
+         <obj_property name="ObjectShortName">clk_p</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/data_clk" type="logic">
+         <obj_property name="ElementShortName">data_clk</obj_property>
+         <obj_property name="ObjectShortName">data_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/clk_n" type="logic">
+         <obj_property name="ElementShortName">clk_n</obj_property>
+         <obj_property name="ObjectShortName">clk_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/dat_en" type="logic">
+         <obj_property name="ElementShortName">dat_en</obj_property>
+         <obj_property name="ObjectShortName">dat_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_lvds_data_p" type="array">
+         <obj_property name="ElementShortName">w_lvds_data_p[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_lvds_data_p[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_lvds_data_n" type="array">
+         <obj_property name="ElementShortName">w_lvds_data_n[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_lvds_data_n[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/rxd_p_dly" type="array">
+         <obj_property name="ElementShortName">rxd_p_dly[1:0]</obj_property>
+         <obj_property name="ObjectShortName">rxd_p_dly[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/rxd_n_dly" type="array">
+         <obj_property name="ElementShortName">rxd_n_dly[1:0]</obj_property>
+         <obj_property name="ObjectShortName">rxd_n_dly[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/rxdata_vld" type="array">
+         <obj_property name="ElementShortName">rxdata_vld[1:0]</obj_property>
+         <obj_property name="ObjectShortName">rxdata_vld[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/rxdata" type="array">
+         <obj_property name="ElementShortName">rxdata[15:0]</obj_property>
+         <obj_property name="ObjectShortName">rxdata[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_data_start" type="logic">
+         <obj_property name="ElementShortName">w_data_start</obj_property>
+         <obj_property name="ObjectShortName">w_data_start</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_data_stop" type="logic">
+         <obj_property name="ElementShortName">w_data_stop</obj_property>
+         <obj_property name="ObjectShortName">w_data_stop</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_vld_sav" type="array">
+         <obj_property name="ElementShortName">w_vld_sav[15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_vld_sav[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_vld_eav" type="array">
+         <obj_property name="ElementShortName">w_vld_eav[15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_vld_eav[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_lvds_data_p" type="array">
+         <obj_property name="ElementShortName">w_lvds_data_p[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_lvds_data_p[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_lvds_data_n" type="array">
+         <obj_property name="ElementShortName">w_lvds_data_n[1:0]</obj_property>
+         <obj_property name="ObjectShortName">w_lvds_data_n[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_unlock" type="logic">
+         <obj_property name="ElementShortName">w_unlock</obj_property>
+         <obj_property name="ObjectShortName">w_unlock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/w_align_lock" type="logic">
+         <obj_property name="ElementShortName">w_align_lock</obj_property>
+         <obj_property name="ObjectShortName">w_align_lock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/P_CLKIN_PRD" type="other">
+         <obj_property name="ElementShortName">P_CLKIN_PRD</obj_property>
+         <obj_property name="ObjectShortName">P_CLKIN_PRD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/P_REF_FREQ" type="array">
+         <obj_property name="ElementShortName">P_REF_FREQ[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_REF_FREQ[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/P_RXWIDTH" type="array">
+         <obj_property name="ElementShortName">P_RXWIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_RXWIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/P_IDLY_TAP_M" type="array">
+         <obj_property name="ElementShortName">P_IDLY_TAP_M[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_IDLY_TAP_M[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/P_IDLY_TAP_S" type="array">
+         <obj_property name="ElementShortName">P_IDLY_TAP_S[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_IDLY_TAP_S[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/P_CLK_PATTERN" type="array">
+         <obj_property name="ElementShortName">P_CLK_PATTERN[3:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK_PATTERN[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/P_DATAWIDTH" type="array">
+         <obj_property name="ElementShortName">P_DATAWIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_DATAWIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/P_SYNC_DW" type="array">
+         <obj_property name="ElementShortName">P_SYNC_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_SYNC_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/P_DATA_RATE" type="other">
+         <obj_property name="ElementShortName">P_DATA_RATE</obj_property>
+         <obj_property name="ObjectShortName">P_DATA_RATE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/LP_DLY_GEN" type="array">
+         <obj_property name="ElementShortName">LP_DLY_GEN[15:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DLY_GEN[15:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group217" type="group">
+      <obj_property name="label">dut_top</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/i_unlock" type="logic">
+         <obj_property name="ElementShortName">i_unlock</obj_property>
+         <obj_property name="ObjectShortName">i_unlock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/i_sync_code" type="array">
+         <obj_property name="ElementShortName">i_sync_code[15:0]</obj_property>
+         <obj_property name="ObjectShortName">i_sync_code[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/o_align_lock" type="array">
+         <obj_property name="ElementShortName">o_align_lock[1:0]</obj_property>
+         <obj_property name="ObjectShortName">o_align_lock[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/i_clk_p" type="logic">
+         <obj_property name="ElementShortName">i_clk_p</obj_property>
+         <obj_property name="ObjectShortName">i_clk_p</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/i_clk_n" type="logic">
+         <obj_property name="ElementShortName">i_clk_n</obj_property>
+         <obj_property name="ObjectShortName">i_clk_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/i_rst" type="logic">
+         <obj_property name="ElementShortName">i_rst</obj_property>
+         <obj_property name="ObjectShortName">i_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/i_rxd_p" type="array">
+         <obj_property name="ElementShortName">i_rxd_p[1:0]</obj_property>
+         <obj_property name="ObjectShortName">i_rxd_p[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/i_rxd_n" type="array">
+         <obj_property name="ElementShortName">i_rxd_n[1:0]</obj_property>
+         <obj_property name="ObjectShortName">i_rxd_n[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/o_rxdata_vld" type="array">
+         <obj_property name="ElementShortName">o_rxdata_vld[1:0]</obj_property>
+         <obj_property name="ObjectShortName">o_rxdata_vld[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/o_rxdata" type="array">
+         <obj_property name="ElementShortName">o_rxdata[15:0]</obj_property>
+         <obj_property name="ObjectShortName">o_rxdata[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk_in" type="logic">
+         <obj_property name="ElementShortName">s_clk_in</obj_property>
+         <obj_property name="ObjectShortName">s_clk_in</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_rxd_p" type="array">
+         <obj_property name="ElementShortName">s_rxd_p[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rxd_p[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_rxd_n" type="array">
+         <obj_property name="ElementShortName">s_rxd_n[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rxd_n[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_ref_clk" type="logic">
+         <obj_property name="ElementShortName">s_ref_clk</obj_property>
+         <obj_property name="ObjectShortName">s_ref_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk0" type="logic">
+         <obj_property name="ElementShortName">s_clk0</obj_property>
+         <obj_property name="ObjectShortName">s_clk0</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk90" type="logic">
+         <obj_property name="ElementShortName">s_clk90</obj_property>
+         <obj_property name="ObjectShortName">s_clk90</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_bufg_clk" type="logic">
+         <obj_property name="ElementShortName">s_bufg_clk</obj_property>
+         <obj_property name="ObjectShortName">s_bufg_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_bufg_clkdiv" type="logic">
+         <obj_property name="ElementShortName">s_bufg_clkdiv</obj_property>
+         <obj_property name="ObjectShortName">s_bufg_clkdiv</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_ref_clk_rst" type="logic">
+         <obj_property name="ElementShortName">s_ref_clk_rst</obj_property>
+         <obj_property name="ObjectShortName">s_ref_clk_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk0_rst" type="logic">
+         <obj_property name="ElementShortName">s_clk0_rst</obj_property>
+         <obj_property name="ObjectShortName">s_clk0_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk90_rst" type="logic">
+         <obj_property name="ElementShortName">s_clk90_rst</obj_property>
+         <obj_property name="ObjectShortName">s_clk90_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_isrds_dout" type="array">
+         <obj_property name="ElementShortName">s_isrds_dout[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_isrds_dout[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_locked" type="logic">
+         <obj_property name="ElementShortName">s_locked</obj_property>
+         <obj_property name="ObjectShortName">s_locked</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk_out0" type="logic">
+         <obj_property name="ElementShortName">s_clk_out0</obj_property>
+         <obj_property name="ObjectShortName">s_clk_out0</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk_out1" type="logic">
+         <obj_property name="ElementShortName">s_clk_out1</obj_property>
+         <obj_property name="ObjectShortName">s_clk_out1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk_out2" type="logic">
+         <obj_property name="ElementShortName">s_clk_out2</obj_property>
+         <obj_property name="ObjectShortName">s_clk_out2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk_out3" type="logic">
+         <obj_property name="ElementShortName">s_clk_out3</obj_property>
+         <obj_property name="ObjectShortName">s_clk_out3</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_clk_out4" type="logic">
+         <obj_property name="ElementShortName">s_clk_out4</obj_property>
+         <obj_property name="ObjectShortName">s_clk_out4</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_ps_clk" type="logic">
+         <obj_property name="ElementShortName">s_ps_clk</obj_property>
+         <obj_property name="ObjectShortName">s_ps_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_ps_inc" type="logic">
+         <obj_property name="ElementShortName">s_ps_inc</obj_property>
+         <obj_property name="ObjectShortName">s_ps_inc</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_psen" type="logic">
+         <obj_property name="ElementShortName">s_psen</obj_property>
+         <obj_property name="ObjectShortName">s_psen</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_psdone" type="logic">
+         <obj_property name="ElementShortName">s_psdone</obj_property>
+         <obj_property name="ObjectShortName">s_psdone</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_bufg_clk_rst" type="logic">
+         <obj_property name="ElementShortName">s_bufg_clk_rst</obj_property>
+         <obj_property name="ObjectShortName">s_bufg_clk_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/s_bufg_clkdiv_rst" type="logic">
+         <obj_property name="ElementShortName">s_bufg_clkdiv_rst</obj_property>
+         <obj_property name="ObjectShortName">s_bufg_clkdiv_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/w_clk_rst" type="array">
+         <obj_property name="ElementShortName">w_clk_rst[6:0]</obj_property>
+         <obj_property name="ObjectShortName">w_clk_rst[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/P_CLKIN_PRD" type="other">
+         <obj_property name="ElementShortName">P_CLKIN_PRD</obj_property>
+         <obj_property name="ObjectShortName">P_CLKIN_PRD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/P_SYNC_DW" type="array">
+         <obj_property name="ElementShortName">P_SYNC_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_SYNC_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/P_RXWIDTH" type="array">
+         <obj_property name="ElementShortName">P_RXWIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_RXWIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/P_DATA_RATE" type="array">
+         <obj_property name="ElementShortName">P_DATA_RATE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_DATA_RATE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/P_CLK_PATTERN" type="array">
+         <obj_property name="ElementShortName">P_CLK_PATTERN[3:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK_PATTERN[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/P_DATAWIDTH" type="array">
+         <obj_property name="ElementShortName">P_DATAWIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_DATAWIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLKOUT_BUFG" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLKOUT_BUFG[6:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLKOUT_BUFG[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLKOUT_FINE" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLKOUT_FINE[6:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLKOUT_FINE[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_DIV_NUM" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_DIV_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_DIV_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_MULT_NUM" type="other">
+         <obj_property name="ElementShortName">LP_MMCM_MULT_NUM</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_MULT_NUM</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK0_DIV" type="other">
+         <obj_property name="ElementShortName">LP_MMCM_CLK0_DIV</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK0_DIV</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK1_DIV" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK1_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK1_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK2_DIV" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK2_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK2_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK3_DIV" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK3_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK3_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK4_DIV" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK4_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK4_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK5_DIV" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK5_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK5_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK6_DIV" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK6_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK6_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK0_PHASE" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK0_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK0_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK1_PHASE" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK1_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK1_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK2_PHASE" type="other">
+         <obj_property name="ElementShortName">LP_MMCM_CLK2_PHASE</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK2_PHASE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK3_PHASE" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK3_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK3_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK4_PHASE" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK4_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK4_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK5_PHASE" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK5_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK5_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/LP_MMCM_CLK6_PHASE" type="array">
+         <obj_property name="ElementShortName">LP_MMCM_CLK6_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MMCM_CLK6_PHASE[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1013" type="group">
+      <obj_property name="label">sample_intf</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /i_ref_clk" type="logic">
+         <obj_property name="ElementShortName">i_ref_clk</obj_property>
+         <obj_property name="ObjectShortName">i_ref_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /i_ref_clk_rst" type="logic">
+         <obj_property name="ElementShortName">i_ref_clk_rst</obj_property>
+         <obj_property name="ObjectShortName">i_ref_clk_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /i_clkdiv_rst" type="logic">
+         <obj_property name="ElementShortName">i_clkdiv_rst</obj_property>
+         <obj_property name="ObjectShortName">i_clkdiv_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /i_clk0" type="logic">
+         <obj_property name="ElementShortName">i_clk0</obj_property>
+         <obj_property name="ObjectShortName">i_clk0</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /i_clk90" type="logic">
+         <obj_property name="ElementShortName">i_clk90</obj_property>
+         <obj_property name="ObjectShortName">i_clk90</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /s_rxd_dly_m" type="logic">
+         <obj_property name="ElementShortName">s_rxd_dly_m</obj_property>
+         <obj_property name="ObjectShortName">s_rxd_dly_m</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /i_rxd_p" type="logic">
+         <obj_property name="ElementShortName">i_rxd_p</obj_property>
+         <obj_property name="ObjectShortName">i_rxd_p</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /i_rxd_n" type="logic">
+         <obj_property name="ElementShortName">i_rxd_n</obj_property>
+         <obj_property name="ObjectShortName">i_rxd_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /o_idly_ctrl_rdy" type="logic">
+         <obj_property name="ElementShortName">o_idly_ctrl_rdy</obj_property>
+         <obj_property name="ObjectShortName">o_idly_ctrl_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /o_isrds_dout" type="array">
+         <obj_property name="ElementShortName">o_isrds_dout[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_isrds_dout[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /s_rxd_dly_s" type="logic">
+         <obj_property name="ElementShortName">s_rxd_dly_s</obj_property>
+         <obj_property name="ObjectShortName">s_rxd_dly_s</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /s_rxd_p" type="logic">
+         <obj_property name="ElementShortName">s_rxd_p</obj_property>
+         <obj_property name="ObjectShortName">s_rxd_p</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /s_rxd_n" type="logic">
+         <obj_property name="ElementShortName">s_rxd_n</obj_property>
+         <obj_property name="ObjectShortName">s_rxd_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /P_INST_ILDCTRL_N" type="array">
+         <obj_property name="ElementShortName">P_INST_ILDCTRL_N[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_INST_ILDCTRL_N[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /P_REF_FREQ" type="other">
+         <obj_property name="ElementShortName">P_REF_FREQ</obj_property>
+         <obj_property name="ObjectShortName">P_REF_FREQ</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /P_IDLY_TAP_M" type="array">
+         <obj_property name="ElementShortName">P_IDLY_TAP_M[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_IDLY_TAP_M[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_interface /P_IDLY_TAP_S" type="array">
+         <obj_property name="ElementShortName">P_IDLY_TAP_S[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_IDLY_TAP_S[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group381" type="group">
+      <obj_property name="label">dru_5bit</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /clkdiv" type="logic">
+         <obj_property name="ElementShortName">clkdiv</obj_property>
+         <obj_property name="ObjectShortName">clkdiv</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /i_unlock" type="logic">
+         <obj_property name="ElementShortName">i_unlock</obj_property>
+         <obj_property name="ObjectShortName">i_unlock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /i_sync_code" type="array">
+         <obj_property name="ElementShortName">i_sync_code[15:0]</obj_property>
+         <obj_property name="ObjectShortName">i_sync_code[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /i_isrds_rx" type="array">
+         <obj_property name="ElementShortName">i_isrds_rx[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_isrds_rx[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /o_align_lock" type="logic">
+         <obj_property name="ElementShortName">o_align_lock</obj_property>
+         <obj_property name="ObjectShortName">o_align_lock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /o_deserialz_out_vld" type="logic">
+         <obj_property name="ElementShortName">o_deserialz_out_vld</obj_property>
+         <obj_property name="ObjectShortName">o_deserialz_out_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /o_deserialz_out" type="array">
+         <obj_property name="ElementShortName">o_deserialz_out[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_deserialz_out[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_adjust_polar_d1" type="array">
+         <obj_property name="ElementShortName">s_adjust_polar_d1[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_adjust_polar_d1[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_e4" type="array">
+         <obj_property name="ElementShortName">s_e4[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_e4[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_adjust7_d1" type="logic">
+         <obj_property name="ElementShortName">s_adjust7_d1</obj_property>
+         <obj_property name="ObjectShortName">s_adjust7_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_crossover" type="array">
+         <obj_property name="ElementShortName">s_crossover[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_crossover[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_crossover_code_tmp" type="array">
+         <obj_property name="ElementShortName">s_crossover_code_tmp[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_crossover_code_tmp[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_crossover_code" type="array">
+         <obj_property name="ElementShortName">s_crossover_code[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_crossover_code[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_fsm_cur" type="array">
+         <obj_property name="ElementShortName">s_fsm_cur[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_cur[1:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FAAFBE</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_isrds_rx_d1" type="array">
+         <obj_property name="ElementShortName">s_isrds_rx_d1[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_isrds_rx_d1[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_adjust_polar" type="array">
+         <obj_property name="ElementShortName">s_adjust_polar[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_adjust_polar[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_smp_sel" type="array">
+         <obj_property name="ElementShortName">s_smp_sel[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_smp_sel[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_data_joint" type="array">
+         <obj_property name="ElementShortName">s_data_joint[4:0]</obj_property>
+         <obj_property name="ObjectShortName">s_data_joint[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_fsm_nxt" type="array">
+         <obj_property name="ElementShortName">s_fsm_nxt[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_nxt[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_clkdiv_adv_d1" type="logic">
+         <obj_property name="ElementShortName">s_clkdiv_adv_d1</obj_property>
+         <obj_property name="ObjectShortName">s_clkdiv_adv_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_clkdiv_adv_d2" type="logic">
+         <obj_property name="ElementShortName">s_clkdiv_adv_d2</obj_property>
+         <obj_property name="ObjectShortName">s_clkdiv_adv_d2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_clk_div_advance" type="logic">
+         <obj_property name="ElementShortName">s_clk_div_advance</obj_property>
+         <obj_property name="ObjectShortName">s_clk_div_advance</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_crossover_code_tmp_d1" type="array">
+         <obj_property name="ElementShortName">s_crossover_code_tmp_d1[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_crossover_code_tmp_d1[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_data_joint_d1" type="array">
+         <obj_property name="ElementShortName">s_data_joint_d1[4:0]</obj_property>
+         <obj_property name="ObjectShortName">s_data_joint_d1[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_rx_shift" type="array">
+         <obj_property name="ElementShortName">s_rx_shift[8:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rx_shift[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_3bit_d1" type="logic">
+         <obj_property name="ElementShortName">s_3bit_d1</obj_property>
+         <obj_property name="ObjectShortName">s_3bit_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_5bit_d1" type="logic">
+         <obj_property name="ElementShortName">s_5bit_d1</obj_property>
+         <obj_property name="ObjectShortName">s_5bit_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_divfsm_cur" type="array">
+         <obj_property name="ElementShortName">s_divfsm_cur[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_divfsm_cur[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_divfsm_cur_d1" type="array">
+         <obj_property name="ElementShortName">s_divfsm_cur_d1[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_divfsm_cur_d1[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_divfsm_nxt" type="array">
+         <obj_property name="ElementShortName">s_divfsm_nxt[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_divfsm_nxt[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_rx_dat_vld" type="logic">
+         <obj_property name="ElementShortName">s_rx_dat_vld</obj_property>
+         <obj_property name="ObjectShortName">s_rx_dat_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_rx_dat" type="array">
+         <obj_property name="ElementShortName">s_rx_dat[4:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rx_dat[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_3bit" type="logic">
+         <obj_property name="ElementShortName">s_3bit</obj_property>
+         <obj_property name="ObjectShortName">s_3bit</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_4bit" type="logic">
+         <obj_property name="ElementShortName">s_4bit</obj_property>
+         <obj_property name="ObjectShortName">s_4bit</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /s_5bit" type="logic">
+         <obj_property name="ElementShortName">s_5bit</obj_property>
+         <obj_property name="ObjectShortName">s_5bit</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /P_SYNC_DW" type="array">
+         <obj_property name="ElementShortName">P_SYNC_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_SYNC_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /P_DATAWIDTH" type="array">
+         <obj_property name="ElementShortName">P_DATAWIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_DATAWIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /S0" type="array">
+         <obj_property name="ElementShortName">S0[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S0[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /S1" type="array">
+         <obj_property name="ElementShortName">S1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /S2" type="array">
+         <obj_property name="ElementShortName">S2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /S3" type="array">
+         <obj_property name="ElementShortName">S3[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S3[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /LP_FSM_NUM" type="array">
+         <obj_property name="ElementShortName">LP_FSM_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /LP_FSM_DW" type="array">
+         <obj_property name="ElementShortName">LP_FSM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /RESI4" type="array">
+         <obj_property name="ElementShortName">RESI4[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RESI4[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /RESI3" type="array">
+         <obj_property name="ElementShortName">RESI3[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RESI3[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /RESI2" type="array">
+         <obj_property name="ElementShortName">RESI2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RESI2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /RESI1" type="array">
+         <obj_property name="ElementShortName">RESI1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RESI1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /RESI0" type="array">
+         <obj_property name="ElementShortName">RESI0[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RESI0[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group187" type="group">
+      <obj_property name="label">align_0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/clkdiv" type="logic">
+         <obj_property name="ElementShortName">clkdiv</obj_property>
+         <obj_property name="ObjectShortName">clkdiv</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/i_unlock" type="logic">
+         <obj_property name="ElementShortName">i_unlock</obj_property>
+         <obj_property name="ObjectShortName">i_unlock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/i_sync_code" type="array">
+         <obj_property name="ElementShortName">i_sync_code[15:0]</obj_property>
+         <obj_property name="ObjectShortName">i_sync_code[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/i_rx_dat_vld" type="logic">
+         <obj_property name="ElementShortName">i_rx_dat_vld</obj_property>
+         <obj_property name="ObjectShortName">i_rx_dat_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/i_rx_dat" type="array">
+         <obj_property name="ElementShortName">i_rx_dat[4:0]</obj_property>
+         <obj_property name="ObjectShortName">i_rx_dat[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/o_align_lock" type="logic">
+         <obj_property name="ElementShortName">o_align_lock</obj_property>
+         <obj_property name="ObjectShortName">o_align_lock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/o_deserialz_out_vld" type="logic">
+         <obj_property name="ElementShortName">o_deserialz_out_vld</obj_property>
+         <obj_property name="ObjectShortName">o_deserialz_out_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/o_deserialz_out" type="array">
+         <obj_property name="ElementShortName">o_deserialz_out[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_deserialz_out[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_unlock_d1" type="logic">
+         <obj_property name="ElementShortName">s_unlock_d1</obj_property>
+         <obj_property name="ObjectShortName">s_unlock_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_sync_rx_reg" type="array">
+         <obj_property name="ElementShortName">s_sync_rx_reg[19:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sync_rx_reg[19:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_match_pos1" type="logic">
+         <obj_property name="ElementShortName">s_match_pos1</obj_property>
+         <obj_property name="ObjectShortName">s_match_pos1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_match_pos2" type="logic">
+         <obj_property name="ElementShortName">s_match_pos2</obj_property>
+         <obj_property name="ObjectShortName">s_match_pos2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_match_pos3" type="logic">
+         <obj_property name="ElementShortName">s_match_pos3</obj_property>
+         <obj_property name="ObjectShortName">s_match_pos3</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_match_pos4" type="logic">
+         <obj_property name="ElementShortName">s_match_pos4</obj_property>
+         <obj_property name="ObjectShortName">s_match_pos4</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_match_pos5" type="logic">
+         <obj_property name="ElementShortName">s_match_pos5</obj_property>
+         <obj_property name="ObjectShortName">s_match_pos5</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_rx_vld_dly" type="logic">
+         <obj_property name="ElementShortName">s_rx_vld_dly</obj_property>
+         <obj_property name="ObjectShortName">s_rx_vld_dly</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_rx_vld_dly_d1" type="logic">
+         <obj_property name="ElementShortName">s_rx_vld_dly_d1</obj_property>
+         <obj_property name="ObjectShortName">s_rx_vld_dly_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_rx_dat_reg" type="array">
+         <obj_property name="ElementShortName">s_rx_dat_reg[24:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rx_dat_reg[24:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_rx_shift_reg" type="array">
+         <obj_property name="ElementShortName">s_rx_shift_reg[14:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rx_shift_reg[14:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_align_lock_d1" type="logic">
+         <obj_property name="ElementShortName">s_align_lock_d1</obj_property>
+         <obj_property name="ObjectShortName">s_align_lock_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_lock_pass_n" type="logic">
+         <obj_property name="ElementShortName">s_lock_pass_n</obj_property>
+         <obj_property name="ObjectShortName">s_lock_pass_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_rx_cnt" type="array">
+         <obj_property name="ElementShortName">s_rx_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rx_cnt[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_start_point" type="array">
+         <obj_property name="ElementShortName">s_start_point[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_start_point[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_sync_code1" type="array">
+         <obj_property name="ElementShortName">s_sync_code1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sync_code1[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_sync_code2" type="array">
+         <obj_property name="ElementShortName">s_sync_code2[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sync_code2[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_sync_code3" type="array">
+         <obj_property name="ElementShortName">s_sync_code3[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sync_code3[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_sync_code4" type="array">
+         <obj_property name="ElementShortName">s_sync_code4[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sync_code4[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_sync_code5" type="array">
+         <obj_property name="ElementShortName">s_sync_code5[15:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sync_code5[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_rx_vld_dly_pos" type="logic">
+         <obj_property name="ElementShortName">s_rx_vld_dly_pos</obj_property>
+         <obj_property name="ObjectShortName">s_rx_vld_dly_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_rx_dat_dly" type="array">
+         <obj_property name="ElementShortName">s_rx_dat_dly[4:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rx_dat_dly[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_align_lock_pos" type="logic">
+         <obj_property name="ElementShortName">s_align_lock_pos</obj_property>
+         <obj_property name="ObjectShortName">s_align_lock_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_cnt_init" type="logic">
+         <obj_property name="ElementShortName">s_cnt_init</obj_property>
+         <obj_property name="ObjectShortName">s_cnt_init</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/s_match_posn" type="logic">
+         <obj_property name="ElementShortName">s_match_posn</obj_property>
+         <obj_property name="ObjectShortName">s_match_posn</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/P_SYNC_DW" type="array">
+         <obj_property name="ElementShortName">P_SYNC_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_SYNC_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/P_DATAWIDTH" type="array">
+         <obj_property name="ElementShortName">P_DATAWIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_DATAWIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_SYNC_EXPAND_NUM" type="other">
+         <obj_property name="ElementShortName">LP_SYNC_EXPAND_NUM</obj_property>
+         <obj_property name="ObjectShortName">LP_SYNC_EXPAND_NUM</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_SYNC_SLICE_NUM_RE" type="other">
+         <obj_property name="ElementShortName">LP_SYNC_SLICE_NUM_RE</obj_property>
+         <obj_property name="ObjectShortName">LP_SYNC_SLICE_NUM_RE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_SYNC_SLICE_NUM" type="array">
+         <obj_property name="ElementShortName">LP_SYNC_SLICE_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SYNC_SLICE_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_SYNC_REG_DW" type="array">
+         <obj_property name="ElementShortName">LP_SYNC_REG_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SYNC_REG_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_RX_EXPAND_NUM" type="other">
+         <obj_property name="ElementShortName">LP_RX_EXPAND_NUM</obj_property>
+         <obj_property name="ObjectShortName">LP_RX_EXPAND_NUM</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_RX_SLICE_NUM_RE" type="other">
+         <obj_property name="ElementShortName">LP_RX_SLICE_NUM_RE</obj_property>
+         <obj_property name="ObjectShortName">LP_RX_SLICE_NUM_RE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_RX_SLICE_NUM" type="array">
+         <obj_property name="ElementShortName">LP_RX_SLICE_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RX_SLICE_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_RX_REG_DW" type="array">
+         <obj_property name="ElementShortName">LP_RX_REG_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RX_REG_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_RX_REG_NUM_DW" type="array">
+         <obj_property name="ElementShortName">LP_RX_REG_NUM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RX_REG_NUM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_RX_DLY_NUM" type="array">
+         <obj_property name="ElementShortName">LP_RX_DLY_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RX_DLY_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS1_NUM" type="array">
+         <obj_property name="ElementShortName">LP_POS1_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS1_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS2_NUM" type="array">
+         <obj_property name="ElementShortName">LP_POS2_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS2_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS3_NUM" type="array">
+         <obj_property name="ElementShortName">LP_POS3_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS3_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS4_NUM" type="array">
+         <obj_property name="ElementShortName">LP_POS4_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS4_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS5_NUM" type="array">
+         <obj_property name="ElementShortName">LP_POS5_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS5_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_AVAI_NUM" type="array">
+         <obj_property name="ElementShortName">LP_AVAI_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_AVAI_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_DATAWID_RE" type="other">
+         <obj_property name="ElementShortName">LP_DATAWID_RE</obj_property>
+         <obj_property name="ObjectShortName">LP_DATAWID_RE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_DATAWID_SLICE_RE" type="other">
+         <obj_property name="ElementShortName">LP_DATAWID_SLICE_RE</obj_property>
+         <obj_property name="ObjectShortName">LP_DATAWID_SLICE_RE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_DATAWID_SLICE_NUM" type="array">
+         <obj_property name="ElementShortName">LP_DATAWID_SLICE_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DATAWID_SLICE_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_DATAWID_MOD5" type="array">
+         <obj_property name="ElementShortName">LP_DATAWID_MOD5[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DATAWID_MOD5[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS0_NXT" type="array">
+         <obj_property name="ElementShortName">LP_POS0_NXT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS0_NXT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS1_NXT" type="array">
+         <obj_property name="ElementShortName">LP_POS1_NXT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS1_NXT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS2_NXT" type="array">
+         <obj_property name="ElementShortName">LP_POS2_NXT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS2_NXT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS3_NXT" type="array">
+         <obj_property name="ElementShortName">LP_POS3_NXT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS3_NXT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_async_oversamp4x_top/\rxd_proc[0].u_oversamp4x_dru /u_oversamp4x_dru_align/LP_POS4_NXT" type="array">
+         <obj_property name="ElementShortName">LP_POS4_NXT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_POS4_NXT[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group441" type="group">
+      <obj_property name="label">bfm</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /data_start" type="logic">
+         <obj_property name="ElementShortName">data_start</obj_property>
+         <obj_property name="ObjectShortName">data_start</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /data_stop" type="logic">
+         <obj_property name="ElementShortName">data_stop</obj_property>
+         <obj_property name="ObjectShortName">data_stop</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /pix_num" type="array">
+         <obj_property name="ElementShortName">pix_num[15:0]</obj_property>
+         <obj_property name="ObjectShortName">pix_num[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /line_num" type="array">
+         <obj_property name="ElementShortName">line_num[15:0]</obj_property>
+         <obj_property name="ObjectShortName">line_num[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /frame_num" type="array">
+         <obj_property name="ElementShortName">frame_num[15:0]</obj_property>
+         <obj_property name="ObjectShortName">frame_num[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /vld_sav" type="array">
+         <obj_property name="ElementShortName">vld_sav[15:0]</obj_property>
+         <obj_property name="ObjectShortName">vld_sav[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /vld_eav" type="array">
+         <obj_property name="ElementShortName">vld_eav[15:0]</obj_property>
+         <obj_property name="ObjectShortName">vld_eav[15:0]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /invld_sav" type="array">
+         <obj_property name="ElementShortName">invld_sav[15:0]</obj_property>
+         <obj_property name="ObjectShortName">invld_sav[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /invld_eav" type="array">
+         <obj_property name="ElementShortName">invld_eav[15:0]</obj_property>
+         <obj_property name="ObjectShortName">invld_eav[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /init_dat" type="array">
+         <obj_property name="ElementShortName">init_dat[7:0]</obj_property>
+         <obj_property name="ObjectShortName">init_dat[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /lvds_data_p" type="array">
+         <obj_property name="ElementShortName">lvds_data_p[0:0]</obj_property>
+         <obj_property name="ObjectShortName">lvds_data_p[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /lvds_data_n" type="array">
+         <obj_property name="ElementShortName">lvds_data_n[0:0]</obj_property>
+         <obj_property name="ObjectShortName">lvds_data_n[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /lvds_continue" type="logic">
+         <obj_property name="ElementShortName">lvds_continue</obj_property>
+         <obj_property name="ObjectShortName">lvds_continue</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /w_usr_vld_sav" type="array">
+         <obj_property name="ElementShortName">w_usr_vld_sav[0:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_vld_sav[0:0][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /w_usr_vld_eav" type="array">
+         <obj_property name="ElementShortName">w_usr_vld_eav[0:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_vld_eav[0:0][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /w_usr_invld_sav" type="array">
+         <obj_property name="ElementShortName">w_usr_invld_sav[0:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_invld_sav[0:0][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /w_usr_invld_eav" type="array">
+         <obj_property name="ElementShortName">w_usr_invld_eav[0:0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_usr_invld_eav[0:0][15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /P_LVDS_LANE" type="array">
+         <obj_property name="ElementShortName">P_LVDS_LANE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_LVDS_LANE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /P_MEM_FILE" type="array">
+         <obj_property name="ElementShortName">P_MEM_FILE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_MEM_FILE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /P_SYNC_CODE_DW" type="array">
+         <obj_property name="ElementShortName">P_SYNC_CODE_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_SYNC_CODE_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /P_LVDS_DW" type="array">
+         <obj_property name="ElementShortName">P_LVDS_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_LVDS_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/\genblk1[0].u_lvds_bfm /LP_REG_DW" type="array">
+         <obj_property name="ElementShortName">LP_REG_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_REG_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/data_clk" type="logic">
+      <obj_property name="ElementShortName">data_clk</obj_property>
+      <obj_property name="ObjectShortName">data_clk</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider516">
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/a_clk" type="logic">
+      <obj_property name="ElementShortName">a_clk</obj_property>
+      <obj_property name="ObjectShortName">a_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/a_pass" type="logic">
+      <obj_property name="ElementShortName">a_pass</obj_property>
+      <obj_property name="ObjectShortName">a_pass</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/a_vld" type="logic">
+      <obj_property name="ElementShortName">a_vld</obj_property>
+      <obj_property name="ObjectShortName">a_vld</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/data_a" type="array">
+      <obj_property name="ElementShortName">data_a[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_a[7:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/data_acnt" type="array">
+      <obj_property name="ElementShortName">data_acnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_acnt[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/b_clk" type="logic">
+      <obj_property name="ElementShortName">b_clk</obj_property>
+      <obj_property name="ObjectShortName">b_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/b_vld" type="logic">
+      <obj_property name="ElementShortName">b_vld</obj_property>
+      <obj_property name="ObjectShortName">b_vld</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/data_b" type="array">
+      <obj_property name="ElementShortName">data_b[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_b[7:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/data_bcnt" type="array">
+      <obj_property name="ElementShortName">data_bcnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_bcnt[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/async_samp4x_5b/error" type="logic">
+      <obj_property name="ElementShortName">error</obj_property>
+      <obj_property name="ObjectShortName">error</obj_property>
+   </wvobject>
+   <wvobject fp_name="group270" type="group">
+      <obj_property name="label">mmcm_top</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_dr_rdy" type="logic">
+         <obj_property name="ElementShortName">o_dr_rdy</obj_property>
+         <obj_property name="ObjectShortName">o_dr_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_dr_sof" type="logic">
+         <obj_property name="ElementShortName">i_dr_sof</obj_property>
+         <obj_property name="ObjectShortName">i_dr_sof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_cfg_mult" type="array">
+         <obj_property name="ElementShortName">i_cfg_mult[8:0]</obj_property>
+         <obj_property name="ObjectShortName">i_cfg_mult[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_cfg_clkin_div" type="array">
+         <obj_property name="ElementShortName">i_cfg_clkin_div[8:0]</obj_property>
+         <obj_property name="ObjectShortName">i_cfg_clkin_div[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_cfg_clk0_div" type="array">
+         <obj_property name="ElementShortName">i_cfg_clk0_div[8:0]</obj_property>
+         <obj_property name="ObjectShortName">i_cfg_clk0_div[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_cfg_clk1_div" type="array">
+         <obj_property name="ElementShortName">i_cfg_clk1_div[8:0]</obj_property>
+         <obj_property name="ObjectShortName">i_cfg_clk1_div[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_cfg_clk2_div" type="array">
+         <obj_property name="ElementShortName">i_cfg_clk2_div[8:0]</obj_property>
+         <obj_property name="ObjectShortName">i_cfg_clk2_div[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_cfg_clk3_div" type="array">
+         <obj_property name="ElementShortName">i_cfg_clk3_div[8:0]</obj_property>
+         <obj_property name="ObjectShortName">i_cfg_clk3_div[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_cfg_clk4_div" type="array">
+         <obj_property name="ElementShortName">i_cfg_clk4_div[8:0]</obj_property>
+         <obj_property name="ObjectShortName">i_cfg_clk4_div[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_cfg_clk5_div" type="array">
+         <obj_property name="ElementShortName">i_cfg_clk5_div[8:0]</obj_property>
+         <obj_property name="ObjectShortName">i_cfg_clk5_div[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_cfg_clk6_div" type="array">
+         <obj_property name="ElementShortName">i_cfg_clk6_div[8:0]</obj_property>
+         <obj_property name="ObjectShortName">i_cfg_clk6_div[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_lock" type="logic">
+         <obj_property name="ElementShortName">o_lock</obj_property>
+         <obj_property name="ObjectShortName">o_lock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_clk_out0" type="logic">
+         <obj_property name="ElementShortName">o_clk_out0</obj_property>
+         <obj_property name="ObjectShortName">o_clk_out0</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_clk_out1" type="logic">
+         <obj_property name="ElementShortName">o_clk_out1</obj_property>
+         <obj_property name="ObjectShortName">o_clk_out1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_clk_out2" type="logic">
+         <obj_property name="ElementShortName">o_clk_out2</obj_property>
+         <obj_property name="ObjectShortName">o_clk_out2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_clk_out3" type="logic">
+         <obj_property name="ElementShortName">o_clk_out3</obj_property>
+         <obj_property name="ObjectShortName">o_clk_out3</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_clk_out4" type="logic">
+         <obj_property name="ElementShortName">o_clk_out4</obj_property>
+         <obj_property name="ObjectShortName">o_clk_out4</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_clk_out5" type="logic">
+         <obj_property name="ElementShortName">o_clk_out5</obj_property>
+         <obj_property name="ObjectShortName">o_clk_out5</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_clk_out6" type="logic">
+         <obj_property name="ElementShortName">o_clk_out6</obj_property>
+         <obj_property name="ObjectShortName">o_clk_out6</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_clk_rst" type="array">
+         <obj_property name="ElementShortName">o_clk_rst[6:0]</obj_property>
+         <obj_property name="ObjectShortName">o_clk_rst[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_ps_clk" type="logic">
+         <obj_property name="ElementShortName">i_ps_clk</obj_property>
+         <obj_property name="ObjectShortName">i_ps_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_psincdec" type="logic">
+         <obj_property name="ElementShortName">i_psincdec</obj_property>
+         <obj_property name="ObjectShortName">i_psincdec</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/i_psen" type="logic">
+         <obj_property name="ElementShortName">i_psen</obj_property>
+         <obj_property name="ObjectShortName">i_psen</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_psdone" type="logic">
+         <obj_property name="ElementShortName">o_psdone</obj_property>
+         <obj_property name="ObjectShortName">o_psdone</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_monitor_rst" type="logic">
+         <obj_property name="ElementShortName">o_monitor_rst</obj_property>
+         <obj_property name="ObjectShortName">o_monitor_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/o_dfx_mult_err" type="logic">
+         <obj_property name="ElementShortName">o_dfx_mult_err</obj_property>
+         <obj_property name="ObjectShortName">o_dfx_mult_err</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_mmcm_clkfb" type="logic">
+         <obj_property name="ElementShortName">w_mmcm_clkfb</obj_property>
+         <obj_property name="ObjectShortName">w_mmcm_clkfb</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/s_mmcm_clk" type="array">
+         <obj_property name="ElementShortName">s_mmcm_clk[6:0]</obj_property>
+         <obj_property name="ObjectShortName">s_mmcm_clk[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/s_glb_clk" type="array">
+         <obj_property name="ElementShortName">s_glb_clk[6:0]</obj_property>
+         <obj_property name="ObjectShortName">s_glb_clk[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/s_oddr_clk" type="array">
+         <obj_property name="ElementShortName">s_oddr_clk[6:0]</obj_property>
+         <obj_property name="ObjectShortName">s_oddr_clk[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_glb_clkin" type="logic">
+         <obj_property name="ElementShortName">w_glb_clkin</obj_property>
+         <obj_property name="ObjectShortName">w_glb_clkin</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_glb_clkfb" type="logic">
+         <obj_property name="ElementShortName">w_glb_clkfb</obj_property>
+         <obj_property name="ObjectShortName">w_glb_clkfb</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_mmcm_locked" type="logic">
+         <obj_property name="ElementShortName">w_mmcm_locked</obj_property>
+         <obj_property name="ObjectShortName">w_mmcm_locked</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_mmcm_drdy" type="logic">
+         <obj_property name="ElementShortName">w_mmcm_drdy</obj_property>
+         <obj_property name="ObjectShortName">w_mmcm_drdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/rst_mmcm" type="logic">
+         <obj_property name="ElementShortName">rst_mmcm</obj_property>
+         <obj_property name="ObjectShortName">rst_mmcm</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_mmcm_dout" type="array">
+         <obj_property name="ElementShortName">w_mmcm_dout[15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_mmcm_dout[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_mmcm_di" type="array">
+         <obj_property name="ElementShortName">w_mmcm_di[15:0]</obj_property>
+         <obj_property name="ObjectShortName">w_mmcm_di[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_mmcm_daddr" type="array">
+         <obj_property name="ElementShortName">w_mmcm_daddr[6:0]</obj_property>
+         <obj_property name="ObjectShortName">w_mmcm_daddr[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_mmcm_den" type="logic">
+         <obj_property name="ElementShortName">w_mmcm_den</obj_property>
+         <obj_property name="ObjectShortName">w_mmcm_den</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/w_mmcm_dwe" type="logic">
+         <obj_property name="ElementShortName">w_mmcm_dwe</obj_property>
+         <obj_property name="ObjectShortName">w_mmcm_dwe</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_BUF_IN" type="array">
+         <obj_property name="ElementShortName">P_BUF_IN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_BUF_IN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_DRP_EN" type="array">
+         <obj_property name="ElementShortName">P_DRP_EN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_DRP_EN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_USE_BUFG" type="array">
+         <obj_property name="ElementShortName">P_USE_BUFG[6:0]</obj_property>
+         <obj_property name="ObjectShortName">P_USE_BUFG[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_USE_ODDR" type="array">
+         <obj_property name="ElementShortName">P_USE_ODDR[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_USE_ODDR[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_FALLB_BUFG" type="array">
+         <obj_property name="ElementShortName">P_FALLB_BUFG[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_FALLB_BUFG[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_DIV_NUM" type="array">
+         <obj_property name="ElementShortName">P_DIV_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_DIV_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_MULT_NUM" type="other">
+         <obj_property name="ElementShortName">P_MULT_NUM</obj_property>
+         <obj_property name="ObjectShortName">P_MULT_NUM</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLKIN_PERIOD" type="other">
+         <obj_property name="ElementShortName">P_CLKIN_PERIOD</obj_property>
+         <obj_property name="ObjectShortName">P_CLKIN_PERIOD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK0_DIV_F" type="other">
+         <obj_property name="ElementShortName">P_CLK0_DIV_F</obj_property>
+         <obj_property name="ObjectShortName">P_CLK0_DIV_F</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK1_DIV" type="array">
+         <obj_property name="ElementShortName">P_CLK1_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK1_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK2_DIV" type="array">
+         <obj_property name="ElementShortName">P_CLK2_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK2_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK3_DIV" type="array">
+         <obj_property name="ElementShortName">P_CLK3_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK3_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK4_DIV" type="array">
+         <obj_property name="ElementShortName">P_CLK4_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK4_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK5_DIV" type="array">
+         <obj_property name="ElementShortName">P_CLK5_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK5_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK6_DIV" type="array">
+         <obj_property name="ElementShortName">P_CLK6_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK6_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_FINE_PS" type="array">
+         <obj_property name="ElementShortName">P_FINE_PS[6:0]</obj_property>
+         <obj_property name="ObjectShortName">P_FINE_PS[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK0_PHASE" type="array">
+         <obj_property name="ElementShortName">P_CLK0_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK0_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK1_PHASE" type="array">
+         <obj_property name="ElementShortName">P_CLK1_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK1_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK2_PHASE" type="other">
+         <obj_property name="ElementShortName">P_CLK2_PHASE</obj_property>
+         <obj_property name="ObjectShortName">P_CLK2_PHASE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK3_PHASE" type="array">
+         <obj_property name="ElementShortName">P_CLK3_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK3_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK4_PHASE" type="array">
+         <obj_property name="ElementShortName">P_CLK4_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK4_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK5_PHASE" type="array">
+         <obj_property name="ElementShortName">P_CLK5_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK5_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CLK6_PHASE" type="array">
+         <obj_property name="ElementShortName">P_CLK6_PHASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CLK6_PHASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/P_CFG_DW" type="array">
+         <obj_property name="ElementShortName">P_CFG_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_CFG_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_DRP_ADDR_DW" type="array">
+         <obj_property name="ElementShortName">LP_DRP_ADDR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DRP_ADDR_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_DRP_DAT_DW" type="array">
+         <obj_property name="ElementShortName">LP_DRP_DAT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DRP_DAT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_BANDWIDTH" type="array">
+         <obj_property name="ElementShortName">LP_BANDWIDTH[71:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_BANDWIDTH[71:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_CLK0_USE_FINE" type="array">
+         <obj_property name="ElementShortName">LP_CLK0_USE_FINE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CLK0_USE_FINE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_CLK1_USE_FINE" type="array">
+         <obj_property name="ElementShortName">LP_CLK1_USE_FINE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CLK1_USE_FINE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_CLK2_USE_FINE" type="array">
+         <obj_property name="ElementShortName">LP_CLK2_USE_FINE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CLK2_USE_FINE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_CLK3_USE_FINE" type="array">
+         <obj_property name="ElementShortName">LP_CLK3_USE_FINE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CLK3_USE_FINE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_CLK4_USE_FINE" type="array">
+         <obj_property name="ElementShortName">LP_CLK4_USE_FINE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CLK4_USE_FINE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_CLK5_USE_FINE" type="array">
+         <obj_property name="ElementShortName">LP_CLK5_USE_FINE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CLK5_USE_FINE[39:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/LP_CLK6_USE_FINE" type="array">
+         <obj_property name="ElementShortName">LP_CLK6_USE_FINE[39:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CLK6_USE_FINE[39:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1695" type="group">
+      <obj_property name="label">reset</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/\bufg_inst[0].genblk1.u_reset_gen /i_dest_clk" type="logic">
+         <obj_property name="ElementShortName">i_dest_clk</obj_property>
+         <obj_property name="ObjectShortName">i_dest_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/\bufg_inst[0].genblk1.u_reset_gen /i_src_rst" type="logic">
+         <obj_property name="ElementShortName">i_src_rst</obj_property>
+         <obj_property name="ObjectShortName">i_src_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/\bufg_inst[0].genblk1.u_reset_gen /o_dest_rst" type="logic">
+         <obj_property name="ElementShortName">o_dest_rst</obj_property>
+         <obj_property name="ObjectShortName">o_dest_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/\bufg_inst[0].genblk1.u_reset_gen /sync_reg" type="array">
+         <obj_property name="ElementShortName">sync_reg[1:0]</obj_property>
+         <obj_property name="ObjectShortName">sync_reg[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/\bufg_inst[0].genblk1.u_reset_gen /P_SRC_ACTIVE" type="array">
+         <obj_property name="ElementShortName">P_SRC_ACTIVE[23:0]</obj_property>
+         <obj_property name="ObjectShortName">P_SRC_ACTIVE[23:0]</obj_property>
+         <obj_property name="Radix">ASCIIRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/async_samp4x_5b/u_dut_top/u_mmcme2_drp_top/\bufg_inst[0].genblk1.u_reset_gen /P_DST_ACTIVE" type="array">
+         <obj_property name="ElementShortName">P_DST_ACTIVE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">P_DST_ACTIVE[31:0]</obj_property>
+         <obj_property name="Radix">ASCIIRADIX</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
