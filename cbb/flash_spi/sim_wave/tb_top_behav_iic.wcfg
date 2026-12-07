@@ -1,0 +1,712 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_iic_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top_iic" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="39808670422fs"></ZoomEndTime>
+      <Cursor1Time time="87366310000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="277"></NameColumnWidth>
+      <ValueColumnWidth column_width="99"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="5" />
+   <wvobject fp_name="group24" type="group">
+      <obj_property name="label">tb_top</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_iic/sys_rst_n" type="logic">
+         <obj_property name="ElementShortName">sys_rst_n</obj_property>
+         <obj_property name="ObjectShortName">sys_rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/sys_rst" type="logic">
+         <obj_property name="ElementShortName">sys_rst</obj_property>
+         <obj_property name="ObjectShortName">sys_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/sys_clk" type="logic">
+         <obj_property name="ElementShortName">sys_clk</obj_property>
+         <obj_property name="ObjectShortName">sys_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_sof" type="logic">
+         <obj_property name="ElementShortName">w_sof</obj_property>
+         <obj_property name="ObjectShortName">w_sof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_eof" type="logic">
+         <obj_property name="ElementShortName">w_eof</obj_property>
+         <obj_property name="ObjectShortName">w_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_wr_vld" type="logic">
+         <obj_property name="ElementShortName">w_wr_vld</obj_property>
+         <obj_property name="ObjectShortName">w_wr_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_wr_data" type="array">
+         <obj_property name="ElementShortName">w_wr_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_wr_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_wr_rdy" type="logic">
+         <obj_property name="ElementShortName">w_wr_rdy</obj_property>
+         <obj_property name="ObjectShortName">w_wr_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_rd_vld" type="logic">
+         <obj_property name="ElementShortName">w_rd_vld</obj_property>
+         <obj_property name="ObjectShortName">w_rd_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_rd_data" type="array">
+         <obj_property name="ElementShortName">w_rd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_rd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_rd_mode" type="logic">
+         <obj_property name="ElementShortName">w_rd_mode</obj_property>
+         <obj_property name="ObjectShortName">w_rd_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_command" type="logic">
+         <obj_property name="ElementShortName">w_command</obj_property>
+         <obj_property name="ObjectShortName">w_command</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_op_num" type="array">
+         <obj_property name="ElementShortName">w_op_num[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_op_num[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_iic_busy" type="logic">
+         <obj_property name="ElementShortName">w_iic_busy</obj_property>
+         <obj_property name="ObjectShortName">w_iic_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_device_id" type="array">
+         <obj_property name="ElementShortName">w_device_id[6:0]</obj_property>
+         <obj_property name="ObjectShortName">w_device_id[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_addr" type="array">
+         <obj_property name="ElementShortName">w_addr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_addr[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_scl" type="logic">
+         <obj_property name="ElementShortName">w_scl</obj_property>
+         <obj_property name="ObjectShortName">w_scl</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_sda" type="logic">
+         <obj_property name="ElementShortName">w_sda</obj_property>
+         <obj_property name="ObjectShortName">w_sda</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_id_vld" type="logic">
+         <obj_property name="ElementShortName">w_id_vld</obj_property>
+         <obj_property name="ObjectShortName">w_id_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_recv_id" type="array">
+         <obj_property name="ElementShortName">w_recv_id[6:0]</obj_property>
+         <obj_property name="ObjectShortName">w_recv_id[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_addr_vld" type="logic">
+         <obj_property name="ElementShortName">w_addr_vld</obj_property>
+         <obj_property name="ObjectShortName">w_addr_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_bfm_addr" type="array">
+         <obj_property name="ElementShortName">w_bfm_addr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_bfm_addr[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_wr_flg" type="logic">
+         <obj_property name="ElementShortName">w_mst_wr_flg</obj_property>
+         <obj_property name="ObjectShortName">w_mst_wr_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_rd_flg" type="logic">
+         <obj_property name="ElementShortName">w_mst_rd_flg</obj_property>
+         <obj_property name="ObjectShortName">w_mst_rd_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_wr_dat_vld" type="logic">
+         <obj_property name="ElementShortName">w_mst_wr_dat_vld</obj_property>
+         <obj_property name="ObjectShortName">w_mst_wr_dat_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_wr_dat" type="array">
+         <obj_property name="ElementShortName">w_mst_wr_dat[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_mst_wr_dat[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_wr_num" type="array">
+         <obj_property name="ElementShortName">w_wr_num[31:0]</obj_property>
+         <obj_property name="ObjectShortName">w_wr_num[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_rd_dat_vld" type="logic">
+         <obj_property name="ElementShortName">w_mst_rd_dat_vld</obj_property>
+         <obj_property name="ObjectShortName">w_mst_rd_dat_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_rd_dat" type="array">
+         <obj_property name="ElementShortName">w_mst_rd_dat[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_mst_rd_dat[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_rd_num" type="array">
+         <obj_property name="ElementShortName">w_rd_num[31:0]</obj_property>
+         <obj_property name="ObjectShortName">w_rd_num[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_wr_error" type="logic">
+         <obj_property name="ElementShortName">w_mst_wr_error</obj_property>
+         <obj_property name="ObjectShortName">w_mst_wr_error</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/RST_ACTIVE" type="array">
+         <obj_property name="ElementShortName">RST_ACTIVE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RST_ACTIVE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/RESET_PERIOD" type="array">
+         <obj_property name="ElementShortName">RESET_PERIOD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RESET_PERIOD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/CLKIN_PERIOD" type="array">
+         <obj_property name="ElementShortName">CLKIN_PERIOD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CLKIN_PERIOD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/FRQ_DIV" type="array">
+         <obj_property name="ElementShortName">FRQ_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FRQ_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/ID_DW" type="array">
+         <obj_property name="ElementShortName">ID_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ID_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/ADDR_DW" type="array">
+         <obj_property name="ElementShortName">ADDR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/WR_DATA_DW" type="array">
+         <obj_property name="ElementShortName">WR_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/RD_DATA_DW" type="array">
+         <obj_property name="ElementShortName">RD_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/USR_NUM_DW" type="array">
+         <obj_property name="ElementShortName">USR_NUM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">USR_NUM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="divider" fp_name="divider339">
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/s_dev_addr" type="array">
+         <obj_property name="ElementShortName">s_dev_addr[6:0]</obj_property>
+         <obj_property name="ObjectShortName">s_dev_addr[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/s_iic_wr_en" type="logic">
+         <obj_property name="ElementShortName">s_iic_wr_en</obj_property>
+         <obj_property name="ObjectShortName">s_iic_wr_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/s_iic_wr_data" type="array">
+         <obj_property name="ElementShortName">s_iic_wr_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_iic_wr_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/s_iic_rd_en" type="logic">
+         <obj_property name="ElementShortName">s_iic_rd_en</obj_property>
+         <obj_property name="ObjectShortName">s_iic_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/s_iic_rd_data" type="array">
+         <obj_property name="ElementShortName">s_iic_rd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_iic_rd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/o_iic_write_done" type="logic">
+         <obj_property name="ElementShortName">o_iic_write_done</obj_property>
+         <obj_property name="ObjectShortName">o_iic_write_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/o_iic_read_done" type="logic">
+         <obj_property name="ElementShortName">o_iic_read_done</obj_property>
+         <obj_property name="ObjectShortName">o_iic_read_done</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group25" type="group">
+      <obj_property name="label">dut</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_iic/u_iic/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_id_vld" type="logic">
+         <obj_property name="ElementShortName">w_id_vld</obj_property>
+         <obj_property name="ObjectShortName">w_id_vld</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_recv_id" type="array">
+         <obj_property name="ElementShortName">w_recv_id[6:0]</obj_property>
+         <obj_property name="ObjectShortName">w_recv_id[6:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_addr_vld" type="logic">
+         <obj_property name="ElementShortName">w_addr_vld</obj_property>
+         <obj_property name="ObjectShortName">w_addr_vld</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_bfm_addr" type="array">
+         <obj_property name="ElementShortName">w_bfm_addr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_bfm_addr[7:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_wr_dat_vld" type="logic">
+         <obj_property name="ElementShortName">w_mst_wr_dat_vld</obj_property>
+         <obj_property name="ObjectShortName">w_mst_wr_dat_vld</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_wr_dat" type="array">
+         <obj_property name="ElementShortName">w_mst_wr_dat[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_mst_wr_dat[7:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_rd_dat_vld" type="logic">
+         <obj_property name="ElementShortName">w_mst_rd_dat_vld</obj_property>
+         <obj_property name="ObjectShortName">w_mst_rd_dat_vld</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/w_mst_rd_dat" type="array">
+         <obj_property name="ElementShortName">w_mst_rd_dat[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_mst_rd_dat[7:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="divider" fp_name="divider250">
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/i_sof" type="logic">
+         <obj_property name="ElementShortName">i_sof</obj_property>
+         <obj_property name="ObjectShortName">i_sof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/o_eof" type="logic">
+         <obj_property name="ElementShortName">o_eof</obj_property>
+         <obj_property name="ObjectShortName">o_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/i_rd_mode" type="logic">
+         <obj_property name="ElementShortName">i_rd_mode</obj_property>
+         <obj_property name="ObjectShortName">i_rd_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/i_command" type="logic">
+         <obj_property name="ElementShortName">i_command</obj_property>
+         <obj_property name="ObjectShortName">i_command</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/i_op_num" type="array">
+         <obj_property name="ElementShortName">i_op_num[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_op_num[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/o_iic_busy" type="logic">
+         <obj_property name="ElementShortName">o_iic_busy</obj_property>
+         <obj_property name="ObjectShortName">o_iic_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/i_device_id" type="array">
+         <obj_property name="ElementShortName">i_device_id[6:0]</obj_property>
+         <obj_property name="ObjectShortName">i_device_id[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/i_addr" type="array">
+         <obj_property name="ElementShortName">i_addr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_addr[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/o_wr_rdy" type="logic">
+         <obj_property name="ElementShortName">o_wr_rdy</obj_property>
+         <obj_property name="ObjectShortName">o_wr_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/i_wr_vld" type="logic">
+         <obj_property name="ElementShortName">i_wr_vld</obj_property>
+         <obj_property name="ObjectShortName">i_wr_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/i_wr_data" type="array">
+         <obj_property name="ElementShortName">i_wr_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_wr_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/o_rd_vld" type="logic">
+         <obj_property name="ElementShortName">o_rd_vld</obj_property>
+         <obj_property name="ObjectShortName">o_rd_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/o_rd_data" type="array">
+         <obj_property name="ElementShortName">o_rd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_rd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/scl" type="logic">
+         <obj_property name="ElementShortName">scl</obj_property>
+         <obj_property name="ObjectShortName">scl</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/sda" type="logic">
+         <obj_property name="ElementShortName">sda</obj_property>
+         <obj_property name="ObjectShortName">sda</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_oe" type="logic">
+         <obj_property name="ElementShortName">s_oe</obj_property>
+         <obj_property name="ObjectShortName">s_oe</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_fsm_cur" type="array">
+         <obj_property name="ElementShortName">s_fsm_cur[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_cur[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+         <obj_property name="CustomSignalColor">#FAAFBE</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_slv_ack" type="logic">
+         <obj_property name="ElementShortName">s_slv_ack</obj_property>
+         <obj_property name="ObjectShortName">s_slv_ack</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_wait_cnt" type="array">
+         <obj_property name="ElementShortName">s_wait_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wait_cnt[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_clk_cnt" type="array">
+         <obj_property name="ElementShortName">s_clk_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_clk_cnt[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_wr_bit_cnt" type="array">
+         <obj_property name="ElementShortName">s_wr_bit_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_bit_cnt[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_wr_cnt" type="array">
+         <obj_property name="ElementShortName">s_wr_cnt[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_cnt[7:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_rd_bit_cnt" type="array">
+         <obj_property name="ElementShortName">s_rd_bit_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rd_bit_cnt[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_rd_cnt" type="array">
+         <obj_property name="ElementShortName">s_rd_cnt[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rd_cnt[7:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_id_reg" type="array">
+         <obj_property name="ElementShortName">s_id_reg[6:0]</obj_property>
+         <obj_property name="ObjectShortName">s_id_reg[6:0]</obj_property>
+      </wvobject>
+      <wvobject type="divider" fp_name="divider235">
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_op_num_reg" type="array">
+         <obj_property name="ElementShortName">s_op_num_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_op_num_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_rd_op" type="logic">
+         <obj_property name="ElementShortName">s_rd_op</obj_property>
+         <obj_property name="ObjectShortName">s_rd_op</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_mode_reg" type="logic">
+         <obj_property name="ElementShortName">s_mode_reg</obj_property>
+         <obj_property name="ObjectShortName">s_mode_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_addr_reg" type="array">
+         <obj_property name="ElementShortName">s_addr_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_addr_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_wr_dat_reg" type="array">
+         <obj_property name="ElementShortName">s_wr_dat_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_dat_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_scl_end" type="logic">
+         <obj_property name="ElementShortName">s_scl_end</obj_property>
+         <obj_property name="ObjectShortName">s_scl_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_id_done" type="logic">
+         <obj_property name="ElementShortName">s_id_done</obj_property>
+         <obj_property name="ObjectShortName">s_id_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_addr_done" type="logic">
+         <obj_property name="ElementShortName">s_addr_done</obj_property>
+         <obj_property name="ObjectShortName">s_addr_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_rd_switch" type="logic">
+         <obj_property name="ElementShortName">s_rd_switch</obj_property>
+         <obj_property name="ObjectShortName">s_rd_switch</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/s_sda" type="logic">
+         <obj_property name="ElementShortName">s_sda</obj_property>
+         <obj_property name="ObjectShortName">s_sda</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/FRQ_DIV" type="array">
+         <obj_property name="ElementShortName">FRQ_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FRQ_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/ID_DW" type="array">
+         <obj_property name="ElementShortName">ID_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ID_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/ADDR_DW" type="array">
+         <obj_property name="ElementShortName">ADDR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/WR_DATA_DW" type="array">
+         <obj_property name="ElementShortName">WR_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/RD_DATA_DW" type="array">
+         <obj_property name="ElementShortName">RD_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/USR_NUM_DW" type="array">
+         <obj_property name="ElementShortName">USR_NUM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">USR_NUM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_CLK_POSEDGE" type="array">
+         <obj_property name="ElementShortName">LP_CLK_POSEDGE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CLK_POSEDGE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_CLK_NEGEDGE" type="array">
+         <obj_property name="ElementShortName">LP_CLK_NEGEDGE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_CLK_NEGEDGE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_LAUNCH_EDGE" type="array">
+         <obj_property name="ElementShortName">LP_LAUNCH_EDGE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_LAUNCH_EDGE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_SAMPLE_EDGE" type="array">
+         <obj_property name="ElementShortName">LP_SAMPLE_EDGE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SAMPLE_EDGE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_MAX_WR1_DW" type="array">
+         <obj_property name="ElementShortName">LP_MAX_WR1_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MAX_WR1_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_MAX_WR2_DW" type="array">
+         <obj_property name="ElementShortName">LP_MAX_WR2_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MAX_WR2_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_MAX_WR_DW" type="array">
+         <obj_property name="ElementShortName">LP_MAX_WR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MAX_WR_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_WR_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_WR_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WR_CNT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_RD_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_RD_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RD_CNT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_iic/LP_SCK_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_SCK_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SCK_CNT_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group176" type="group">
+      <obj_property name="label">bfm</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider347">
+   </wvobject>
+   <wvobject fp_name="group400" type="group">
+      <obj_property name="label">sb_slave</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/rst_n" type="logic">
+         <obj_property name="ElementShortName">rst_n</obj_property>
+         <obj_property name="ObjectShortName">rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/i_scl" type="logic">
+         <obj_property name="ElementShortName">i_scl</obj_property>
+         <obj_property name="ObjectShortName">i_scl</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/i_sda" type="logic">
+         <obj_property name="ElementShortName">i_sda</obj_property>
+         <obj_property name="ObjectShortName">i_sda</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/o_sda" type="logic">
+         <obj_property name="ElementShortName">o_sda</obj_property>
+         <obj_property name="ObjectShortName">o_sda</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/o_dev_addr" type="array">
+         <obj_property name="ElementShortName">o_dev_addr[6:0]</obj_property>
+         <obj_property name="ObjectShortName">o_dev_addr[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/o_write_en" type="logic">
+         <obj_property name="ElementShortName">o_write_en</obj_property>
+         <obj_property name="ObjectShortName">o_write_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/o_write_data" type="array">
+         <obj_property name="ElementShortName">o_write_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_write_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/o_write_clk" type="logic">
+         <obj_property name="ElementShortName">o_write_clk</obj_property>
+         <obj_property name="ObjectShortName">o_write_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/o_read_en" type="logic">
+         <obj_property name="ElementShortName">o_read_en</obj_property>
+         <obj_property name="ObjectShortName">o_read_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/i_read_data" type="array">
+         <obj_property name="ElementShortName">i_read_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_read_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/o_read_clk" type="logic">
+         <obj_property name="ElementShortName">o_read_clk</obj_property>
+         <obj_property name="ObjectShortName">o_read_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/o_iic_write_done" type="logic">
+         <obj_property name="ElementShortName">o_iic_write_done</obj_property>
+         <obj_property name="ObjectShortName">o_iic_write_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/o_iic_read_done" type="logic">
+         <obj_property name="ElementShortName">o_iic_read_done</obj_property>
+         <obj_property name="ObjectShortName">o_iic_read_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/state" type="array">
+         <obj_property name="ElementShortName">state[7:0]</obj_property>
+         <obj_property name="ObjectShortName">state[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/jump_state" type="array">
+         <obj_property name="ElementShortName">jump_state[7:0]</obj_property>
+         <obj_property name="ObjectShortName">jump_state[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/bit_cnt" type="array">
+         <obj_property name="ElementShortName">bit_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">bit_cnt[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/receive_buff" type="array">
+         <obj_property name="ElementShortName">receive_buff[7:0]</obj_property>
+         <obj_property name="ObjectShortName">receive_buff[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/w0_r1" type="logic">
+         <obj_property name="ElementShortName">w0_r1</obj_property>
+         <obj_property name="ObjectShortName">w0_r1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_r" type="array">
+         <obj_property name="ElementShortName">scl_r[1:0]</obj_property>
+         <obj_property name="ObjectShortName">scl_r[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/sda_r" type="array">
+         <obj_property name="ElementShortName">sda_r[1:0]</obj_property>
+         <obj_property name="ObjectShortName">sda_r[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_cnt" type="array">
+         <obj_property name="ElementShortName">scl_cnt[15:0]</obj_property>
+         <obj_property name="ObjectShortName">scl_cnt[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/s_read_en" type="logic">
+         <obj_property name="ElementShortName">s_read_en</obj_property>
+         <obj_property name="ObjectShortName">s_read_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/s_read_en_r" type="array">
+         <obj_property name="ElementShortName">s_read_en_r[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_read_en_r[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/sda_mode" type="logic">
+         <obj_property name="ElementShortName">sda_mode</obj_property>
+         <obj_property name="ObjectShortName">sda_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/sda_reg" type="logic">
+         <obj_property name="ElementShortName">sda_reg</obj_property>
+         <obj_property name="ObjectShortName">sda_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_l_mid" type="logic">
+         <obj_property name="ElementShortName">scl_l_mid</obj_property>
+         <obj_property name="ObjectShortName">scl_l_mid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_h_mid" type="logic">
+         <obj_property name="ElementShortName">scl_h_mid</obj_property>
+         <obj_property name="ObjectShortName">scl_h_mid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_high" type="logic">
+         <obj_property name="ElementShortName">scl_high</obj_property>
+         <obj_property name="ObjectShortName">scl_high</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_low" type="logic">
+         <obj_property name="ElementShortName">scl_low</obj_property>
+         <obj_property name="ObjectShortName">scl_low</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_neg" type="logic">
+         <obj_property name="ElementShortName">scl_neg</obj_property>
+         <obj_property name="ObjectShortName">scl_neg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_pos" type="logic">
+         <obj_property name="ElementShortName">scl_pos</obj_property>
+         <obj_property name="ObjectShortName">scl_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/sda_neg" type="logic">
+         <obj_property name="ElementShortName">sda_neg</obj_property>
+         <obj_property name="ObjectShortName">sda_neg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/sda_pos" type="logic">
+         <obj_property name="ElementShortName">sda_pos</obj_property>
+         <obj_property name="ObjectShortName">sda_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_pos_r1" type="logic">
+         <obj_property name="ElementShortName">scl_pos_r1</obj_property>
+         <obj_property name="ObjectShortName">scl_pos_r1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_neg_r1" type="logic">
+         <obj_property name="ElementShortName">scl_neg_r1</obj_property>
+         <obj_property name="ObjectShortName">scl_neg_r1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/scl_mid" type="logic">
+         <obj_property name="ElementShortName">scl_mid</obj_property>
+         <obj_property name="ObjectShortName">scl_mid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/C_DIV_SEL" type="array">
+         <obj_property name="ElementShortName">C_DIV_SEL[15:0]</obj_property>
+         <obj_property name="ObjectShortName">C_DIV_SEL[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/C_DIV_SEL0" type="array">
+         <obj_property name="ElementShortName">C_DIV_SEL0[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_DIV_SEL0[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/C_DIV_SEL1" type="array">
+         <obj_property name="ElementShortName">C_DIV_SEL1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_DIV_SEL1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/C_DIV_SEL2" type="array">
+         <obj_property name="ElementShortName">C_DIV_SEL2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_DIV_SEL2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/IDLE" type="array">
+         <obj_property name="ElementShortName">IDLE[7:0]</obj_property>
+         <obj_property name="ObjectShortName">IDLE[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/START_SIG" type="array">
+         <obj_property name="ElementShortName">START_SIG[7:0]</obj_property>
+         <obj_property name="ObjectShortName">START_SIG[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/GET_DEV_ADDR" type="array">
+         <obj_property name="ElementShortName">GET_DEV_ADDR[7:0]</obj_property>
+         <obj_property name="ObjectShortName">GET_DEV_ADDR[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/GET_DATA" type="array">
+         <obj_property name="ElementShortName">GET_DATA[7:0]</obj_property>
+         <obj_property name="ObjectShortName">GET_DATA[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/GET_BYTE" type="array">
+         <obj_property name="ElementShortName">GET_BYTE[7:0]</obj_property>
+         <obj_property name="ObjectShortName">GET_BYTE[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/SEND_ACK" type="array">
+         <obj_property name="ElementShortName">SEND_ACK[7:0]</obj_property>
+         <obj_property name="ObjectShortName">SEND_ACK[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/STOP_SIG" type="array">
+         <obj_property name="ElementShortName">STOP_SIG[7:0]</obj_property>
+         <obj_property name="ObjectShortName">STOP_SIG[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/GET_DONE" type="array">
+         <obj_property name="ElementShortName">GET_DONE[7:0]</obj_property>
+         <obj_property name="ObjectShortName">GET_DONE[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/START_READ" type="array">
+         <obj_property name="ElementShortName">START_READ[7:0]</obj_property>
+         <obj_property name="ObjectShortName">START_READ[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/SEND_BYTE" type="array">
+         <obj_property name="ElementShortName">SEND_BYTE[7:0]</obj_property>
+         <obj_property name="ObjectShortName">SEND_BYTE[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_iic/u_usb_iic/WAIT_CHECK_ACK" type="array">
+         <obj_property name="ElementShortName">WAIT_CHECK_ACK[7:0]</obj_property>
+         <obj_property name="ObjectShortName">WAIT_CHECK_ACK[7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

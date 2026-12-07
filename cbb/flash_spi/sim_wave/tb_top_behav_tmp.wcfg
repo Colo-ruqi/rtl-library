@@ -1,0 +1,2126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_mt25ql_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top_mt25ql" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="600000000001fs"></ZoomEndTime>
+      <Cursor1Time time="50405000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="277"></NameColumnWidth>
+      <ValueColumnWidth column_width="82"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="47" />
+   <wvobject fp_name="group280" type="group">
+      <obj_property name="label">tb</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_mt25ql/sys_rst_n" type="logic">
+         <obj_property name="ElementShortName">sys_rst_n</obj_property>
+         <obj_property name="ObjectShortName">sys_rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/sys_rst" type="logic">
+         <obj_property name="ElementShortName">sys_rst</obj_property>
+         <obj_property name="ObjectShortName">sys_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/sys_clk" type="logic">
+         <obj_property name="ElementShortName">sys_clk</obj_property>
+         <obj_property name="ObjectShortName">sys_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_sof" type="array">
+         <obj_property name="ElementShortName">w_sof[0:0]</obj_property>
+         <obj_property name="ObjectShortName">w_sof[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_operation" type="array">
+         <obj_property name="ElementShortName">w_operation[0:0]</obj_property>
+         <obj_property name="ObjectShortName">w_operation[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_op_total_byte_num" type="array">
+         <obj_property name="ElementShortName">w_op_total_byte_num[31:0]</obj_property>
+         <obj_property name="ObjectShortName">w_op_total_byte_num[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_read_mode" type="array">
+         <obj_property name="ElementShortName">w_read_mode[2:0]</obj_property>
+         <obj_property name="ObjectShortName">w_read_mode[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_start_addr" type="array">
+         <obj_property name="ElementShortName">w_start_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">w_start_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_wr_prog_fifo_full" type="logic">
+         <obj_property name="ElementShortName">w_wr_prog_fifo_full</obj_property>
+         <obj_property name="ObjectShortName">w_wr_prog_fifo_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_wr_fifo_data_vld" type="array">
+         <obj_property name="ElementShortName">w_wr_fifo_data_vld[0:0]</obj_property>
+         <obj_property name="ObjectShortName">w_wr_fifo_data_vld[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_wr_fifo_data" type="array">
+         <obj_property name="ElementShortName">w_wr_fifo_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_wr_fifo_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_rd_data_vld" type="array">
+         <obj_property name="ElementShortName">w_rd_data_vld[0:0]</obj_property>
+         <obj_property name="ObjectShortName">w_rd_data_vld[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_rd_data" type="array">
+         <obj_property name="ElementShortName">w_rd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_rd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_init_config_done" type="logic">
+         <obj_property name="ElementShortName">w_init_config_done</obj_property>
+         <obj_property name="ObjectShortName">w_init_config_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_work_busy" type="logic">
+         <obj_property name="ElementShortName">w_work_busy</obj_property>
+         <obj_property name="ObjectShortName">w_work_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_eof" type="logic">
+         <obj_property name="ElementShortName">w_eof</obj_property>
+         <obj_property name="ObjectShortName">w_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_erase_busy" type="logic">
+         <obj_property name="ElementShortName">w_erase_busy</obj_property>
+         <obj_property name="ObjectShortName">w_erase_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_sck" type="logic">
+         <obj_property name="ElementShortName">w_sck</obj_property>
+         <obj_property name="ObjectShortName">w_sck</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_cs" type="logic">
+         <obj_property name="ElementShortName">w_cs</obj_property>
+         <obj_property name="ObjectShortName">w_cs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/w_io_sio" type="array">
+         <obj_property name="ElementShortName">w_io_sio[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_io_sio[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/s_test_grad_dat_vld" type="logic">
+         <obj_property name="ElementShortName">s_test_grad_dat_vld</obj_property>
+         <obj_property name="ObjectShortName">s_test_grad_dat_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/s_test_grad_dat" type="array">
+         <obj_property name="ElementShortName">s_test_grad_dat[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_test_grad_dat[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/RST_ACTIVE" type="array">
+         <obj_property name="ElementShortName">RST_ACTIVE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RST_ACTIVE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/RESET_PERIOD" type="array">
+         <obj_property name="ElementShortName">RESET_PERIOD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RESET_PERIOD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/CLKIN_PERIOD" type="array">
+         <obj_property name="ElementShortName">CLKIN_PERIOD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CLKIN_PERIOD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/USR_NUM" type="array">
+         <obj_property name="ElementShortName">USR_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">USR_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/SIO_DW" type="array">
+         <obj_property name="ElementShortName">SIO_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/WR_DATA_DW" type="array">
+         <obj_property name="ElementShortName">WR_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/FLASH_ADDR_DW" type="array">
+         <obj_property name="ElementShortName">FLASH_ADDR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_ADDR_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_config_done" type="logic">
+      <obj_property name="ElementShortName">o_config_done</obj_property>
+      <obj_property name="ObjectShortName">o_config_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/wel" type="logic">
+      <obj_property name="ElementShortName">wel</obj_property>
+      <obj_property name="ObjectShortName">wel</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/wip" type="logic">
+      <obj_property name="ElementShortName">wip</obj_property>
+      <obj_property name="ObjectShortName">wip</obj_property>
+   </wvobject>
+   <wvobject fp_name="group285" type="group">
+      <obj_property name="label">config</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_config_done" type="logic">
+         <obj_property name="ElementShortName">o_config_done</obj_property>
+         <obj_property name="ObjectShortName">o_config_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_io_mode" type="logic">
+         <obj_property name="ElementShortName">o_io_mode</obj_property>
+         <obj_property name="ObjectShortName">o_io_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_sof" type="logic">
+         <obj_property name="ElementShortName">o_flash_sof</obj_property>
+         <obj_property name="ObjectShortName">o_flash_sof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_rd_operation" type="logic">
+         <obj_property name="ElementShortName">o_flash_rd_operation</obj_property>
+         <obj_property name="ObjectShortName">o_flash_rd_operation</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_command" type="array">
+         <obj_property name="ElementShortName">o_flash_command[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_command[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_op_num" type="array">
+         <obj_property name="ElementShortName">o_flash_op_num[31:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_op_num[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_dummy_cycle" type="array">
+         <obj_property name="ElementShortName">o_flash_dummy_cycle[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_dummy_cycle[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_addr_flg" type="logic">
+         <obj_property name="ElementShortName">o_flash_addr_flg</obj_property>
+         <obj_property name="ObjectShortName">o_flash_addr_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_addr" type="array">
+         <obj_property name="ElementShortName">o_flash_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_multi_io_mode" type="logic">
+         <obj_property name="ElementShortName">o_flash_multi_io_mode</obj_property>
+         <obj_property name="ObjectShortName">o_flash_multi_io_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_wr_fifo_rdy" type="logic">
+         <obj_property name="ElementShortName">o_flash_wr_fifo_rdy</obj_property>
+         <obj_property name="ObjectShortName">o_flash_wr_fifo_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_wr_vld" type="logic">
+         <obj_property name="ElementShortName">o_flash_wr_vld</obj_property>
+         <obj_property name="ObjectShortName">o_flash_wr_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_flash_wr_data" type="array">
+         <obj_property name="ElementShortName">o_flash_wr_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_wr_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/i_flash_rd_vld" type="logic">
+         <obj_property name="ElementShortName">i_flash_rd_vld</obj_property>
+         <obj_property name="ObjectShortName">i_flash_rd_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/i_flash_rd_data" type="array">
+         <obj_property name="ElementShortName">i_flash_rd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_flash_rd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/i_flash_eof" type="logic">
+         <obj_property name="ElementShortName">i_flash_eof</obj_property>
+         <obj_property name="ObjectShortName">i_flash_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/s_fsm_cur" type="array">
+         <obj_property name="ElementShortName">s_fsm_cur[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_cur[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+         <obj_property name="CustomSignalColor">#FAAFBE</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/s_fsm_nxt" type="array">
+         <obj_property name="ElementShortName">s_fsm_nxt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_nxt[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/s_volat_flg" type="logic">
+         <obj_property name="ElementShortName">s_volat_flg</obj_property>
+         <obj_property name="ObjectShortName">s_volat_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/s_flash_status" type="array">
+         <obj_property name="ElementShortName">s_flash_status[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_flash_status[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/s_io_mode" type="logic">
+         <obj_property name="ElementShortName">s_io_mode</obj_property>
+         <obj_property name="ObjectShortName">s_io_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/s_wait_cnt" type="array">
+         <obj_property name="ElementShortName">s_wait_cnt[10:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wait_cnt[10:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/enhance_volat_register" type="array">
+         <obj_property name="ElementShortName">enhance_volat_register[7:0]</obj_property>
+         <obj_property name="ObjectShortName">enhance_volat_register[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/volat_register" type="array">
+         <obj_property name="ElementShortName">volat_register[7:0]</obj_property>
+         <obj_property name="ObjectShortName">volat_register[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/s_flash_wel" type="logic">
+         <obj_property name="ElementShortName">s_flash_wel</obj_property>
+         <obj_property name="ObjectShortName">s_flash_wel</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/s_flash_wip" type="logic">
+         <obj_property name="ElementShortName">s_flash_wip</obj_property>
+         <obj_property name="ObjectShortName">s_flash_wip</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/w_volat_flg_sel" type="logic">
+         <obj_property name="ElementShortName">w_volat_flg_sel</obj_property>
+         <obj_property name="ObjectShortName">w_volat_flg_sel</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/CLK_PRD" type="array">
+         <obj_property name="ElementShortName">CLK_PRD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CLK_PRD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/SIO_TYPE" type="array">
+         <obj_property name="ElementShortName">SIO_TYPE[15:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_TYPE[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/SIO_DW" type="array">
+         <obj_property name="ElementShortName">SIO_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FLASH_DUMMY_CYCLE" type="array">
+         <obj_property name="ElementShortName">FLASH_DUMMY_CYCLE[3:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_DUMMY_CYCLE[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FLASH_ADDR_DW" type="array">
+         <obj_property name="ElementShortName">FLASH_ADDR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_ADDR_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FLASH_PARAM_DW" type="array">
+         <obj_property name="ElementShortName">FLASH_PARAM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_PARAM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_SET_MULTI_IO_EN" type="array">
+         <obj_property name="ElementShortName">LP_SET_MULTI_IO_EN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SET_MULTI_IO_EN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_WREN_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_WREN_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WREN_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_RDSR_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_RDSR_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RDSR_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_ENHANCE_VOLAT_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ENHANCE_VOLAT_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ENHANCE_VOLAT_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_VOLAT_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_VOLAT_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_VOLAT_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_ENTER_ADDR32B_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ENTER_ADDR32B_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ENTER_ADDR32B_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_WAIT_STEP" type="array">
+         <obj_property name="ElementShortName">LP_WAIT_STEP[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WAIT_STEP[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_WAIT_DW" type="array">
+         <obj_property name="ElementShortName">LP_WAIT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WAIT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/IDLE" type="array">
+         <obj_property name="ElementShortName">IDLE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">IDLE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_SET_WREN" type="array">
+         <obj_property name="ElementShortName">FSM_SET_WREN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_SET_WREN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_WREN_WAIT_SPI_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_WREN_WAIT_SPI_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WREN_WAIT_SPI_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_CHECK_WREN_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_WREN_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_WREN_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_WREN_CHECK_WAIT_SPI_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_WREN_CHECK_WAIT_SPI_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WREN_CHECK_WAIT_SPI_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_CHECK_WREN_SUCCESS" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_WREN_SUCCESS[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_WREN_SUCCESS[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_ENHANCE_VOLAT_START" type="array">
+         <obj_property name="ElementShortName">FSM_ENHANCE_VOLAT_START[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_ENHANCE_VOLAT_START[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_WAIT_ENHANCE_VOLAT_END" type="array">
+         <obj_property name="ElementShortName">FSM_WAIT_ENHANCE_VOLAT_END[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WAIT_ENHANCE_VOLAT_END[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_SET_ENHANCE_DONE" type="array">
+         <obj_property name="ElementShortName">FSM_SET_ENHANCE_DONE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_SET_ENHANCE_DONE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_VOLAT_START" type="array">
+         <obj_property name="ElementShortName">FSM_VOLAT_START[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_VOLAT_START[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_WAIT_VOLAT_END" type="array">
+         <obj_property name="ElementShortName">FSM_WAIT_VOLAT_END[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WAIT_VOLAT_END[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_ENTER_ADDR32B_START" type="array">
+         <obj_property name="ElementShortName">FSM_ENTER_ADDR32B_START[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_ENTER_ADDR32B_START[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_WAIT_ENTER_ADDR32B_END" type="array">
+         <obj_property name="ElementShortName">FSM_WAIT_ENTER_ADDR32B_END[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WAIT_ENTER_ADDR32B_END[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/FSM_CONFIG_END" type="array">
+         <obj_property name="ElementShortName">FSM_CONFIG_END[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CONFIG_END[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_FSM_NUM" type="array">
+         <obj_property name="ElementShortName">LP_FSM_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/LP_FSM_DW" type="array">
+         <obj_property name="ElementShortName">LP_FSM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/o_config_fail" type="logic">
+      <obj_property name="ElementShortName">o_config_fail</obj_property>
+      <obj_property name="ObjectShortName">o_config_fail</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_config/s_try_cnt" type="array">
+      <obj_property name="ElementShortName">s_try_cnt[2:0]</obj_property>
+      <obj_property name="ObjectShortName">s_try_cnt[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="group286" type="group">
+      <obj_property name="label">flash_driver</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_usr_charge_req" type="array">
+         <obj_property name="ElementShortName">i_usr_charge_req[0:0]</obj_property>
+         <obj_property name="ObjectShortName">i_usr_charge_req[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_usr_grant" type="array">
+         <obj_property name="ElementShortName">o_usr_grant[0:0]</obj_property>
+         <obj_property name="ObjectShortName">o_usr_grant[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_sof" type="array">
+         <obj_property name="ElementShortName">i_sof[0:0]</obj_property>
+         <obj_property name="ObjectShortName">i_sof[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_operation" type="array">
+         <obj_property name="ElementShortName">i_operation[0:0]</obj_property>
+         <obj_property name="ObjectShortName">i_operation[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_op_total_byte_num" type="array">
+         <obj_property name="ElementShortName">i_op_total_byte_num[31:0]</obj_property>
+         <obj_property name="ObjectShortName">i_op_total_byte_num[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_start_addr" type="array">
+         <obj_property name="ElementShortName">i_start_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">i_start_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_wr_fifo_data_vld" type="array">
+         <obj_property name="ElementShortName">i_wr_fifo_data_vld[0:0]</obj_property>
+         <obj_property name="ObjectShortName">i_wr_fifo_data_vld[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_wr_fifo_data" type="array">
+         <obj_property name="ElementShortName">i_wr_fifo_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_wr_fifo_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_rd_data_vld" type="array">
+         <obj_property name="ElementShortName">o_rd_data_vld[0:0]</obj_property>
+         <obj_property name="ObjectShortName">o_rd_data_vld[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_rd_data" type="array">
+         <obj_property name="ElementShortName">o_rd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_rd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_wr_prog_fifo_full" type="logic">
+         <obj_property name="ElementShortName">o_wr_prog_fifo_full</obj_property>
+         <obj_property name="ObjectShortName">o_wr_prog_fifo_full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_work_busy" type="logic">
+         <obj_property name="ElementShortName">o_work_busy</obj_property>
+         <obj_property name="ObjectShortName">o_work_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_eof" type="logic">
+         <obj_property name="ElementShortName">o_eof</obj_property>
+         <obj_property name="ObjectShortName">o_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_erase_busy" type="logic">
+         <obj_property name="ElementShortName">o_erase_busy</obj_property>
+         <obj_property name="ObjectShortName">o_erase_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_config_done" type="logic">
+         <obj_property name="ElementShortName">i_config_done</obj_property>
+         <obj_property name="ObjectShortName">i_config_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_io_mode" type="logic">
+         <obj_property name="ElementShortName">i_io_mode</obj_property>
+         <obj_property name="ObjectShortName">i_io_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_sof" type="logic">
+         <obj_property name="ElementShortName">o_flash_sof</obj_property>
+         <obj_property name="ObjectShortName">o_flash_sof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_rd_operation" type="logic">
+         <obj_property name="ElementShortName">o_flash_rd_operation</obj_property>
+         <obj_property name="ObjectShortName">o_flash_rd_operation</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_command" type="array">
+         <obj_property name="ElementShortName">o_flash_command[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_command[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_op_num" type="array">
+         <obj_property name="ElementShortName">o_flash_op_num[31:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_op_num[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_dummy_cycle" type="array">
+         <obj_property name="ElementShortName">o_flash_dummy_cycle[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_dummy_cycle[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_addr_flg" type="logic">
+         <obj_property name="ElementShortName">o_flash_addr_flg</obj_property>
+         <obj_property name="ObjectShortName">o_flash_addr_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_addr" type="array">
+         <obj_property name="ElementShortName">o_flash_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_multi_io_mode" type="logic">
+         <obj_property name="ElementShortName">o_flash_multi_io_mode</obj_property>
+         <obj_property name="ObjectShortName">o_flash_multi_io_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_flash_eof" type="logic">
+         <obj_property name="ElementShortName">i_flash_eof</obj_property>
+         <obj_property name="ObjectShortName">i_flash_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_wr_fifo_rdy" type="logic">
+         <obj_property name="ElementShortName">o_flash_wr_fifo_rdy</obj_property>
+         <obj_property name="ObjectShortName">o_flash_wr_fifo_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_flash_wr_fifo_rd_en" type="logic">
+         <obj_property name="ElementShortName">i_flash_wr_fifo_rd_en</obj_property>
+         <obj_property name="ObjectShortName">i_flash_wr_fifo_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_wr_vld" type="logic">
+         <obj_property name="ElementShortName">o_flash_wr_vld</obj_property>
+         <obj_property name="ObjectShortName">o_flash_wr_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/o_flash_wr_data" type="array">
+         <obj_property name="ElementShortName">o_flash_wr_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_flash_wr_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_flash_rd_vld" type="logic">
+         <obj_property name="ElementShortName">i_flash_rd_vld</obj_property>
+         <obj_property name="ObjectShortName">i_flash_rd_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_flash_rd_data" type="array">
+         <obj_property name="ElementShortName">i_flash_rd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_flash_rd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_grant_num" type="array">
+         <obj_property name="ElementShortName">s_grant_num[-1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_grant_num[-1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_sof_mux" type="logic">
+         <obj_property name="ElementShortName">s_sof_mux</obj_property>
+         <obj_property name="ObjectShortName">s_sof_mux</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_operation_mux" type="logic">
+         <obj_property name="ElementShortName">s_operation_mux</obj_property>
+         <obj_property name="ObjectShortName">s_operation_mux</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_wr_data_vld_mux" type="logic">
+         <obj_property name="ElementShortName">s_wr_data_vld_mux</obj_property>
+         <obj_property name="ObjectShortName">s_wr_data_vld_mux</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_io_mode_reg" type="logic">
+         <obj_property name="ElementShortName">s_io_mode_reg</obj_property>
+         <obj_property name="ObjectShortName">s_io_mode_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_start_addr_mux" type="array">
+         <obj_property name="ElementShortName">s_start_addr_mux[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_start_addr_mux[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_op_total_byte_num_mux" type="array">
+         <obj_property name="ElementShortName">s_op_total_byte_num_mux[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_op_total_byte_num_mux[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_start_addr_reg" type="array">
+         <obj_property name="ElementShortName">s_start_addr_reg[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_start_addr_reg[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_op_total_byte_num_reg" type="array">
+         <obj_property name="ElementShortName">s_op_total_byte_num_reg[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_op_total_byte_num_reg[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_wr_data_mux" type="array">
+         <obj_property name="ElementShortName">s_wr_data_mux[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_data_mux[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/sof_d1" type="logic">
+         <obj_property name="ElementShortName">sof_d1</obj_property>
+         <obj_property name="ObjectShortName">sof_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_operation_reg" type="logic">
+         <obj_property name="ElementShortName">s_operation_reg</obj_property>
+         <obj_property name="ObjectShortName">s_operation_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_fsm_cur" type="array">
+         <obj_property name="ElementShortName">s_fsm_cur[4:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_cur[4:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FAAFBE</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_wait_cnt" type="array">
+         <obj_property name="ElementShortName">s_wait_cnt[14:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wait_cnt[14:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_fsm_nxt" type="array">
+         <obj_property name="ElementShortName">s_fsm_nxt[4:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_nxt[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_erase_addr" type="array">
+         <obj_property name="ElementShortName">s_erase_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_erase_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_prog_addr" type="array">
+         <obj_property name="ElementShortName">s_prog_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_prog_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_erase_byte_num" type="array">
+         <obj_property name="ElementShortName">s_erase_byte_num[32:0]</obj_property>
+         <obj_property name="ObjectShortName">s_erase_byte_num[32:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_prog_byte_num" type="array">
+         <obj_property name="ElementShortName">s_prog_byte_num[32:0]</obj_property>
+         <obj_property name="ObjectShortName">s_prog_byte_num[32:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_erase_finish" type="logic">
+         <obj_property name="ElementShortName">s_erase_finish</obj_property>
+         <obj_property name="ObjectShortName">s_erase_finish</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_flash_status" type="array">
+         <obj_property name="ElementShortName">s_flash_status[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_flash_status[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_program_flg" type="logic">
+         <obj_property name="ElementShortName">s_program_flg</obj_property>
+         <obj_property name="ObjectShortName">s_program_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_prog_finish" type="logic">
+         <obj_property name="ElementShortName">s_prog_finish</obj_property>
+         <obj_property name="ObjectShortName">s_prog_finish</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_usr_grant" type="array">
+         <obj_property name="ElementShortName">s_usr_grant[0:0]</obj_property>
+         <obj_property name="ObjectShortName">s_usr_grant[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/w_rd_data_count" type="array">
+         <obj_property name="ElementShortName">w_rd_data_count[9:0]</obj_property>
+         <obj_property name="ObjectShortName">w_rd_data_count[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/w_overflow" type="logic">
+         <obj_property name="ElementShortName">w_overflow</obj_property>
+         <obj_property name="ObjectShortName">w_overflow</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/w_underflow" type="logic">
+         <obj_property name="ElementShortName">w_underflow</obj_property>
+         <obj_property name="ObjectShortName">w_underflow</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_read_mode" type="array">
+         <obj_property name="ElementShortName">s_read_mode[0:0][2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_read_mode[0:0][2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_start_addr" type="array">
+         <obj_property name="ElementShortName">s_start_addr[0:0][31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_start_addr[0:0][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_op_total_byte_num" type="array">
+         <obj_property name="ElementShortName">s_op_total_byte_num[0:0][31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_op_total_byte_num[0:0][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_wr_fifo_data" type="array">
+         <obj_property name="ElementShortName">s_wr_fifo_data[0:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_fifo_data[0:0][7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/sof_pos" type="logic">
+         <obj_property name="ElementShortName">sof_pos</obj_property>
+         <obj_property name="ObjectShortName">sof_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_flash_wel" type="logic">
+         <obj_property name="ElementShortName">s_flash_wel</obj_property>
+         <obj_property name="ObjectShortName">s_flash_wel</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_flash_wip" type="logic">
+         <obj_property name="ElementShortName">s_flash_wip</obj_property>
+         <obj_property name="ObjectShortName">s_flash_wip</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_flash_operate_success" type="logic">
+         <obj_property name="ElementShortName">s_flash_operate_success</obj_property>
+         <obj_property name="ObjectShortName">s_flash_operate_success</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/j" type="array">
+         <obj_property name="ElementShortName">j[31:0]</obj_property>
+         <obj_property name="ObjectShortName">j[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/USR_NUM" type="array">
+         <obj_property name="ElementShortName">USR_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">USR_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/CLK_PRD" type="array">
+         <obj_property name="ElementShortName">CLK_PRD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CLK_PRD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FLASH_WR_BOUNDARY" type="array">
+         <obj_property name="ElementShortName">FLASH_WR_BOUNDARY[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_WR_BOUNDARY[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/PLATFORM" type="array">
+         <obj_property name="ElementShortName">PLATFORM[23:0]</obj_property>
+         <obj_property name="ObjectShortName">PLATFORM[23:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/SIO_DW" type="array">
+         <obj_property name="ElementShortName">SIO_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/WR_DEPTH" type="array">
+         <obj_property name="ElementShortName">WR_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/WR_PROG_FULL" type="array">
+         <obj_property name="ElementShortName">WR_PROG_FULL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_PROG_FULL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/WR_DATA_DW" type="array">
+         <obj_property name="ElementShortName">WR_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FLASH_DUMMY_CYCLE" type="array">
+         <obj_property name="ElementShortName">FLASH_DUMMY_CYCLE[3:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_DUMMY_CYCLE[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FLASH_ADDR_DW" type="array">
+         <obj_property name="ElementShortName">FLASH_ADDR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_ADDR_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FLASH_PARAM_DW" type="array">
+         <obj_property name="ElementShortName">FLASH_PARAM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_PARAM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_WREN_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_WREN_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WREN_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_RDSR_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_RDSR_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RDSR_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_PP_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_PP_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_PP_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_ERA4K_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ERA4K_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA4K_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_ERA32K_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ERA32K_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA32K_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_ERA64K_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ERA64K_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA64K_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_FAST_READ_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_FAST_READ_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FAST_READ_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_4K" type="array">
+         <obj_property name="ElementShortName">LP_4K[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_4K[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_32K" type="array">
+         <obj_property name="ElementShortName">LP_32K[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_32K[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_64K" type="array">
+         <obj_property name="ElementShortName">LP_64K[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_64K[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_WAIT_STEP" type="array">
+         <obj_property name="ElementShortName">LP_WAIT_STEP[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WAIT_STEP[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_PP_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">LP_PP_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_PP_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_ERA4K_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">LP_ERA4K_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA4K_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_ERA32K_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">LP_ERA32K_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA32K_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_ERA64K_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">LP_ERA64K_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA64K_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_WAIT_DW" type="array">
+         <obj_property name="ElementShortName">LP_WAIT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WAIT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_USR_NUM_DW" type="array">
+         <obj_property name="ElementShortName">LP_USR_NUM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_USR_NUM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_FIFO_TYPE" type="array">
+         <obj_property name="ElementShortName">LP_FIFO_TYPE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FIFO_TYPE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_MEMORY_TYPE" type="array">
+         <obj_property name="ElementShortName">LP_MEMORY_TYPE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MEMORY_TYPE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_READ_DLY" type="array">
+         <obj_property name="ElementShortName">LP_READ_DLY[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_READ_DLY[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_DAT_FIFO_READ_DEPTH" type="array">
+         <obj_property name="ElementShortName">LP_DAT_FIFO_READ_DEPTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_DAT_FIFO_READ_DEPTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_FIFO_RD_COUNT" type="array">
+         <obj_property name="ElementShortName">LP_FIFO_RD_COUNT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FIFO_RD_COUNT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/IDLE" type="array">
+         <obj_property name="ElementShortName">IDLE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">IDLE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_WAIT_USR_START" type="array">
+         <obj_property name="ElementShortName">FSM_WAIT_USR_START[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WAIT_USR_START[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_SET_WREN" type="array">
+         <obj_property name="ElementShortName">FSM_SET_WREN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_SET_WREN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_WREN_WAIT_SPI_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_WREN_WAIT_SPI_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WREN_WAIT_SPI_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_WREN_STEP_WAIT" type="array">
+         <obj_property name="ElementShortName">FSM_WREN_STEP_WAIT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WREN_STEP_WAIT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_CHECK_WREN_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_WREN_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_WREN_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_WREN_CHECK_WAIT_SPI_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_WREN_CHECK_WAIT_SPI_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WREN_CHECK_WAIT_SPI_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_CHECK_WREN_SUCCESS" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_WREN_SUCCESS[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_WREN_SUCCESS[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_SET_ERASE" type="array">
+         <obj_property name="ElementShortName">FSM_SET_ERASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_SET_ERASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_ERASE_WAIT_SPI_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_ERASE_WAIT_SPI_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_ERASE_WAIT_SPI_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_ERASE_WAIT_END" type="array">
+         <obj_property name="ElementShortName">FSM_ERASE_WAIT_END[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_ERASE_WAIT_END[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_CHECK_ERASE_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_ERASE_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_ERASE_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_ERASE_CHECK_WAIT_SPI_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_ERASE_CHECK_WAIT_SPI_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_ERASE_CHECK_WAIT_SPI_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_CHECK_ERASE_FLASH_DONE" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_ERASE_FLASH_DONE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_ERASE_FLASH_DONE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_ERASE_STEP_WAIT" type="array">
+         <obj_property name="ElementShortName">FSM_ERASE_STEP_WAIT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_ERASE_STEP_WAIT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_CHECK_ERASE_FINISH" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_ERASE_FINISH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_ERASE_FINISH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_START_PROGRAM" type="array">
+         <obj_property name="ElementShortName">FSM_START_PROGRAM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_START_PROGRAM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_WAIT_WR_DATA_RDY" type="array">
+         <obj_property name="ElementShortName">FSM_WAIT_WR_DATA_RDY[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WAIT_WR_DATA_RDY[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_SET_PRGRAM" type="array">
+         <obj_property name="ElementShortName">FSM_SET_PRGRAM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_SET_PRGRAM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_PROGRAM_WAIT_SPI_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_PROGRAM_WAIT_SPI_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_PROGRAM_WAIT_SPI_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_PROGRAM_WAIT_END" type="array">
+         <obj_property name="ElementShortName">FSM_PROGRAM_WAIT_END[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_PROGRAM_WAIT_END[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_CHECK_PROGRAM_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_PROGRAM_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_PROGRAM_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_PROGRAM_CHECK_WAIT_SPI_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_PROGRAM_CHECK_WAIT_SPI_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_PROGRAM_CHECK_WAIT_SPI_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_CHECK_PROGRAM_FLASH_DONE" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_PROGRAM_FLASH_DONE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_PROGRAM_FLASH_DONE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_PROGRAM_STEP_WAIT" type="array">
+         <obj_property name="ElementShortName">FSM_PROGRAM_STEP_WAIT[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_PROGRAM_STEP_WAIT[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_CHECK_PRGRAM_FINISH" type="array">
+         <obj_property name="ElementShortName">FSM_CHECK_PRGRAM_FINISH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_CHECK_PRGRAM_FINISH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_SET_READ" type="array">
+         <obj_property name="ElementShortName">FSM_SET_READ[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_SET_READ[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_READ_WAIT_SPI_DOWN" type="array">
+         <obj_property name="ElementShortName">FSM_READ_WAIT_SPI_DOWN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_READ_WAIT_SPI_DOWN[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/FSM_SET_USR_RELEASE" type="array">
+         <obj_property name="ElementShortName">FSM_SET_USR_RELEASE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_SET_USR_RELEASE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_FSM_NUM" type="array">
+         <obj_property name="ElementShortName">LP_FSM_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/LP_FSM_DW" type="array">
+         <obj_property name="ElementShortName">LP_FSM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/s_fsm_cur" type="array">
+      <obj_property name="ElementShortName">s_fsm_cur[4:0]</obj_property>
+      <obj_property name="ObjectShortName">s_fsm_cur[4:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FAAFBE</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_wr_fifo_data_vld" type="array">
+      <obj_property name="ElementShortName">i_wr_fifo_data_vld[0:0]</obj_property>
+      <obj_property name="ObjectShortName">i_wr_fifo_data_vld[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_wr_fifo_data" type="array">
+      <obj_property name="ElementShortName">i_wr_fifo_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">i_wr_fifo_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_flash_rd_vld" type="logic">
+      <obj_property name="ElementShortName">i_flash_rd_vld</obj_property>
+      <obj_property name="ObjectShortName">i_flash_rd_vld</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_mt25ql256aba_driver/i_flash_rd_data" type="array">
+      <obj_property name="ElementShortName">i_flash_rd_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">i_flash_rd_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="group284" type="group">
+      <obj_property name="label">flash_spi</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_sof" type="logic">
+         <obj_property name="ElementShortName">i_sof</obj_property>
+         <obj_property name="ObjectShortName">i_sof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_rd_operation" type="logic">
+         <obj_property name="ElementShortName">i_rd_operation</obj_property>
+         <obj_property name="ObjectShortName">i_rd_operation</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_command" type="array">
+         <obj_property name="ElementShortName">i_command[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_command[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_op_num" type="array">
+         <obj_property name="ElementShortName">i_op_num[24:0]</obj_property>
+         <obj_property name="ObjectShortName">i_op_num[24:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_dummy_cycle" type="array">
+         <obj_property name="ElementShortName">i_dummy_cycle[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_dummy_cycle[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_addr_flg" type="logic">
+         <obj_property name="ElementShortName">i_addr_flg</obj_property>
+         <obj_property name="ObjectShortName">i_addr_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_flash_addr" type="array">
+         <obj_property name="ElementShortName">i_flash_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">i_flash_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_multi_io_mode" type="logic">
+         <obj_property name="ElementShortName">i_multi_io_mode</obj_property>
+         <obj_property name="ObjectShortName">i_multi_io_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/o_flash_busy" type="logic">
+         <obj_property name="ElementShortName">o_flash_busy</obj_property>
+         <obj_property name="ObjectShortName">o_flash_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/o_eof" type="logic">
+         <obj_property name="ElementShortName">o_eof</obj_property>
+         <obj_property name="ObjectShortName">o_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/o_wr_op_error" type="logic">
+         <obj_property name="ElementShortName">o_wr_op_error</obj_property>
+         <obj_property name="ObjectShortName">o_wr_op_error</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_wr_fifo_rdy" type="logic">
+         <obj_property name="ElementShortName">i_wr_fifo_rdy</obj_property>
+         <obj_property name="ObjectShortName">i_wr_fifo_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/o_wr_fifo_rd_en" type="logic">
+         <obj_property name="ElementShortName">o_wr_fifo_rd_en</obj_property>
+         <obj_property name="ObjectShortName">o_wr_fifo_rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_wr_vld" type="logic">
+         <obj_property name="ElementShortName">i_wr_vld</obj_property>
+         <obj_property name="ObjectShortName">i_wr_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/i_wr_data" type="array">
+         <obj_property name="ElementShortName">i_wr_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_wr_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/o_rd_vld" type="logic">
+         <obj_property name="ElementShortName">o_rd_vld</obj_property>
+         <obj_property name="ObjectShortName">o_rd_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/o_rd_data" type="array">
+         <obj_property name="ElementShortName">o_rd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_rd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/o_sck" type="logic">
+         <obj_property name="ElementShortName">o_sck</obj_property>
+         <obj_property name="ObjectShortName">o_sck</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/o_cs" type="logic">
+         <obj_property name="ElementShortName">o_cs</obj_property>
+         <obj_property name="ObjectShortName">o_cs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/io_sio" type="array">
+         <obj_property name="ElementShortName">io_sio[3:0]</obj_property>
+         <obj_property name="ObjectShortName">io_sio[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/sof_d1" type="logic">
+         <obj_property name="ElementShortName">sof_d1</obj_property>
+         <obj_property name="ObjectShortName">sof_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_fsm_cur" type="array">
+         <obj_property name="ElementShortName">s_fsm_cur[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_cur[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_fsm_nxt" type="array">
+         <obj_property name="ElementShortName">s_fsm_nxt[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_fsm_nxt[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_operation_reg" type="logic">
+         <obj_property name="ElementShortName">s_operation_reg</obj_property>
+         <obj_property name="ObjectShortName">s_operation_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_spi_wr_num" type="array">
+         <obj_property name="ElementShortName">s_spi_wr_num[8:0]</obj_property>
+         <obj_property name="ObjectShortName">s_spi_wr_num[8:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_command_reg" type="array">
+         <obj_property name="ElementShortName">s_command_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_command_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_flash_addr_reg" type="array">
+         <obj_property name="ElementShortName">s_flash_addr_reg[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s_flash_addr_reg[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_addr_flg_reg" type="logic">
+         <obj_property name="ElementShortName">s_addr_flg_reg</obj_property>
+         <obj_property name="ObjectShortName">s_addr_flg_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_multi_mode_reg" type="logic">
+         <obj_property name="ElementShortName">s_multi_mode_reg</obj_property>
+         <obj_property name="ObjectShortName">s_multi_mode_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_sck_num1" type="array">
+         <obj_property name="ElementShortName">s_sck_num1[6:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sck_num1[6:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_dummy_cycle_reg" type="array">
+         <obj_property name="ElementShortName">s_dummy_cycle_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_dummy_cycle_reg[7:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_op_num_reg" type="array">
+         <obj_property name="ElementShortName">s_op_num_reg[24:0]</obj_property>
+         <obj_property name="ObjectShortName">s_op_num_reg[24:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_spi_sck_num" type="array">
+         <obj_property name="ElementShortName">s_spi_sck_num[29:0]</obj_property>
+         <obj_property name="ObjectShortName">s_spi_sck_num[29:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_SHIFT_NUM" type="array">
+         <obj_property name="ElementShortName">LP_SHIFT_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SHIFT_NUM[31:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_SPI_TMP" type="array">
+         <obj_property name="ElementShortName">LP_SPI_TMP[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SPI_TMP[31:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_SPI_PARAM_DW" type="array">
+         <obj_property name="ElementShortName">LP_SPI_PARAM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SPI_PARAM_DW[31:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_spi_rd_start" type="array">
+         <obj_property name="ElementShortName">s_spi_rd_start[29:0]</obj_property>
+         <obj_property name="ObjectShortName">s_spi_rd_start[29:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_byte_cnt" type="array">
+         <obj_property name="ElementShortName">s_byte_cnt[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_byte_cnt[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_spi_sof" type="logic">
+         <obj_property name="ElementShortName">s_spi_sof</obj_property>
+         <obj_property name="ObjectShortName">s_spi_sof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_spi_wr_rdy_d1" type="logic">
+         <obj_property name="ElementShortName">s_spi_wr_rdy_d1</obj_property>
+         <obj_property name="ObjectShortName">s_spi_wr_rdy_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_spi_wr_vld" type="logic">
+         <obj_property name="ElementShortName">s_spi_wr_vld</obj_property>
+         <obj_property name="ObjectShortName">s_spi_wr_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_spi_wr_data" type="array">
+         <obj_property name="ElementShortName">s_spi_wr_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_spi_wr_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/w_spi_busy" type="logic">
+         <obj_property name="ElementShortName">w_spi_busy</obj_property>
+         <obj_property name="ObjectShortName">w_spi_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/w_spi_eof" type="logic">
+         <obj_property name="ElementShortName">w_spi_eof</obj_property>
+         <obj_property name="ObjectShortName">w_spi_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/w_spi_wr_rdy" type="logic">
+         <obj_property name="ElementShortName">w_spi_wr_rdy</obj_property>
+         <obj_property name="ObjectShortName">w_spi_wr_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/sof_pos" type="logic">
+         <obj_property name="ElementShortName">sof_pos</obj_property>
+         <obj_property name="ObjectShortName">sof_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_spi_rdy_pos" type="logic">
+         <obj_property name="ElementShortName">s_spi_rdy_pos</obj_property>
+         <obj_property name="ObjectShortName">s_spi_rdy_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/s_addr_wr" type="array">
+         <obj_property name="ElementShortName">s_addr_wr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_addr_wr[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/FLASH_WR_BOUNDARY" type="array">
+         <obj_property name="ElementShortName">FLASH_WR_BOUNDARY[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_WR_BOUNDARY[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/SCK_FRQ_DIV" type="array">
+         <obj_property name="ElementShortName">SCK_FRQ_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SCK_FRQ_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/CPOL" type="array">
+         <obj_property name="ElementShortName">CPOL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CPOL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/CPHA" type="array">
+         <obj_property name="ElementShortName">CPHA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CPHA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/SIO_TYPE" type="array">
+         <obj_property name="ElementShortName">SIO_TYPE[15:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_TYPE[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/SIO_DW" type="array">
+         <obj_property name="ElementShortName">SIO_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/USR_NUM_DW" type="array">
+         <obj_property name="ElementShortName">USR_NUM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">USR_NUM_DW[31:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/CS_INTERVAL" type="array">
+         <obj_property name="ElementShortName">CS_INTERVAL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CS_INTERVAL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/FLASH_ADDR_DW" type="array">
+         <obj_property name="ElementShortName">FLASH_ADDR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FLASH_ADDR_DW[31:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_FLASH_WR_DW" type="array">
+         <obj_property name="ElementShortName">LP_FLASH_WR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FLASH_WR_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_ADDR_NUM_DW" type="array">
+         <obj_property name="ElementShortName">LP_ADDR_NUM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ADDR_NUM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_ADDR_BYTE_NUM" type="array">
+         <obj_property name="ElementShortName">LP_ADDR_BYTE_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ADDR_BYTE_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_BYTE_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_BYTE_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_BYTE_CNT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_USR_DAT_BYTE_NUM" type="array">
+         <obj_property name="ElementShortName">LP_USR_DAT_BYTE_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_USR_DAT_BYTE_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_USR_DAT_MAX_NUM" type="array">
+         <obj_property name="ElementShortName">LP_USR_DAT_MAX_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_USR_DAT_MAX_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_BYTE_SIO_NUM" type="array">
+         <obj_property name="ElementShortName">LP_BYTE_SIO_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_BYTE_SIO_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_SHIFT_NUM" type="array">
+         <obj_property name="ElementShortName">LP_SHIFT_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SHIFT_NUM[31:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/IDLE" type="array">
+         <obj_property name="ElementShortName">IDLE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">IDLE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/FSM_PARAM_LOAD" type="array">
+         <obj_property name="ElementShortName">FSM_PARAM_LOAD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_PARAM_LOAD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/FSM_WAIT1" type="array">
+         <obj_property name="ElementShortName">FSM_WAIT1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WAIT1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/FSM_WAIT2" type="array">
+         <obj_property name="ElementShortName">FSM_WAIT2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WAIT2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/FSM_WAIT3" type="array">
+         <obj_property name="ElementShortName">FSM_WAIT3[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WAIT3[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/FSM_WR_CMD" type="array">
+         <obj_property name="ElementShortName">FSM_WR_CMD[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WR_CMD[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/FSM_WR_ADDR" type="array">
+         <obj_property name="ElementShortName">FSM_WR_ADDR[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WR_ADDR[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/FSM_WR_DATA" type="array">
+         <obj_property name="ElementShortName">FSM_WR_DATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FSM_WR_DATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_FSM_NUM" type="array">
+         <obj_property name="ElementShortName">LP_FSM_NUM[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_NUM[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/LP_FSM_DW" type="array">
+         <obj_property name="ElementShortName">LP_FSM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FSM_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group282" type="group">
+      <obj_property name="label">spi_mst</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_oe_sio" type="array">
+         <obj_property name="ElementShortName">s_oe_sio[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_oe_sio[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_sio" type="array">
+         <obj_property name="ElementShortName">s_sio[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sio[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/i_sof" type="logic">
+         <obj_property name="ElementShortName">i_sof</obj_property>
+         <obj_property name="ObjectShortName">i_sof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/i_wr_num" type="array">
+         <obj_property name="ElementShortName">i_wr_num[29:0]</obj_property>
+         <obj_property name="ObjectShortName">i_wr_num[29:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/i_multi_io_mode" type="logic">
+         <obj_property name="ElementShortName">i_multi_io_mode</obj_property>
+         <obj_property name="ObjectShortName">i_multi_io_mode</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/i_rd_start_bit" type="array">
+         <obj_property name="ElementShortName">i_rd_start_bit[29:0]</obj_property>
+         <obj_property name="ObjectShortName">i_rd_start_bit[29:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/i_sck_num" type="array">
+         <obj_property name="ElementShortName">i_sck_num[29:0]</obj_property>
+         <obj_property name="ObjectShortName">i_sck_num[29:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/o_spi_busy" type="logic">
+         <obj_property name="ElementShortName">o_spi_busy</obj_property>
+         <obj_property name="ObjectShortName">o_spi_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/o_eof" type="logic">
+         <obj_property name="ElementShortName">o_eof</obj_property>
+         <obj_property name="ObjectShortName">o_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_end_cnt" type="array">
+         <obj_property name="ElementShortName">s_end_cnt[2:0]</obj_property>
+         <obj_property name="ObjectShortName">s_end_cnt[2:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/CS_INTERVAL" type="array">
+         <obj_property name="ElementShortName">CS_INTERVAL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CS_INTERVAL[31:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/i_wr_vld" type="logic">
+         <obj_property name="ElementShortName">i_wr_vld</obj_property>
+         <obj_property name="ObjectShortName">i_wr_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/i_wr_data" type="array">
+         <obj_property name="ElementShortName">i_wr_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_wr_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/o_wr_rdy" type="logic">
+         <obj_property name="ElementShortName">o_wr_rdy</obj_property>
+         <obj_property name="ObjectShortName">o_wr_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/o_rd_vld" type="logic">
+         <obj_property name="ElementShortName">o_rd_vld</obj_property>
+         <obj_property name="ObjectShortName">o_rd_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/o_rd_data" type="array">
+         <obj_property name="ElementShortName">o_rd_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_rd_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/o_sck" type="logic">
+         <obj_property name="ElementShortName">o_sck</obj_property>
+         <obj_property name="ObjectShortName">o_sck</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/o_cs" type="logic">
+         <obj_property name="ElementShortName">o_cs</obj_property>
+         <obj_property name="ObjectShortName">o_cs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio[0]" type="logic">
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="ElementShortName">[0]</obj_property>
+         <obj_property name="ObjectShortName">[0]</obj_property>
+         <obj_property name="label">MOSI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio[1]" type="logic">
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="ElementShortName">[1]</obj_property>
+         <obj_property name="ObjectShortName">[1]</obj_property>
+         <obj_property name="label">MISO</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio[0]" type="logic">
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="ElementShortName">[0]</obj_property>
+         <obj_property name="ObjectShortName">[0]</obj_property>
+         <obj_property name="label">SIO0</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio[1]" type="logic">
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="ElementShortName">[1]</obj_property>
+         <obj_property name="ObjectShortName">[1]</obj_property>
+         <obj_property name="label">SIO1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio" type="array">
+         <obj_property name="ElementShortName">io_sio[3:0]</obj_property>
+         <obj_property name="ObjectShortName">io_sio[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_sof_d1" type="logic">
+         <obj_property name="ElementShortName">s_sof_d1</obj_property>
+         <obj_property name="ObjectShortName">s_sof_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_wr_vld_d1" type="logic">
+         <obj_property name="ElementShortName">s_wr_vld_d1</obj_property>
+         <obj_property name="ObjectShortName">s_wr_vld_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_wr_flg" type="logic">
+         <obj_property name="ElementShortName">s_wr_flg</obj_property>
+         <obj_property name="ObjectShortName">s_wr_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_cnt_flg" type="logic">
+         <obj_property name="ElementShortName">s_cnt_flg</obj_property>
+         <obj_property name="ObjectShortName">s_cnt_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_cnt_flg_d1" type="logic">
+         <obj_property name="ElementShortName">s_cnt_flg_d1</obj_property>
+         <obj_property name="ObjectShortName">s_cnt_flg_d1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_spi_done" type="logic">
+         <obj_property name="ElementShortName">s_spi_done</obj_property>
+         <obj_property name="ObjectShortName">s_spi_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_mode_reg" type="logic">
+         <obj_property name="ElementShortName">s_mode_reg</obj_property>
+         <obj_property name="ObjectShortName">s_mode_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_wr_num_reg" type="array">
+         <obj_property name="ElementShortName">s_wr_num_reg[29:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_num_reg[29:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_sck_num_reg" type="array">
+         <obj_property name="ElementShortName">s_sck_num_reg[29:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sck_num_reg[29:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_rd_start_reg" type="array">
+         <obj_property name="ElementShortName">s_rd_start_reg[29:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rd_start_reg[29:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_wr_cnt" type="array">
+         <obj_property name="ElementShortName">s_wr_cnt[29:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_cnt[29:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_wr_bit_cnt" type="array">
+         <obj_property name="ElementShortName">s_wr_bit_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_bit_cnt[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_rd_bit_cnt" type="array">
+         <obj_property name="ElementShortName">s_rd_bit_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rd_bit_cnt[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_sck_cnt" type="array">
+         <obj_property name="ElementShortName">s_sck_cnt[29:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sck_cnt[29:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_clk_cnt" type="array">
+         <obj_property name="ElementShortName">s_clk_cnt[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_clk_cnt[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_oe" type="logic">
+         <obj_property name="ElementShortName">s_oe</obj_property>
+         <obj_property name="ObjectShortName">s_oe</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_wr_dat_reg" type="array">
+         <obj_property name="ElementShortName">s_wr_dat_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_dat_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_mosi" type="array">
+         <obj_property name="ElementShortName">s_mosi[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_mosi[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_sample_edge" type="logic">
+         <obj_property name="ElementShortName">s_sample_edge</obj_property>
+         <obj_property name="ObjectShortName">s_sample_edge</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_launch_edge" type="logic">
+         <obj_property name="ElementShortName">s_launch_edge</obj_property>
+         <obj_property name="ObjectShortName">s_launch_edge</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_wr_bit_boundary" type="array">
+         <obj_property name="ElementShortName">s_wr_bit_boundary[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_wr_bit_boundary[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_sck_cycle_end" type="logic">
+         <obj_property name="ElementShortName">s_sck_cycle_end</obj_property>
+         <obj_property name="ObjectShortName">s_sck_cycle_end</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_rdy_pos" type="logic">
+         <obj_property name="ElementShortName">s_rdy_pos</obj_property>
+         <obj_property name="ObjectShortName">s_rdy_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/FRQ_DIV" type="array">
+         <obj_property name="ElementShortName">FRQ_DIV[31:0]</obj_property>
+         <obj_property name="ObjectShortName">FRQ_DIV[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/CPOL" type="array">
+         <obj_property name="ElementShortName">CPOL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CPOL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/CPHA" type="array">
+         <obj_property name="ElementShortName">CPHA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CPHA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/SIO_TYPE" type="array">
+         <obj_property name="ElementShortName">SIO_TYPE[15:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_TYPE[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/SIO_DW" type="array">
+         <obj_property name="ElementShortName">SIO_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/WR_DATA_DW" type="array">
+         <obj_property name="ElementShortName">WR_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">WR_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/RD_DATA_DW" type="array">
+         <obj_property name="ElementShortName">RD_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RD_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/USR_NUM_DW" type="array">
+         <obj_property name="ElementShortName">USR_NUM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">USR_NUM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/MSB" type="array">
+         <obj_property name="ElementShortName">MSB[31:0]</obj_property>
+         <obj_property name="ObjectShortName">MSB[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_SAMPLE_EDGE4" type="array">
+         <obj_property name="ElementShortName">LP_SAMPLE_EDGE4[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SAMPLE_EDGE4[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_LAUNCH_EDGE4" type="array">
+         <obj_property name="ElementShortName">LP_LAUNCH_EDGE4[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_LAUNCH_EDGE4[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_SAMPLE_EDGE2" type="array">
+         <obj_property name="ElementShortName">LP_SAMPLE_EDGE2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SAMPLE_EDGE2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_LAUNCH_EDGE2" type="array">
+         <obj_property name="ElementShortName">LP_LAUNCH_EDGE2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_LAUNCH_EDGE2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_SAMPLE_EDGE" type="array">
+         <obj_property name="ElementShortName">LP_SAMPLE_EDGE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SAMPLE_EDGE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_LAUNCH_EDGE" type="array">
+         <obj_property name="ElementShortName">LP_LAUNCH_EDGE[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_LAUNCH_EDGE[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_SCK_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_SCK_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SCK_CNT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_WR_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_WR_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WR_CNT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_RD1_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_RD1_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RD1_CNT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_RD2_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_RD2_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RD2_CNT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/LP_WAIT_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_WAIT_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WAIT_CNT_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/o_cs" type="logic">
+      <obj_property name="ElementShortName">o_cs</obj_property>
+      <obj_property name="ObjectShortName">o_cs</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/o_sck" type="logic">
+      <obj_property name="ElementShortName">o_sck</obj_property>
+      <obj_property name="ObjectShortName">o_sck</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">MOSI</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">MISO</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_mosi" type="array">
+      <obj_property name="ElementShortName">s_mosi[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_mosi[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/s_oe_sio" type="array">
+      <obj_property name="ElementShortName">s_oe_sio[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_oe_sio[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio" type="array">
+      <obj_property name="ElementShortName">io_sio[3:0]</obj_property>
+      <obj_property name="ObjectShortName">io_sio[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider895">
+      <obj_property name="label">New Divider</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">SIO0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_dut/u_flash_driver/u_spi/io_sio[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">SIO1</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider979">
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_multi_io_en" type="logic">
+      <obj_property name="ElementShortName">w_multi_io_en</obj_property>
+      <obj_property name="ObjectShortName">w_multi_io_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_tx_en" type="logic">
+      <obj_property name="ElementShortName">w_tx_en</obj_property>
+      <obj_property name="ObjectShortName">w_tx_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="group281" type="group">
+      <obj_property name="label">bfm</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/i_sck" type="logic">
+         <obj_property name="ElementShortName">i_sck</obj_property>
+         <obj_property name="ObjectShortName">i_sck</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/i_cs" type="logic">
+         <obj_property name="ElementShortName">i_cs</obj_property>
+         <obj_property name="ObjectShortName">i_cs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/io_sio" type="array">
+         <obj_property name="ElementShortName">io_sio[3:0]</obj_property>
+         <obj_property name="ObjectShortName">io_sio[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_spi_busy" type="logic">
+         <obj_property name="ElementShortName">w_spi_busy</obj_property>
+         <obj_property name="ObjectShortName">w_spi_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_eof" type="logic">
+         <obj_property name="ElementShortName">w_eof</obj_property>
+         <obj_property name="ObjectShortName">w_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_tx_rdy" type="logic">
+         <obj_property name="ElementShortName">w_tx_rdy</obj_property>
+         <obj_property name="ObjectShortName">w_tx_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_rx_vld" type="logic">
+         <obj_property name="ElementShortName">w_rx_vld</obj_property>
+         <obj_property name="ObjectShortName">w_rx_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_rx_data" type="array">
+         <obj_property name="ElementShortName">w_rx_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_rx_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/flash_status_register" type="array">
+         <obj_property name="ElementShortName">flash_status_register[7:0]</obj_property>
+         <obj_property name="ObjectShortName">flash_status_register[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/fd" type="array">
+         <obj_property name="ElementShortName">fd[31:0]</obj_property>
+         <obj_property name="ObjectShortName">fd[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_tx_vld" type="logic">
+         <obj_property name="ElementShortName">w_tx_vld</obj_property>
+         <obj_property name="ObjectShortName">w_tx_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_tx_data" type="array">
+         <obj_property name="ElementShortName">w_tx_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">w_tx_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_multi_io_en" type="logic">
+         <obj_property name="ElementShortName">w_multi_io_en</obj_property>
+         <obj_property name="ObjectShortName">w_multi_io_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_tx_en" type="logic">
+         <obj_property name="ElementShortName">w_tx_en</obj_property>
+         <obj_property name="ObjectShortName">w_tx_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/flash_cmd" type="array">
+         <obj_property name="ElementShortName">flash_cmd[7:0]</obj_property>
+         <obj_property name="ObjectShortName">flash_cmd[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/rd_flg" type="logic">
+         <obj_property name="ElementShortName">rd_flg</obj_property>
+         <obj_property name="ObjectShortName">rd_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/wr_flg" type="logic">
+         <obj_property name="ElementShortName">wr_flg</obj_property>
+         <obj_property name="ObjectShortName">wr_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/erase_flg" type="logic">
+         <obj_property name="ElementShortName">erase_flg</obj_property>
+         <obj_property name="ObjectShortName">erase_flg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/flash_addr" type="array">
+         <obj_property name="ElementShortName">flash_addr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">flash_addr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/enhance_volat_register" type="array">
+         <obj_property name="ElementShortName">enhance_volat_register[7:0]</obj_property>
+         <obj_property name="ObjectShortName">enhance_volat_register[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/volat_register" type="array">
+         <obj_property name="ElementShortName">volat_register[7:0]</obj_property>
+         <obj_property name="ObjectShortName">volat_register[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/wel" type="logic">
+         <obj_property name="ElementShortName">wel</obj_property>
+         <obj_property name="ObjectShortName">wel</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/wip" type="logic">
+         <obj_property name="ElementShortName">wip</obj_property>
+         <obj_property name="ObjectShortName">wip</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/s_addr_4byte_cmd" type="logic">
+         <obj_property name="ElementShortName">s_addr_4byte_cmd</obj_property>
+         <obj_property name="ObjectShortName">s_addr_4byte_cmd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/s_addr_4byte_en" type="logic">
+         <obj_property name="ElementShortName">s_addr_4byte_en</obj_property>
+         <obj_property name="ObjectShortName">s_addr_4byte_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/dummy_cycle" type="array">
+         <obj_property name="ElementShortName">dummy_cycle[3:0]</obj_property>
+         <obj_property name="ObjectShortName">dummy_cycle[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/rx_cnt" type="array">
+         <obj_property name="ElementShortName">rx_cnt[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rx_cnt[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/tx_cnt" type="array">
+         <obj_property name="ElementShortName">tx_cnt[31:0]</obj_property>
+         <obj_property name="ObjectShortName">tx_cnt[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/test1" type="logic">
+         <obj_property name="ElementShortName">test1</obj_property>
+         <obj_property name="ObjectShortName">test1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/test2" type="logic">
+         <obj_property name="ElementShortName">test2</obj_property>
+         <obj_property name="ObjectShortName">test2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/test3" type="logic">
+         <obj_property name="ElementShortName">test3</obj_property>
+         <obj_property name="ObjectShortName">test3</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/SIO_TYPE" type="array">
+         <obj_property name="ElementShortName">SIO_TYPE[15:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_TYPE[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/SIO_DW" type="array">
+         <obj_property name="ElementShortName">SIO_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/MIN_USE_ADDR" type="array">
+         <obj_property name="ElementShortName">MIN_USE_ADDR[31:0]</obj_property>
+         <obj_property name="ObjectShortName">MIN_USE_ADDR[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/MEM_FILE" type="array">
+         <obj_property name="ElementShortName">MEM_FILE[567:0]</obj_property>
+         <obj_property name="ObjectShortName">MEM_FILE[567:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_FLASH_ADDR_DW" type="array">
+         <obj_property name="ElementShortName">LP_FLASH_ADDR_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FLASH_ADDR_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_SPI_PARAM_DW" type="array">
+         <obj_property name="ElementShortName">LP_SPI_PARAM_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_SPI_PARAM_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_PP_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_PP_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_PP_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_4BYTE_PROGRAM_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_4BYTE_PROGRAM_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_4BYTE_PROGRAM_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_ERA4K_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ERA4K_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA4K_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_ERA32K_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ERA32K_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA32K_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_ERA64K_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ERA64K_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA64K_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_4BYTE_ERA64K_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_4BYTE_ERA64K_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_4BYTE_ERA64K_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_READ_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_READ_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_READ_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_FAST_READ_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_FAST_READ_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_FAST_READ_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_4BYTE_READ_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_4BYTE_READ_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_4BYTE_READ_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_WREN_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_WREN_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_WREN_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_RDSR_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_RDSR_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RDSR_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_ENHANCE_VOLAT_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ENHANCE_VOLAT_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ENHANCE_VOLAT_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_VOLAT_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_VOLAT_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_VOLAT_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_ENTER_ADDR32B_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_ENTER_ADDR32B_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ENTER_ADDR32B_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_EXIT_ADDR32B_COMMAND" type="array">
+         <obj_property name="ElementShortName">LP_EXIT_ADDR32B_COMMAND[7:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_EXIT_ADDR32B_COMMAND[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_PP_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">LP_PP_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_PP_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_ERA4K_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">LP_ERA4K_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA4K_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_ERA32K_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">LP_ERA32K_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA32K_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/LP_ERA64K_WAIT_TIME" type="array">
+         <obj_property name="ElementShortName">LP_ERA64K_WAIT_TIME[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_ERA64K_WAIT_TIME[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/flash_hold" type="logic">
+      <obj_property name="ElementShortName">flash_hold</obj_property>
+      <obj_property name="ObjectShortName">flash_hold</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/enable_hold" type="logic">
+      <obj_property name="ElementShortName">enable_hold</obj_property>
+      <obj_property name="ObjectShortName">enable_hold</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_multi_io_en" type="logic">
+      <obj_property name="ElementShortName">w_multi_io_en</obj_property>
+      <obj_property name="ObjectShortName">w_multi_io_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_tx_en" type="logic">
+      <obj_property name="ElementShortName">w_tx_en</obj_property>
+      <obj_property name="ObjectShortName">w_tx_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_tx_data" type="array">
+      <obj_property name="ElementShortName">w_tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_tx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_tx_vld" type="logic">
+      <obj_property name="ElementShortName">w_tx_vld</obj_property>
+      <obj_property name="ObjectShortName">w_tx_vld</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_rx_vld" type="logic">
+      <obj_property name="ElementShortName">w_rx_vld</obj_property>
+      <obj_property name="ObjectShortName">w_rx_vld</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/w_rx_data" type="array">
+      <obj_property name="ElementShortName">w_rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/wel" type="logic">
+      <obj_property name="ElementShortName">wel</obj_property>
+      <obj_property name="ObjectShortName">wel</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/wip" type="logic">
+      <obj_property name="ElementShortName">wip</obj_property>
+      <obj_property name="ObjectShortName">wip</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/flash_cmd" type="array">
+      <obj_property name="ElementShortName">flash_cmd[7:0]</obj_property>
+      <obj_property name="ObjectShortName">flash_cmd[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/enhance_volat_register" type="array">
+      <obj_property name="ElementShortName">enhance_volat_register[7:0]</obj_property>
+      <obj_property name="ObjectShortName">enhance_volat_register[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/volat_register" type="array">
+      <obj_property name="ElementShortName">volat_register[7:0]</obj_property>
+      <obj_property name="ObjectShortName">volat_register[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/dummy_cycle" type="array">
+      <obj_property name="ElementShortName">dummy_cycle[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dummy_cycle[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/s_addr_4byte_en" type="logic">
+      <obj_property name="ElementShortName">s_addr_4byte_en</obj_property>
+      <obj_property name="ObjectShortName">s_addr_4byte_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/flash_addr" type="array">
+      <obj_property name="ElementShortName">flash_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">flash_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="group283" type="group">
+      <obj_property name="label">spi_slv</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/i_multi_io_en" type="logic">
+         <obj_property name="ElementShortName">i_multi_io_en</obj_property>
+         <obj_property name="ObjectShortName">i_multi_io_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/i_tx_en" type="logic">
+         <obj_property name="ElementShortName">i_tx_en</obj_property>
+         <obj_property name="ObjectShortName">i_tx_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/o_spi_busy" type="logic">
+         <obj_property name="ElementShortName">o_spi_busy</obj_property>
+         <obj_property name="ObjectShortName">o_spi_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/o_eof" type="logic">
+         <obj_property name="ElementShortName">o_eof</obj_property>
+         <obj_property name="ObjectShortName">o_eof</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/i_tx_vld" type="logic">
+         <obj_property name="ElementShortName">i_tx_vld</obj_property>
+         <obj_property name="ObjectShortName">i_tx_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/i_tx_data" type="array">
+         <obj_property name="ElementShortName">i_tx_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">i_tx_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/o_tx_rdy" type="logic">
+         <obj_property name="ElementShortName">o_tx_rdy</obj_property>
+         <obj_property name="ObjectShortName">o_tx_rdy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/o_rx_data" type="array">
+         <obj_property name="ElementShortName">o_rx_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">o_rx_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/i_sck" type="logic">
+         <obj_property name="ElementShortName">i_sck</obj_property>
+         <obj_property name="ObjectShortName">i_sck</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/i_cs" type="logic">
+         <obj_property name="ElementShortName">i_cs</obj_property>
+         <obj_property name="ObjectShortName">i_cs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/io_sio" type="array">
+         <obj_property name="ElementShortName">io_sio[3:0]</obj_property>
+         <obj_property name="ObjectShortName">io_sio[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/o_rx_vld" type="logic">
+         <obj_property name="ElementShortName">o_rx_vld</obj_property>
+         <obj_property name="ObjectShortName">o_rx_vld</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_sample_edge" type="logic">
+         <obj_property name="ElementShortName">s_sample_edge</obj_property>
+         <obj_property name="ObjectShortName">s_sample_edge</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_launch_edge" type="logic">
+         <obj_property name="ElementShortName">s_launch_edge</obj_property>
+         <obj_property name="ObjectShortName">s_launch_edge</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_rx_bit_cnt" type="array">
+         <obj_property name="ElementShortName">s_rx_bit_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rx_bit_cnt[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_rx_bit_boundary" type="array">
+         <obj_property name="ElementShortName">s_rx_bit_boundary[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_rx_bit_boundary[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_sck_cdc" type="logic">
+         <obj_property name="ElementShortName">s_sck_cdc</obj_property>
+         <obj_property name="ObjectShortName">s_sck_cdc</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_sck_sync" type="logic">
+         <obj_property name="ElementShortName">s_sck_sync</obj_property>
+         <obj_property name="ObjectShortName">s_sck_sync</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_sck_sync_d" type="logic">
+         <obj_property name="ElementShortName">s_sck_sync_d</obj_property>
+         <obj_property name="ObjectShortName">s_sck_sync_d</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_cs_cdc" type="logic">
+         <obj_property name="ElementShortName">s_cs_cdc</obj_property>
+         <obj_property name="ObjectShortName">s_cs_cdc</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_cs_sync" type="logic">
+         <obj_property name="ElementShortName">s_cs_sync</obj_property>
+         <obj_property name="ObjectShortName">s_cs_sync</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_cs_sync_d" type="logic">
+         <obj_property name="ElementShortName">s_cs_sync_d</obj_property>
+         <obj_property name="ObjectShortName">s_cs_sync_d</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_sio_cdc" type="array">
+         <obj_property name="ElementShortName">s_sio_cdc[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sio_cdc[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_sio_sync" type="array">
+         <obj_property name="ElementShortName">s_sio_sync[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_sio_sync[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_tx_bit_cnt" type="array">
+         <obj_property name="ElementShortName">s_tx_bit_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_tx_bit_cnt[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_mtx_bit_cnt" type="array">
+         <obj_property name="ElementShortName">s_mtx_bit_cnt[1:0]</obj_property>
+         <obj_property name="ObjectShortName">s_mtx_bit_cnt[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_tx_dat_reg" type="array">
+         <obj_property name="ElementShortName">s_tx_dat_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">s_tx_dat_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_miso" type="array">
+         <obj_property name="ElementShortName">s_miso[3:0]</obj_property>
+         <obj_property name="ObjectShortName">s_miso[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_sck_pos" type="logic">
+         <obj_property name="ElementShortName">s_sck_pos</obj_property>
+         <obj_property name="ObjectShortName">s_sck_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_sck_neg" type="logic">
+         <obj_property name="ElementShortName">s_sck_neg</obj_property>
+         <obj_property name="ObjectShortName">s_sck_neg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_cs_pos" type="logic">
+         <obj_property name="ElementShortName">s_cs_pos</obj_property>
+         <obj_property name="ObjectShortName">s_cs_pos</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_cs_neg" type="logic">
+         <obj_property name="ElementShortName">s_cs_neg</obj_property>
+         <obj_property name="ObjectShortName">s_cs_neg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/s_oe" type="logic">
+         <obj_property name="ElementShortName">s_oe</obj_property>
+         <obj_property name="ObjectShortName">s_oe</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/CPOL" type="array">
+         <obj_property name="ElementShortName">CPOL[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CPOL[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/CPHA" type="array">
+         <obj_property name="ElementShortName">CPHA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">CPHA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/SIO_TYPE" type="array">
+         <obj_property name="ElementShortName">SIO_TYPE[15:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_TYPE[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/SIO_DW" type="array">
+         <obj_property name="ElementShortName">SIO_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">SIO_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/TX_DATA_DW" type="array">
+         <obj_property name="ElementShortName">TX_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">TX_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/RX_DATA_DW" type="array">
+         <obj_property name="ElementShortName">RX_DATA_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">RX_DATA_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/MSB" type="array">
+         <obj_property name="ElementShortName">MSB[31:0]</obj_property>
+         <obj_property name="ObjectShortName">MSB[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/LP_TX_BIT_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_TX_BIT_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_TX_BIT_CNT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/LP_MTX_BIT_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_MTX_BIT_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_MTX_BIT_CNT_DW[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_top_mt25ql/u_mt25ql256aba_flash_bfm/u_spi/LP_RX_BIT_CNT_DW" type="array">
+         <obj_property name="ElementShortName">LP_RX_BIT_CNT_DW[31:0]</obj_property>
+         <obj_property name="ObjectShortName">LP_RX_BIT_CNT_DW[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
