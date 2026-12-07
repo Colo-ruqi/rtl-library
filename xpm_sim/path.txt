@@ -1,0 +1,5 @@
+$xpm = "D:\project\fpga\rtl_code\xpm_sim\*.sv"
+
+-y $xpm
+
+iverilog -g2012 -o xpm_tb -y $xpm tb_top_xpm_async_fifo.sv glbl.v
