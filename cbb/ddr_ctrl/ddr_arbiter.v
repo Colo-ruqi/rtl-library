@@ -370,16 +370,20 @@ begin
       end      
     end
 
+    //sync s_ddr_rd_en
     FSM_WAIT1:
     begin
       s_fsm_nxt = FSM_WAIT2;
     end
 
+    //sync s_ddr_rd_count
     FSM_WAIT2:
     begin
       s_fsm_nxt = FSM_WAIT3;
     end
 
+    //sync s_ddr_rd_done,read mode according i_ddr_rd_done to close o_ddr_ch_en to pass last data
+    //WAIT_END_CYCLE use for wait o_ddr_ch_en done to pass last data in write mode
     FSM_WAIT3:
     begin
       if((o_rd_grant && i_ddr_rd_done) || ((!o_rd_grant) && (s_wait_cnt == WAIT_END_CYCLE)))

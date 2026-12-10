@@ -79,6 +79,7 @@ localparam          FSM_RESERVE_APP_EN        = 4                               
 localparam          FSM_RESERVE_WAIT_RDY      = 5                                                     ; 
 localparam          LP_FSM_NUM                = 6                                                     ; 
 localparam          LP_FSM_DW                 = $clog2(LP_FSM_NUM)                                    ; 
+localparam          LP_END_BIT_NUM            = $clog2(DATA_END_TYPE)                                 ; 
 
 //-----------------------------------------------------------------------------------//
 //Reg declarations
@@ -744,14 +745,15 @@ generate
 //    assign  ddr_wdata_end = 'd1;  
     assign  ddr_wdata_end = ddr_wdata_vld;  
   end
-  else if(DATA_END_TYPE == 2)
-  begin
+//  else if(DATA_END_TYPE == 2)
+  else begin //DATA_END_TYPE>=2
 
     always@(posedge ddr_clk_i)
     begin
       if(s_wdata_rd_en)
       begin
-        s_rd_cnt_reserve <= s_burst_cnt[0];
+//        s_rd_cnt_reserve <= s_burst_cnt[0];
+        s_rd_cnt_reserve <= &s_burst_cnt[0 +: LP_END_BIT_NUM];
       end
       else
       begin
@@ -759,7 +761,8 @@ generate
       end
     end
 
-    assign  ddr_wdata_end = s_burst_cnt[0] | (s_rd_cnt_reserve & s_dat_reserve_vld); 
+//    assign  ddr_wdata_end = s_burst_cnt[0] | (s_rd_cnt_reserve & s_dat_reserve_vld); 
+    assign  ddr_wdata_end = (&s_burst_cnt[0 +: LP_END_BIT_NUM]) | (s_rd_cnt_reserve & s_dat_reserve_vld); 
   end
 endgenerate
 
