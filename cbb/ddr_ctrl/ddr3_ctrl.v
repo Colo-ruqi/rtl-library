@@ -90,10 +90,8 @@ localparam          LP_ADDR_W         = 29 ;
 
 localparam          LP_ADDR_STEP      = LP_DDR_DATA_WIDTH/LP_DDR_UNIT_DW  ; 
 localparam          LP_DATA_END_TYPE  = LP_DDR_DATA_WIDTH/LP_DDR_UNIT_DW/LP_DDR_BURST_NUM; 
-//localparam          LP_ADDR_STEP      = 8  ; 
-//localparam          LP_DATA_END_TYPE  = 1  ; 
 
-localparam          LP_WAIT_END_CYCLE = 1  ; 
+localparam          LP_WAIT_END_CYCLE = 1  ; //set arbiter release grant to channel enable release time(in write mode)
 
 //-----------------------------------------------------------------------------------//
 //Reg declarations
