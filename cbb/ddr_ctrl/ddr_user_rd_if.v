@@ -87,9 +87,9 @@ localparam          LP_FSM_DW            = $clog2(LP_FSM_NUM);
 //-----------------------------------------------------------------------------------//
 reg                                          s_usr_cmd_en        = 'd0 ; 
 reg           [LP_CMD_ALL_LEN -1:0]          s_usr_cmd           = 'd0 ; 
-reg                                          s_cmd_rdy_n         = 'd1 ; 
 reg                                          s_usr_cmd_busy_n    = 'd1 ; 
 reg                                          s_cmd_rd_en_d1      = 'd0 ; 
+reg                                          s_cmd_cdc_ack       = 'd0 ; 
 reg                                          s_cmd_prog_full     = 'd0 ; 
 reg           [LP_FSM_DW      -1:0]          s_fsm_cur           = 'd0 ; 
 reg           [LP_FSM_DW      -1:0]          s_fsm_nxt           = 'd0 ; 
@@ -114,8 +114,9 @@ wire          [LP_DAT_FIFO_RD_COUNT -1:0]          s_rd_dat_count       ;
 wire                                               s_rdata_overflow     ; 
 wire                                               s_rdata_underflow    ; 
 
+wire                                               s_usr_cmd_rcv        ; 
+wire                                               s_usr_cmd_req        ; 
 
-wire                                               s_cmd_en_cdc         ; 
 wire                                               s_cmd_data_valid     ; 
 wire          [LP_CMD_ALL_LEN       -1:0]          s_cmd_dout           ; 
 wire          [LP_CMD_FIFO_COUNT    -1:0]          s_cmd_rd_data_count  ; 
@@ -150,35 +151,6 @@ generate
   if(CMD_MODE == "SINGLE")
   begin : u_cmd_none
 
-    xpm_cdc_pulse #(
-     .DEST_SYNC_FF   ( 6 ),// DECIMAL; range: 2-10
-     .INIT_SYNC_FF   ( 0 ),// DECIMAL; 0=disable simulation init values, 1=enable simulation init values
-     .REG_OUTPUT     ( 1 ),// DECIMAL; 0=disable registered output, 1=enable registered output
-     .RST_USED       ( 1 ),// DECIMAL; 0=no reset, 1=implement reset
-     .SIM_ASSERT_CHK ( 0 ) // DECIMAL; 0=disable simulation messages, 1=enable simulation messages
-    )
-    cmd_en_cdc(
-     .dest_pulse ( s_cmd_en_cdc ),
-     .dest_clk   ( ddr_clk_i    ),
-     .dest_rst   ( ddr_rst_i    ),
-     .src_clk    ( user_clk_i   ),
-     .src_pulse  ( s_usr_cmd_en ),
-     .src_rst    ( user_rst_i   ) 
-    );
- 
-    //[1,0,0,0,1]
-    always@(posedge ddr_clk_i)
-    begin
-      if(ddr_rst_i)
-      begin
-        s_cmd_rdy_n <= 'd1;
-      end
-      else 
-      begin
-        s_cmd_rdy_n <= s_cmd_rd_en ? 'd1 : s_cmd_en_cdc ? 'd0 : s_cmd_rdy_n;
-      end
-    end
-
     always@(posedge user_clk_i)
     begin
       if(user_rst_i)
@@ -194,29 +166,40 @@ generate
     assign  user_cmd_tready = s_usr_cmd_busy_n;
 
     //[1]
-    assign  arbiter_cmd_empty = s_cmd_rdy_n;
+    assign  arbiter_cmd_empty = ~s_usr_cmd_req;
 
     always@(posedge ddr_clk_i)
     begin
       s_cmd_rd_en_d1 <= s_cmd_rd_en;
     end
 
+    always@(posedge ddr_clk_i)
+    begin
+      s_cmd_cdc_ack <= (ddr_rst_i || (!s_usr_cmd_req)) ? 'd0 : s_cmd_rd_en ? 'd1 : s_cmd_cdc_ack;
+    end
+
     assign  s_cmd_data_valid      = s_cmd_rd_en_d1;
     assign  arbiter_cmd_prog_full = 'd0;
 
-    xpm_cdc_array_single #(
-     .DEST_SYNC_FF   ( 4              ),// DECIMAL; range: 2-10
-     .INIT_SYNC_FF   ( 0              ),// DECIMAL; 0=disable simulation init values, 1=enable simulation init values
-     .SIM_ASSERT_CHK ( 0              ),// DECIMAL; 0=disable simulation messages, 1=enable simulation messages
-     .SRC_INPUT_REG  ( 1              ),// DECIMAL; 0=do not register input, 1=register input
-     .WIDTH          ( LP_CMD_ALL_LEN ) // DECIMAL; range: 1-1024
+    xpm_cdc_handshake #(
+      .DEST_EXT_HSK   ( 1              ),// DECIMAL; 0=internal handshake, 1=external handshake
+      .DEST_SYNC_FF   ( 4              ),// DECIMAL; range: 2-10
+      .INIT_SYNC_FF   ( 0              ),// DECIMAL; 0=disable simulation init values, 1=enable simulation init values
+      .SIM_ASSERT_CHK ( 0              ),// DECIMAL; 0=disable simulation messages, 1=enable simulation messages
+      .SRC_SYNC_FF    ( 4              ),// DECIMAL; range: 2-10
+      .WIDTH          ( LP_CMD_ALL_LEN ) // DECIMAL; range: 1-1024
     )
-    u_xpm_cdc_array_single (
-     .dest_out ( s_cmd_dout ),
-     .dest_clk ( ddr_clk_i  ),
-     .src_clk  ( user_clk_i ),
-     .src_in   ( s_usr_cmd  ) 
-   );
+    xpm_cdc_handshake_inst (
+      .dest_out ( s_cmd_dout    ),// WIDTH-bit output: Input bus (src_in) synchronized to destination clock domain.
+      .dest_req ( s_usr_cmd_req ),// 1-bit output
+      .dest_ack ( s_cmd_cdc_ack ),// 1-bit input: optional; required when DEST_EXT_HSK = 1
+      .dest_clk ( ddr_clk_i     ),// 1-bit input: Destination clock.
+    
+      .src_clk  ( user_clk_i    ),// 1-bit input: Source clock.
+      .src_in   ( s_usr_cmd     ),// WIDTH-bit input: Input bus that will be synchronized to the destination clock domain.
+      .src_rcv  ( s_usr_cmd_rcv ),// 1-bit output: Acknowledgement from destination logic that src_in has been received.
+      .src_send ( s_usr_cmd_en  ) // 1-bit input
+    );
 
   end
   else if(CMD_MODE == "STORE")
