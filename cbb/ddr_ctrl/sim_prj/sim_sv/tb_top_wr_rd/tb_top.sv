@@ -171,18 +171,36 @@ initial begin
   #1;
   @(posedge init_calib_complete);
   #1000;
+//  wr_cmd_en0 <= 'd1;
+//  wr_start_addr0 <= 'd0;
+//  wr_skip_addr0 <= 'd0;
+//  wr_bl0 <= 'd1;
+//  wr_bn0 <= 'd1;
+//  wr_en0 <= 'd1;
+//  wr_dat0 <= 'heb90_55ab_eb90_55ab;
+//  #USR_PRD;
+//  wr_cmd_en0 <= 'd0;
+//  wr_start_addr0 <= 'd0;
+//  wr_skip_addr0 <= 'd0;
+//  wr_bl0 <= 'd1;
+//  wr_bn0 <= 'd1;
+//  wr_en0 <= 'd0;
+//  wr_dat0 <= 'h0;
+
   wr_cmd_en0 <= 'd1;
   wr_start_addr0 <= 'd0;
   wr_skip_addr0 <= 'd0;
-  wr_bl0 <= 'd1;
+  wr_bl0 <= 'd2;
   wr_bn0 <= 'd1;
   wr_en0 <= 'd1;
-  wr_dat0 <= 'heb90_55ab_eb90_55ab;
+  wr_dat0 <= 'heb90_55ab_eb90_0001;
   #USR_PRD;
   wr_cmd_en0 <= 'd0;
+  wr_dat0 <= 'heb90_55ab_eb90_0002;
+  #USR_PRD;
   wr_start_addr0 <= 'd0;
   wr_skip_addr0 <= 'd0;
-  wr_bl0 <= 'd1;
+  wr_bl0 <= 'd2;
   wr_bn0 <= 'd1;
   wr_en0 <= 'd0;
   wr_dat0 <= 'h0;
@@ -232,13 +250,13 @@ initial begin
   rd_cmd_en0 <= 'd1;
   rd_start_addr0 <= 'd0;
   rd_skip_addr0 <= 'd0;
-  rd_bl0 <= 'd1;
+  rd_bl0 <= 'd2;
   rd_bn0 <= 'd1;
   #USR_PRD;
   rd_cmd_en0 <= 'd0;
   rd_start_addr0 <= 'd0;
   rd_skip_addr0 <= 'd0;
-  rd_bl0 <= 'd1;
+  rd_bl0 <= 'd2;
   rd_bn0 <= 'd1;
 end
 

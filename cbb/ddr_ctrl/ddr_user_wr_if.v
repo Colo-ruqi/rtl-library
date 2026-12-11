@@ -86,9 +86,12 @@ localparam          LP_END_BIT_NUM            = $clog2(DATA_END_TYPE)           
 //-----------------------------------------------------------------------------------//
 reg                                          s_usr_cmd_en        = 'd0 ; 
 reg           [LP_CMD_ALL_LEN -1:0]          s_usr_cmd           = 'd0 ; 
+reg                                          s_cmd_rdy_n         = 'd1 ; 
 reg                                          s_usr_cmd_busy_n    = 'd1 ; 
 reg                                          s_cmd_rd_en_d1      = 'd0 ; 
 reg                                          s_cmd_cdc_ack       = 'd0 ; 
+reg                                          s_src_send          = 'd0 ; 
+reg                                          s_usr_cmd_req_d1    = 'd0 ; 
 reg                                          s_cmd_prog_full     = 'd0 ; 
 reg           [LP_FSM_DW      -1:0]          s_fsm_cur           = 'd0 ; 
 reg           [LP_FSM_DW      -1:0]          s_fsm_nxt           = 'd0 ; 
@@ -160,6 +163,19 @@ generate
   if(CMD_MODE == "SINGLE")
   begin : u_cmd_none
 
+    //[1,0,0,0,1]
+    always@(posedge ddr_clk_i)
+    begin
+      if(ddr_rst_i)
+      begin
+        s_cmd_rdy_n <= 'd1;
+      end
+      else 
+      begin
+        s_cmd_rdy_n <= s_cmd_rd_en ? 'd1 : (s_usr_cmd_req && (!s_usr_cmd_req_d1)) ? 'd0 : s_cmd_rdy_n;
+      end
+    end
+
     always@(posedge user_clk_i)
     begin
       if(user_rst_i)
@@ -175,7 +191,7 @@ generate
     assign  user_cmd_tready = s_usr_cmd_busy_n;
 
     //[1]
-    assign  arbiter_cmd_empty = ~s_usr_cmd_req;
+    assign  arbiter_cmd_empty = s_cmd_rdy_n;
 
     always@(posedge ddr_clk_i)
     begin
@@ -190,6 +206,10 @@ generate
     assign  s_cmd_data_valid      = s_cmd_rd_en_d1;
     assign  arbiter_cmd_prog_full = 'd0;
 
+    //if DEST_EXT_HSK=1,interal logic is:
+    //src_send->ff->xpm_cdc_single(from src_clk to dest_clk with DEST_SYNC_FF)->ff->dest_req
+    //dest_ack->xpm_cdc_single(from dest_clk to src_clk with SRC_SYNC_FF)->src_rcv
+    //src_in->ff(src_clk and clk_en)->ff(dest_clk and clk_en)->dest_out
     xpm_cdc_handshake #(
       .DEST_EXT_HSK   ( 1              ),// DECIMAL; 0=internal handshake, 1=external handshake
       .DEST_SYNC_FF   ( 4              ),// DECIMAL; range: 2-10
@@ -207,8 +227,18 @@ generate
       .src_clk  ( user_clk_i    ),// 1-bit input: Source clock.
       .src_in   ( s_usr_cmd     ),// WIDTH-bit input: Input bus that will be synchronized to the destination clock domain.
       .src_rcv  ( s_usr_cmd_rcv ),// 1-bit output: Acknowledgement from destination logic that src_in has been received.
-      .src_send ( s_usr_cmd_en  ) // 1-bit input
+      .src_send ( s_src_send    ) // 1-bit input
     );
+
+    always@(posedge user_clk_i)
+    begin
+      s_src_send <= (user_rst_i || s_usr_cmd_rcv) ? 'd0 : s_usr_cmd_en ? 'd1 : s_src_send;
+    end
+
+    always@(posedge ddr_clk_i)
+    begin
+      s_usr_cmd_req_d1 <= s_usr_cmd_req;
+    end
 
   end
   else if(CMD_MODE == "STORE")
